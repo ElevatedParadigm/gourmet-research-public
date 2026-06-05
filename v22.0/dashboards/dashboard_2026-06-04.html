@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOURMET v22.0 - Daily Oracle Dashboard - June 04, 2026</title>
+<style>
+:root {--bg:#0a0a0f;--card:#12121a;--border:#1e1e2e;--text:#e0e0e8;--muted:#6a6a7a;--accent:#7c3aed;--critical:#ef4444;--high:#f59e0b;--moderate:#3b82f6;--low:#22c55e;--minimal:#6b7280;}
+* {margin:0;padding:0;box-sizing:border-box;}
+body {background:var(--bg);color:var(--text);font-family:"JetBrains Mono","Fira Code","Courier New",monospace;font-size:13px;line-height:1.5;}
+.header {background:linear-gradient(135deg,#1a0a2e 0%,#0a0a0f 100%);border-bottom:2px solid var(--accent);padding:20px 30px;display:flex;justify-content:space-between;align-items:center;}
+.header h1 {font-size:20px;color:var(--accent);text-shadow:0 0 20px #7c3aed44;}
+.header .meta {color:var(--muted);font-size:11px;text-align:right;}
+.stats-bar {display:grid;grid-template-columns:repeat(6,1fr);gap:12px;padding:16px 30px;background:var(--card);border-bottom:1px solid var(--border);}
+.stat {text-align:center;padding:8px;border:1px solid var(--border);border-radius:6px;}
+.stat .label {color:var(--muted);font-size:10px;text-transform:uppercase;}
+.stat .value {font-size:18px;font-weight:bold;margin-top:4px;}
+.stat.critical .value {color:var(--critical);}
+.stat.high .value {color:var(--high);}
+.stat.active .value {color:var(--low);}
+.container {padding:20px 30px;display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.card {background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px;}
+.card h2 {font-size:14px;color:var(--accent);margin-bottom:12px;border-bottom:1px solid var(--border);padding-bottom:8px;}
+.card h3 {font-size:12px;color:var(--muted);margin:10px 0 6px;}
+table {width:100%;border-collapse:collapse;font-size:12px;}
+th {text-align:left;padding:6px 8px;background:#1a1a2e;color:var(--muted);font-size:10px;text-transform:uppercase;}
+td {padding:5px 8px;border-bottom:1px solid #1a1a2e;}
+.active-row {background:#1a2e1a;}
+.vix-box {display:flex;gap:16px;align-items:center;padding:12px;border:2px solid var(--border);border-radius:8px;}
+.vix-value {font-size:28px;font-weight:bold;}
+.vix-state {font-size:14px;text-transform:uppercase;}
+.vix-strength {font-size:11px;color:var(--muted);}
+.vix-unavailable {color:var(--muted);}
+.full-width {grid-column:1 / -1;}
+.regime-badge {display:inline-block;padding:4px 12px;border-radius:4px;font-size:12px;font-weight:bold;background:#ef444422;color:#ef4444;border:1px solid #ef4444;}
+.footer {padding:16px 30px;color:var(--muted);font-size:11px;text-align:center;border-top:1px solid var(--border);margin-top:20px;}
+</style>
+</head>
+<body>
+<div class="header">
+<h1>GOURMET v22.0 - Daily Oracle Dashboard</h1>
+<div class="meta">June 04, 2026<br>Generated: 2026-06-04 17:29:19 UTC<br>Task: t_v22_6</div>
+</div>
+
+<div class="stats-bar">
+<div class="stat"><div class="label">Regime</div><div class="value" style="color:#ef4444">HIGH_CONV</div></div>
+<div class="stat active"><div class="label">Active Windows</div><div class="value">1/14</div></div>
+<div class="stat"><div class="label">Convergences</div><div class="value">0</div></div>
+<div class="stat critical"><div class="label">CRITICAL</div><div class="value">0</div></div>
+<div class="stat high"><div class="label">HIGH</div><div class="value">0</div></div>
+<div class="stat"><div class="label">BIBO</div><div class="value">Dormant</div></div>
+</div>
+
+<div class="container">
+
+<div class="card">
+<h2>VIX-55 Oracle</h2>
+<div class="vix-box"><span class="vix-unavailable">VIX data unavailable</span></div>
+</div>
+
+<div class="card">
+<h2>666-Day BIBO Cycle</h2>
+<div class="regime-badge">Cycle 0 | MID_CYCLE</div>
+<table>
+<tr><td>Position</td><td>307/666</td></tr>
+<tr><td>Days Until Next</td><td>359</td></tr>
+<tr><td>Next Window</td><td>2027-05-29 to 2027-06-26</td></tr>
+<tr><td>Validation</td><td>9 events | 661.1d avg | 81% conf</td></tr>
+</table>
+</div>
+
+<div class="card full-width">
+<h2>Temporal Engine V5 - Window Status</h2>
+<table>
+<tr><th>Window</th><th>Phase</th><th>Pos</th><th>Next</th><th>Active</th><th>Peak</th><th>Score</th></tr>
+<tr class="active-row"><td>55d (55)</td><td>PRE_ACTIVATION</td><td>50/55</td><td>5</td><td>Y</td><td></td><td>0.170</td></tr>
+<tr><td>56d (56)</td><td>CONVERGENCE</td><td>34/56</td><td>22</td><td></td><td></td><td>0.432</td></tr>
+<tr><td>77d (77A) [AMP]</td><td>MID_CYCLE</td><td>28/77</td><td>49</td><td></td><td></td><td>0.645</td></tr>
+<tr><td>99d (99A) [AMP]</td><td>LATE_CYCLE</td><td>83/99</td><td>16</td><td></td><td></td><td>0.219</td></tr>
+<tr><td>100d (100)</td><td>CONVERGENCE</td><td>66/100</td><td>34</td><td></td><td></td><td>0.391</td></tr>
+<tr><td>111d (111)</td><td>MID_CYCLE</td><td>45/111</td><td>66</td><td></td><td></td><td>0.617</td></tr>
+<tr><td>124d (124)</td><td>LATE_CYCLE</td><td>110/124</td><td>14</td><td></td><td></td><td>0.187</td></tr>
+<tr><td>127d (127)</td><td>LATE_CYCLE</td><td>97/127</td><td>30</td><td></td><td></td><td>0.298</td></tr>
+<tr><td>138d (138)</td><td>LATE_CYCLE</td><td>104/138</td><td>34</td><td></td><td></td><td>0.307</td></tr>
+<tr><td>144d (144A) [AMP]</td><td>BUILD</td><td>11/144</td><td>133</td><td></td><td></td><td>0.907</td></tr>
+<tr><td>202d (202A) [AMP]</td><td>MID_CYCLE</td><td>67/202</td><td>135</td><td></td><td></td><td>0.671</td></tr>
+<tr><td>279d (279)</td><td>CONVERGENCE</td><td>175/279</td><td>104</td><td></td><td></td><td>0.410</td></tr>
+<tr><td>318d (318A) [AMP]</td><td>LATE_CYCLE</td><td>239/318</td><td>79</td><td></td><td></td><td>0.297</td></tr>
+<tr><td>666d (666) [BIBO]</td><td>MID_CYCLE</td><td>307/666</td><td>359</td><td></td><td></td><td>0.566</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>Convergence Zones</h2>
+<table>
+<tr><th>#</th><th>Name</th><th>Windows</th><th>r</th><th>Tier</th></tr>
+<tr><td colspan=5>No significant convergences</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>Oracle Signals</h2>
+<table>
+<tr><th>ID</th><th>Name</th><th>Windows</th><th>r</th><th>Tier</th><th>v5</th></tr>
+<tr><td colspan=6>No signals above MINIMAL</td></tr>
+</table>
+</div>
+
+<div class="card full-width">
+<h2>Entity Oracle - Active (8/30)</h2>
+<table>
+<tr><th>Entity</th><th>Window</th><th>Phase</th><th>Next</th><th>Tier</th></tr>
+<tr><td>VIX (Volatility Index)</td><td>55d</td><td>PRE_ACTIVATION</td><td>5</td><td style="color:#f59e0b">HIGH</td></tr>
+<tr><td>S&P 500 (SPY)</td><td>55d</td><td>PRE_ACTIVATION</td><td>5</td><td style="color:#f59e0b">HIGH</td></tr>
+<tr><td>Bitcoin (BTC)</td><td>55d</td><td>PRE_ACTIVATION</td><td>5</td><td style="color:#f59e0b">HIGH</td></tr>
+<tr><td>NATO Operations</td><td>55d</td><td>PRE_ACTIVATION</td><td>5</td><td style="color:#f59e0b">HIGH</td></tr>
+<tr><td>Crude Oil (WTI)</td><td>55d</td><td>PRE_ACTIVATION</td><td>5</td><td style="color:#f59e0b">HIGH</td></tr>
+<tr><td>Surah Ar-Rahman (Quran 55)</td><td>55d</td><td>PRE_ACTIVATION</td><td>5</td><td style="color:#f59e0b">HIGH</td></tr>
+<tr><td>Mayon Volcano</td><td>55d</td><td>PRE_ACTIVATION</td><td>5</td><td style="color:#f59e0b">HIGH</td></tr>
+<tr><td>SWIFT</td><td>55d</td><td>PRE_ACTIVATION</td><td>5</td><td style="color:#f59e0b">HIGH</td></tr>
+
+</table>
+<p style="margin-top:8px;color:var(--muted)">Bridges: 21/44 active | 6 fully activated</p>
+</div>
+
+<div class="card">
+<h2>CBDC Oracle</h2>
+<table>
+<tr><th>Signal</th><th>Window</th><th>Status</th><th>Confidence</th></tr>
+<tr><td>Activation Resonance</td><td>55d</td><td>ACTIVE</td><td>85%</td></tr><tr><td>Authority Alignment</td><td>100d</td><td>DORMANT</td><td>78%</td></tr><tr><td>Multi-CBDC Convergence</td><td>666d</td><td>DORMANT</td><td>72%</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>30-Day Forward Predictions (27 events)</h2>
+<table>
+<tr><th>Date</th><th>Active</th><th>Peaks</th><th>r</th><th>Tier</th></tr>
+<tr><td>2026-06-08</td><td>55d, 124d</td><td>-</td><td style="color:#ef4444">0.900</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-09</td><td>55d, 124d</td><td>55d</td><td style="color:#ef4444">1.000</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-10</td><td>55d, 124d</td><td>55d</td><td style="color:#ef4444">1.000</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-11</td><td>55d, 124d</td><td>-</td><td style="color:#ef4444">0.900</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-12</td><td>55d, 99d, 124d</td><td>-</td><td style="color:#ef4444">0.900</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-13</td><td>55d, 99d, 124d</td><td>-</td><td style="color:#ef4444">0.900</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-14</td><td>55d, 99d, 124d</td><td>-</td><td style="color:#ef4444">0.900</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-15</td><td>55d, 99d, 124d</td><td>-</td><td style="color:#ef4444">0.900</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-16</td><td>55d, 99d, 124d</td><td>-</td><td style="color:#ef4444">0.900</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-17</td><td>55d, 99d, 124d</td><td>-</td><td style="color:#ef4444">0.900</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-18</td><td>56d, 99d, 124d</td><td>124d</td><td style="color:#ef4444">1.000</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-19</td><td>56d, 99d, 124d</td><td>124d</td><td style="color:#ef4444">1.000</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-20</td><td>56d, 99d, 124d</td><td>99d</td><td style="color:#ef4444">0.880</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-21</td><td>56d, 99d, 124d</td><td>99d</td><td style="color:#ef4444">0.880</td><td style="color:#ef4444">CRITICAL</td></tr>
+<tr><td>2026-06-22</td><td>56d, 99d, 124d</td><td>-</td><td style="color:#ef4444">0.880</td><td style="color:#ef4444">CRITICAL</td></tr>
+
+</table>
+</div>
+
+</div>
+
+<div class="footer">
+GOURMET v22.0 Daily Oracle Report System | Task: t_v22_6 | 2026-06-04<br>
+Knowledge is commons. Every claim here is testable. Challenge is stewardship.
+</div>
+</body>
+</html>

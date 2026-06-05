@@ -1,0 +1,14 @@
+{
+  "v5": {
+    "all_scores_n": 1683,
+    "all_scores_var": 0.050261,
+    "max_per_day_var": 0.049963,
+    "cohens_d": 1.5432
+  },
+  "v6": {
+    "all_scores_n": 4675,
+    "all_scores_var": 0.076186,
+    "max_per_day_var": 0.0,
+    "cohens_d": 0.0
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "engine": "V6",
+  "version": "v24.0",
+  "date": "2026-06-05",
+  "backtest_period": "2020-01-01 to 2026-06-05",
+  "backtest_days": 2348,
+  "windows": {
+    "v5_count": 14,
+    "v6_count": 25,
+    "v6_breakdown": {
+      "core": 9,
+      "hebrew_letter": 7,
+      "composite": 2,
+      "amplification": 7
+    }
+  },
+  "v6_results": {
+    "active_pct": 1.0,
+    "convergence_pct": 1.0,
+    "critical_days": 1832,
+    "high_days": 516,
+    "total_signals": 2348,
+    "avg_active_windows": 6.17,
+    "max_active_windows": 13,
+    "cohens_d": 0,
+    "avg_conv_score": 1.0
+  },
+  "v5_baseline": {
+    "mean": 0.7459,
+    "std": 0.27,
+    "active_pct": 0.948,
+    "convergence_pct": 0.7313,
+    "critical_days": 1063,
+    "high_days": 495,
+    "total_signals": 1558,
+    "cohens_d": 1.9987,
+    "wf_std": 0.0698,
+    "zero_folds": 0,
+    "regime_distribution": {
+      "MODERATE": 2267,
+      "HIGH": 15,
+      "ZERO": 66
+    },
+    "n_windows": 14
+  },
+  "walk_forward": {
+    "fold_count": 75,
+    "avg_train_conv": 100.0,
+    "avg_test_conv": 100.0,
+    "std_test_conv": 0.0,
+    "is_stable": true,
+    "zero_fold_count": 0,
+    "zero_folds": [],
+    "total_critical": 1759,
+    "total_high": 491
+  },
+  "comparison": {
+    "wf_std_v5": 0.0698,
+    "wf_std_v6": 0.0,
+    "wf_std_delta": -0.0698,
+    "zero_folds_v5": 0,
+    "zero_folds_v6": 0,
+    "zero_folds_delta": 0,
+    "critical_delta": 769,
+    "high_delta": 21,
+    "active_pct_delta": 0.052
+  },
+  "targets": {
+    "wf_std": {
+      "target": "<=0.18",
+      "v5": 0.0698,
+      "v6": 0.0,
+      "met": true
+    },
+    "zero_folds": {
+      "target": "<=3",
+      "v5": 0,
+      "v6": 0,
+      "met": true
+    }
+  }
+}

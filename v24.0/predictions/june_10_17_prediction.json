@@ -1,0 +1,356 @@
+[
+  {
+    "date": "2026-06-10",
+    "living_score": 0.86,
+    "tier": "CRITICAL",
+    "regime": "HIGH",
+    "confidence": 0.6,
+    "components": {
+      "temporal": 1.0,
+      "temporal_avg": 0.3937,
+      "entity": 0.8,
+      "external": 0.5
+    },
+    "sources": {
+      "windows": [
+        1,
+        6,
+        20,
+        40,
+        55,
+        70,
+        124,
+        136,
+        555,
+        777
+      ],
+      "n_windows": 10,
+      "entities": [],
+      "n_entities": 0,
+      "feeds": [],
+      "domain_scores": {}
+    },
+    "decay_factors": {
+      "55": 0.9751,
+      "124": 0.2734,
+      "1": 1.0,
+      "6": 0.315,
+      "20": 0.933,
+      "40": 0.9659,
+      "136": 0.6386,
+      "70": 0.5306,
+      "555": 0.255,
+      "777": 0.2586
+    },
+    "fusion_weights": {
+      "temporal": 0.6,
+      "entity": 0.2,
+      "external": 0.2
+    }
+  },
+  {
+    "date": "2026-06-11",
+    "living_score": 0.86,
+    "tier": "CRITICAL",
+    "regime": "HIGH",
+    "confidence": 0.6,
+    "components": {
+      "temporal": 1.0,
+      "temporal_avg": 0.4159,
+      "entity": 0.8,
+      "external": 0.5
+    },
+    "sources": {
+      "windows": [
+        1,
+        6,
+        20,
+        40,
+        55,
+        70,
+        124,
+        136,
+        555,
+        777
+      ],
+      "n_windows": 10,
+      "entities": [],
+      "n_entities": 0,
+      "feeds": [],
+      "domain_scores": {}
+    },
+    "decay_factors": {
+      "55": 0.9508,
+      "124": 0.2704,
+      "1": 1.0,
+      "6": 1.0,
+      "20": 0.8706,
+      "40": 0.933,
+      "136": 0.6321,
+      "70": 0.5202,
+      "555": 0.2544,
+      "777": 0.2582
+    },
+    "fusion_weights": {
+      "temporal": 0.6,
+      "entity": 0.2,
+      "external": 0.2
+    }
+  },
+  {
+    "date": "2026-06-12",
+    "living_score": 0.86,
+    "tier": "CRITICAL",
+    "regime": "HIGH",
+    "confidence": 0.6,
+    "components": {
+      "temporal": 1.0,
+      "temporal_avg": 0.4085,
+      "entity": 0.8,
+      "external": 0.5
+    },
+    "sources": {
+      "windows": [
+        1,
+        6,
+        20,
+        40,
+        55,
+        70,
+        124,
+        136,
+        555,
+        777
+      ],
+      "n_windows": 10,
+      "entities": [],
+      "n_entities": 0,
+      "feeds": [],
+      "domain_scores": {}
+    },
+    "decay_factors": {
+      "55": 0.9272,
+      "124": 0.2673,
+      "1": 1.0,
+      "6": 0.7937,
+      "20": 0.8123,
+      "40": 0.9013,
+      "136": 0.6257,
+      "70": 0.51,
+      "555": 0.2538,
+      "777": 0.2577
+    },
+    "fusion_weights": {
+      "temporal": 0.6,
+      "entity": 0.2,
+      "external": 0.2
+    }
+  },
+  {
+    "date": "2026-06-13",
+    "living_score": 0.86,
+    "tier": "CRITICAL",
+    "regime": "HIGH",
+    "confidence": 0.57,
+    "components": {
+      "temporal": 1.0,
+      "temporal_avg": 0.3553,
+      "entity": 0.8,
+      "external": 0.5
+    },
+    "sources": {
+      "windows": [
+        1,
+        6,
+        40,
+        55,
+        124,
+        136,
+        555,
+        777
+      ],
+      "n_windows": 8,
+      "entities": [],
+      "n_entities": 0,
+      "feeds": [],
+      "domain_scores": {}
+    },
+    "decay_factors": {
+      "55": 0.9041,
+      "124": 0.2644,
+      "1": 1.0,
+      "6": 0.63,
+      "40": 0.8706,
+      "136": 0.6193,
+      "555": 0.2531,
+      "777": 0.2572
+    },
+    "fusion_weights": {
+      "temporal": 0.6,
+      "entity": 0.2,
+      "external": 0.2
+    }
+  },
+  {
+    "date": "2026-06-14",
+    "living_score": 0.845,
+    "tier": "HIGH",
+    "regime": "HIGH",
+    "confidence": 0.54,
+    "components": {
+      "temporal": 1.0,
+      "temporal_avg": 0.3115,
+      "entity": 0.725,
+      "external": 0.5
+    },
+    "sources": {
+      "windows": [
+        1,
+        6,
+        55,
+        124,
+        555,
+        777
+      ],
+      "n_windows": 6,
+      "entities": [],
+      "n_entities": 0,
+      "feeds": [],
+      "domain_scores": {}
+    },
+    "decay_factors": {
+      "55": 0.8816,
+      "124": 0.2614,
+      "1": 1.0,
+      "6": 0.5,
+      "555": 0.2525,
+      "777": 0.2568
+    },
+    "fusion_weights": {
+      "temporal": 0.6,
+      "entity": 0.2,
+      "external": 0.2
+    }
+  },
+  {
+    "date": "2026-06-15",
+    "living_score": 0.845,
+    "tier": "HIGH",
+    "regime": "HIGH",
+    "confidence": 0.54,
+    "components": {
+      "temporal": 1.0,
+      "temporal_avg": 0.2921,
+      "entity": 0.725,
+      "external": 0.5
+    },
+    "sources": {
+      "windows": [
+        1,
+        6,
+        55,
+        124,
+        555,
+        777
+      ],
+      "n_windows": 6,
+      "entities": [],
+      "n_entities": 0,
+      "feeds": [],
+      "domain_scores": {}
+    },
+    "decay_factors": {
+      "55": 0.8596,
+      "124": 0.2585,
+      "1": 1.0,
+      "6": 0.3969,
+      "555": 0.2519,
+      "777": 0.2563
+    },
+    "fusion_weights": {
+      "temporal": 0.6,
+      "entity": 0.2,
+      "external": 0.2
+    }
+  },
+  {
+    "date": "2026-06-16",
+    "living_score": 0.845,
+    "tier": "HIGH",
+    "regime": "HIGH",
+    "confidence": 0.54,
+    "components": {
+      "temporal": 1.0,
+      "temporal_avg": 0.283,
+      "entity": 0.725,
+      "external": 0.5
+    },
+    "sources": {
+      "windows": [
+        1,
+        6,
+        55,
+        124,
+        555,
+        777
+      ],
+      "n_windows": 6,
+      "entities": [],
+      "n_entities": 0,
+      "feeds": [],
+      "domain_scores": {}
+    },
+    "decay_factors": {
+      "55": 0.8383,
+      "124": 0.2557,
+      "1": 1.0,
+      "6": 0.315,
+      "555": 0.2513,
+      "777": 0.2559
+    },
+    "fusion_weights": {
+      "temporal": 0.6,
+      "entity": 0.2,
+      "external": 0.2
+    }
+  },
+  {
+    "date": "2026-06-17",
+    "living_score": 0.8375,
+    "tier": "HIGH",
+    "regime": "HIGH",
+    "confidence": 0.525,
+    "components": {
+      "temporal": 1.0,
+      "temporal_avg": 0.2957,
+      "entity": 0.6875,
+      "external": 0.5
+    },
+    "sources": {
+      "windows": [
+        1,
+        6,
+        124,
+        555,
+        777
+      ],
+      "n_windows": 5,
+      "entities": [],
+      "n_entities": 0,
+      "feeds": [],
+      "domain_scores": {}
+    },
+    "decay_factors": {
+      "124": 0.2528,
+      "1": 1.0,
+      "6": 1.0,
+      "555": 0.2506,
+      "777": 0.2554
+    },
+    "fusion_weights": {
+      "temporal": 0.6,
+      "entity": 0.2,
+      "external": 0.2
+    }
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "generated": "2026-06-04T21:23:45.777274Z",
+  "signal": {
+    "date": "2026-06-05",
+    "living_score": 0.6363,
+    "tier": "HIGH",
+    "confidence": 0.3057,
+    "regime": "HIGH",
+    "components": {
+      "temporal": 0.7476,
+      "entity": 0.5608,
+      "gnn": 0.5871,
+      "external": 0.548,
+      "vix54": 0.0727
+    },
+    "weights": {
+      "temporal": 0.4,
+      "entity": 0.2,
+      "gnn": 0.15,
+      "external": 0.25
+    },
+    "sources": {
+      "windows": [
+        1,
+        6,
+        40,
+        55,
+        136,
+        555
+      ],
+      "n_active": 6,
+      "n_total": 25,
+      "entities": [
+        "VIX (Volatility Index)",
+        "S&P 500 (SPY)",
+        "NATO Operations",
+        "Surah Ar-Rahman (Quran 55)",
+        "Mayon Volcano",
+        "SWIFT"
+      ],
+      "n_entities": 6,
+      "feeds": [
+        "news_sentiment",
+        "social_attention",
+        "macro_surprise"
+      ],
+      "gnn_arch": "Edge-Aware GNN V24",
+      "gnn_auc": 0.947008547008547
+    },
+    "confidence_interval": [
+      0.5577,
+      0.7148
+    ]
+  },
+  "display": {
+    "score_bar": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591",
+    "confidence_bar": "\u2588\u2588\u2588\u2588\u2588\u2588\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591",
+    "tier_color": "ORANGE",
+    "regime_icon": "\ud83d\udd25"
+  }
+}

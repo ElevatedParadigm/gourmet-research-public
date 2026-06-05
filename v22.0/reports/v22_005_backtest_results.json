@@ -1,0 +1,1112 @@
+{
+  "core_only": {
+    "period": "2020-01-01 to 2026-06-04",
+    "total_days": 2347,
+    "active_days": 1857,
+    "active_pct": 0.7912,
+    "convergence_days": 1126,
+    "convergence_pct": 0.4798,
+    "critical_days": 763,
+    "high_days": 342,
+    "moderate_days": 21,
+    "total_signals": 1105,
+    "window_coverage": {
+      "55": {
+        "active_days": 718,
+        "peak_days": 84,
+        "convergence_days": 565,
+        "coverage": 0.3059,
+        "convergence_rate": 0.7869,
+        "target": 0.2909,
+        "status": "PASS"
+      },
+      "56": {
+        "active_days": 714,
+        "peak_days": 84,
+        "convergence_days": 557,
+        "coverage": 0.3042,
+        "convergence_rate": 0.7801,
+        "target": 0.2857,
+        "status": "PASS"
+      },
+      "100": {
+        "active_days": 437,
+        "peak_days": 46,
+        "convergence_days": 336,
+        "coverage": 0.1862,
+        "convergence_rate": 0.7689,
+        "target": 0.18,
+        "status": "PASS"
+      },
+      "111": {
+        "active_days": 399,
+        "peak_days": 42,
+        "convergence_days": 386,
+        "coverage": 0.17,
+        "convergence_rate": 0.9674,
+        "target": 0.1622,
+        "status": "PASS"
+      },
+      "124": {
+        "active_days": 393,
+        "peak_days": 38,
+        "convergence_days": 343,
+        "coverage": 0.1674,
+        "convergence_rate": 0.8728,
+        "target": 0.1613,
+        "status": "PASS"
+      },
+      "127": {
+        "active_days": 378,
+        "peak_days": 36,
+        "convergence_days": 318,
+        "coverage": 0.1611,
+        "convergence_rate": 0.8413,
+        "target": 0.1575,
+        "status": "PASS"
+      },
+      "138": {
+        "active_days": 357,
+        "peak_days": 34,
+        "convergence_days": 270,
+        "coverage": 0.1521,
+        "convergence_rate": 0.7563,
+        "target": 0.1449,
+        "status": "PASS"
+      },
+      "279": {
+        "active_days": 200,
+        "peak_days": 16,
+        "convergence_days": 113,
+        "coverage": 0.0852,
+        "convergence_rate": 0.565,
+        "target": 0.086,
+        "status": "PASS"
+      },
+      "666": {
+        "active_days": 116,
+        "peak_days": 8,
+        "convergence_days": 93,
+        "coverage": 0.0494,
+        "convergence_rate": 0.8017,
+        "target": 0.042,
+        "status": "PASS"
+      }
+    },
+    "top_convergences": [
+      {
+        "date": "2020-01-09",
+        "windows": [
+          56,
+          124
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-10",
+        "windows": [
+          56,
+          124
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-11",
+        "windows": [
+          56,
+          124
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-12",
+        "windows": [
+          56,
+          124
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-13",
+        "windows": [
+          56,
+          124
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-14",
+        "windows": [
+          56,
+          124
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-15",
+        "windows": [
+          56,
+          124
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-25",
+        "windows": [
+          56,
+          138
+        ],
+        "top_pair": [
+          56,
+          138
+        ],
+        "correlation": 0.75,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-03",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-04",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.897,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-02-05",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.897,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-02-06",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-07",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-08",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-09",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-10",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-11",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.936,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-02-12",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.936,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-02-13",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-14",
+        "windows": [
+          55,
+          138,
+          666
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-15",
+        "windows": [
+          55,
+          666
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.72,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-16",
+        "windows": [
+          55,
+          666
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.72,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-17",
+        "windows": [
+          55,
+          666
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.72,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-18",
+        "windows": [
+          55,
+          666
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.72,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-19",
+        "windows": [
+          55,
+          666
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.72,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-03-12",
+        "windows": [
+          56,
+          100
+        ],
+        "top_pair": [
+          56,
+          100
+        ],
+        "correlation": 0.7,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-03-13",
+        "windows": [
+          56,
+          100,
+          111
+        ],
+        "top_pair": [
+          56,
+          111
+        ],
+        "correlation": 0.943,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-03-14",
+        "windows": [
+          56,
+          100,
+          111
+        ],
+        "top_pair": [
+          56,
+          111
+        ],
+        "correlation": 0.943,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-03-15",
+        "windows": [
+          56,
+          100,
+          111
+        ],
+        "top_pair": [
+          56,
+          111
+        ],
+        "correlation": 0.82,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-03-16",
+        "windows": [
+          56,
+          100,
+          111
+        ],
+        "top_pair": [
+          56,
+          111
+        ],
+        "correlation": 0.82,
+        "tier": "HIGH"
+      }
+    ],
+    "statistical_tests": {
+      "binomial": {
+        "observed_rate": 0.4798,
+        "expected_rate": 0.403,
+        "z_score": 7.5816,
+        "p_value": 0.0,
+        "significant_05": true,
+        "significant_01": true
+      },
+      "runs_test": {
+        "total_runs": 127,
+        "expected_runs": 1172.6,
+        "z_score": -43.2449,
+        "p_value": 0.0,
+        "clustered": true
+      }
+    },
+    "amplification_included": false
+  },
+  "with_amplification": {
+    "period": "2020-01-01 to 2026-06-04",
+    "total_days": 2347,
+    "active_days": 2050,
+    "active_pct": 0.8735,
+    "convergence_days": 1312,
+    "convergence_pct": 0.559,
+    "critical_days": 763,
+    "high_days": 342,
+    "moderate_days": 52,
+    "total_signals": 1105,
+    "window_coverage": {
+      "55": {
+        "active_days": 718,
+        "peak_days": 84,
+        "convergence_days": 608,
+        "coverage": 0.3059,
+        "convergence_rate": 0.8468,
+        "target": 0.2909,
+        "status": "PASS"
+      },
+      "56": {
+        "active_days": 714,
+        "peak_days": 84,
+        "convergence_days": 607,
+        "coverage": 0.3042,
+        "convergence_rate": 0.8501,
+        "target": 0.2857,
+        "status": "PASS"
+      },
+      "100": {
+        "active_days": 437,
+        "peak_days": 46,
+        "convergence_days": 364,
+        "coverage": 0.1862,
+        "convergence_rate": 0.833,
+        "target": 0.18,
+        "status": "PASS"
+      },
+      "111": {
+        "active_days": 399,
+        "peak_days": 42,
+        "convergence_days": 386,
+        "coverage": 0.17,
+        "convergence_rate": 0.9674,
+        "target": 0.1622,
+        "status": "PASS"
+      },
+      "124": {
+        "active_days": 393,
+        "peak_days": 38,
+        "convergence_days": 351,
+        "coverage": 0.1674,
+        "convergence_rate": 0.8931,
+        "target": 0.1613,
+        "status": "PASS"
+      },
+      "127": {
+        "active_days": 378,
+        "peak_days": 36,
+        "convergence_days": 329,
+        "coverage": 0.1611,
+        "convergence_rate": 0.8704,
+        "target": 0.1575,
+        "status": "PASS"
+      },
+      "138": {
+        "active_days": 357,
+        "peak_days": 34,
+        "convergence_days": 298,
+        "coverage": 0.1521,
+        "convergence_rate": 0.8347,
+        "target": 0.1449,
+        "status": "PASS"
+      },
+      "279": {
+        "active_days": 200,
+        "peak_days": 16,
+        "convergence_days": 123,
+        "coverage": 0.0852,
+        "convergence_rate": 0.615,
+        "target": 0.086,
+        "status": "PASS"
+      },
+      "666": {
+        "active_days": 116,
+        "peak_days": 8,
+        "convergence_days": 99,
+        "coverage": 0.0494,
+        "convergence_rate": 0.8534,
+        "target": 0.042,
+        "status": "PASS"
+      },
+      "222": {
+        "active_days": 319,
+        "peak_days": 22,
+        "convergence_days": 200,
+        "coverage": 0.1359,
+        "convergence_rate": 0.627,
+        "target": 0.1261,
+        "status": "PASS"
+      },
+      "888": {
+        "active_days": 345,
+        "peak_days": 6,
+        "convergence_days": 273,
+        "coverage": 0.147,
+        "convergence_rate": 0.7913,
+        "target": 0.1329,
+        "status": "PASS"
+      }
+    },
+    "top_convergences": [
+      {
+        "date": "2020-01-09",
+        "windows": [
+          56,
+          124,
+          888
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-10",
+        "windows": [
+          56,
+          124,
+          888
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-11",
+        "windows": [
+          56,
+          124,
+          888
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-12",
+        "windows": [
+          56,
+          124,
+          888
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-13",
+        "windows": [
+          56,
+          124,
+          888
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-14",
+        "windows": [
+          56,
+          124,
+          888
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-15",
+        "windows": [
+          56,
+          124,
+          888
+        ],
+        "top_pair": [
+          56,
+          124
+        ],
+        "correlation": 0.88,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-01-25",
+        "windows": [
+          56,
+          138,
+          888
+        ],
+        "top_pair": [
+          56,
+          138
+        ],
+        "correlation": 0.75,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-03",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-04",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.897,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-02-05",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.897,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-02-06",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-07",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-08",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-09",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-10",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-11",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.936,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-02-12",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.936,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-02-13",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-14",
+        "windows": [
+          55,
+          138,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          138
+        ],
+        "correlation": 0.78,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-15",
+        "windows": [
+          55,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.72,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-16",
+        "windows": [
+          55,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.72,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-17",
+        "windows": [
+          55,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.72,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-18",
+        "windows": [
+          55,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.72,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-02-19",
+        "windows": [
+          55,
+          666,
+          888
+        ],
+        "top_pair": [
+          55,
+          666
+        ],
+        "correlation": 0.72,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-03-12",
+        "windows": [
+          56,
+          100,
+          888
+        ],
+        "top_pair": [
+          56,
+          100
+        ],
+        "correlation": 0.7,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-03-13",
+        "windows": [
+          56,
+          100,
+          111,
+          888
+        ],
+        "top_pair": [
+          56,
+          111
+        ],
+        "correlation": 0.943,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-03-14",
+        "windows": [
+          56,
+          100,
+          111,
+          888
+        ],
+        "top_pair": [
+          56,
+          111
+        ],
+        "correlation": 0.943,
+        "tier": "CRITICAL"
+      },
+      {
+        "date": "2020-03-15",
+        "windows": [
+          56,
+          100,
+          111,
+          888
+        ],
+        "top_pair": [
+          56,
+          111
+        ],
+        "correlation": 0.82,
+        "tier": "HIGH"
+      },
+      {
+        "date": "2020-03-16",
+        "windows": [
+          56,
+          100,
+          111,
+          888
+        ],
+        "top_pair": [
+          56,
+          111
+        ],
+        "correlation": 0.82,
+        "tier": "HIGH"
+      }
+    ],
+    "statistical_tests": {
+      "binomial": {
+        "observed_rate": 0.559,
+        "expected_rate": 0.403,
+        "z_score": 15.409,
+        "p_value": 0.0,
+        "significant_05": true,
+        "significant_01": true
+      },
+      "runs_test": {
+        "total_runs": 122,
+        "expected_runs": 1158.2,
+        "z_score": -43.3895,
+        "p_value": 0.0,
+        "clustered": true
+      }
+    },
+    "amplification_included": true
+  },
+  "amplification_windows": {
+    "222": {
+      "name": "CREATIVE_TRINITY_2H",
+      "symbol": "222",
+      "hebrew": "Double He (\u05d4\u05d4)",
+      "family": "Creative Trinity",
+      "base": 0.71,
+      "accuracy": 0.71,
+      "epoch": "2020-04-13"
+    },
+    "888": {
+      "name": "LIFE_CREATIVE_8P",
+      "symbol": "888",
+      "hebrew": "Oct Pe (\u05e4\u05e4\u05e4\u05e4\u05e4\u05e4\u05e4\u05e4)",
+      "family": "Life/Creative Trinity",
+      "base": 0.74,
+      "accuracy": 0.74,
+      "epoch": "2020-02-17"
+    }
+  }
+}

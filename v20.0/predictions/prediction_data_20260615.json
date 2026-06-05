@@ -1,0 +1,76 @@
+{
+  "date": "2026-06-15",
+  "active_windows": [
+    55,
+    124
+  ],
+  "convergence_count": 2,
+  "signals": [
+    {
+      "id": "ORACLE-20260615-055",
+      "name": "55 \u2194 124 Convergence",
+      "windows": [
+        "55",
+        "124"
+      ],
+      "window_days": [
+        55,
+        124
+      ],
+      "correlation": 0.9,
+      "tier": "CRITICAL",
+      "v15_score": 0.695,
+      "domains": [
+        "astronomy",
+        "economic",
+        "elements",
+        "military",
+        "political",
+        "religious"
+      ],
+      "next_activations": {
+        "55": 49,
+        "124": 3
+      },
+      "interpretation": "55-ACTIVATION + 124-BRIDGE: Multiple windows converging \u2014 expect significant cross-domain events. r=0.90."
+    },
+    {
+      "id": "ORACLE-20260615-055",
+      "name": "Activation Triangle",
+      "windows": [
+        "55",
+        "124"
+      ],
+      "window_days": [
+        55,
+        124
+      ],
+      "correlation": 0.6,
+      "tier": "MODERATE",
+      "v15_score": 0.504,
+      "domains": [
+        "astronomy",
+        "economic",
+        "elements",
+        "military",
+        "political",
+        "religious"
+      ],
+      "next_activations": {
+        "55": 49,
+        "124": 3
+      },
+      "interpretation": "55-ACTIVATION + 124-BRIDGE: Observable resonance pattern \u2014 track for amplification. r=0.60."
+    }
+  ],
+  "window_scores": {
+    "55": 0.396,
+    "56": 0.366,
+    "100": 0.363,
+    "111": 0.372,
+    "124": 1.0,
+    "127": 0.372,
+    "138": 0.17,
+    "279": 0.936
+  }
+}

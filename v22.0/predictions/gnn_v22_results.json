@@ -1,0 +1,523 @@
+{
+  "metadata": {
+    "version": "v22.0",
+    "task_id": "t_v22_007",
+    "date": "2026-06-04",
+    "model": "GNN-V22 (GraphSAGE + GAT)",
+    "device": "cuda",
+    "num_entities": 30,
+    "num_edges": 42,
+    "num_directed_edges": 84
+  },
+  "graph_structure": {
+    "nodes": 30,
+    "undirected_edges": 42,
+    "directed_edges": 84,
+    "avg_degree": 2.8,
+    "density": 0.09655172413793103,
+    "connected_components": 1
+  },
+  "training_data": {
+    "total_days": 2347,
+    "convergence_days": 1075,
+    "convergence_rate": 0.458,
+    "critical_days": 716,
+    "high_days": 338,
+    "positive_edges": 26,
+    "negative_edges": 16,
+    "pos_weight": 0.6153846383094788
+  },
+  "results": {
+    "graphsage": {
+      "fold_results": [
+        {
+          "fold": 1,
+          "auc": 0.5555555555555556,
+          "ap": 0.6968253968253968,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        {
+          "fold": 2,
+          "auc": 0.45,
+          "ap": 0.6644444444444444,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "fold": 3,
+          "auc": 0.8,
+          "ap": 0.9028571428571428,
+          "precision": 0.625,
+          "recall": 1.0,
+          "f1": 0.7692307692307693
+        },
+        {
+          "fold": 4,
+          "auc": 0.4666666666666667,
+          "ap": 0.6295238095238094,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "fold": 5,
+          "auc": 0.7333333333333334,
+          "ap": 0.8761904761904762,
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6
+        }
+      ],
+      "summary": {
+        "auc_mean": 0.6011111111111112,
+        "auc_std": 0.14143881458639612,
+        "ap_mean": 0.7539682539682538,
+        "ap_std": 0.11302425508420476,
+        "f1_mean": 0.4338461538461539,
+        "f1_std": 0.3607224834400701,
+        "prec_mean": 0.3783333333333333,
+        "prec_std": 0.3096413696161702,
+        "rec_mean": 0.52,
+        "rec_std": 0.44899888641287294
+      }
+    },
+    "gat": {
+      "fold_results": [
+        {
+          "fold": 1,
+          "auc": 0.4444444444444444,
+          "ap": 0.7597222222222221,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        {
+          "fold": 2,
+          "auc": 0.2,
+          "ap": 0.4553968253968254,
+          "precision": 0.5555555555555556,
+          "recall": 1.0,
+          "f1": 0.7142857142857143
+        },
+        {
+          "fold": 3,
+          "auc": 1.0,
+          "ap": 1.0,
+          "precision": 0.625,
+          "recall": 1.0,
+          "f1": 0.7692307692307693
+        },
+        {
+          "fold": 4,
+          "auc": 0.6000000000000001,
+          "ap": 0.7683333333333333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "fold": 5,
+          "auc": 0.4666666666666667,
+          "ap": 0.6416666666666666,
+          "precision": 0.5,
+          "recall": 0.2,
+          "f1": 0.2857142857142857
+        }
+      ],
+      "summary": {
+        "auc_mean": 0.5422222222222223,
+        "auc_std": 0.2627865866505686,
+        "ap_mean": 0.7250238095238094,
+        "ap_std": 0.1779543333891672,
+        "f1_mean": 0.5138461538461538,
+        "f1_std": 0.31728957181502593,
+        "prec_mean": 0.46944444444444444,
+        "prec_std": 0.24158683227954333,
+        "rec_mean": 0.64,
+        "rec_std": 0.44542114902640173
+      }
+    },
+    "final_model": {
+      "auc": 1.0,
+      "avg_precision": 1.0,
+      "f1": 1.0
+    }
+  },
+  "feature_importance": {
+    "domain_pol": 0.26315789473684204,
+    "gematria_norm": 0.19298245614035106,
+    "domain_econ": 0.15789473684210556,
+    "domain_rel": 0.140350877192982,
+    "domain_elem": 0.08771929824561456,
+    "dr_norm": 0.08771929824561375,
+    "domain_mil": 0.05263157894736825,
+    "window_norm": 0.01754385964912275,
+    "bridge_norm": 0.0,
+    "avg_strength": 0.0,
+    "signals_norm": 0.0
+  },
+  "ensemble": {
+    "best_gnn_weight": 0.25,
+    "best_corr_weight": 0.75,
+    "ensemble_auc": 1.0,
+    "gnn_only_auc": 1.0,
+    "correlation_only_auc": 0.484375,
+    "improvement_over_gnn": 0.0
+  },
+  "edge_predictions": [
+    {
+      "src": "Stagflation",
+      "dst": "X-energy",
+      "gnn_score": 1.0,
+      "correlation": 0.73,
+      "actual": 1,
+      "type": "identity"
+    },
+    {
+      "src": "IMF",
+      "dst": "Pope",
+      "gnn_score": 0.9999994039535522,
+      "correlation": 0.72,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "US Treasury",
+      "dst": "Ground Force",
+      "gnn_score": 0.9999986886978149,
+      "correlation": 0.74,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "Temasek",
+      "dst": "WHO",
+      "gnn_score": 0.9999980926513672,
+      "correlation": 0.65,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "Bank",
+      "dst": "NATO",
+      "gnn_score": 0.9999977350234985,
+      "correlation": 0.7,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "Bank",
+      "dst": "IMF",
+      "gnn_score": 0.9999974966049194,
+      "correlation": 0.72,
+      "actual": 1,
+      "type": "identity"
+    },
+    {
+      "src": "SWIFT",
+      "dst": "OPEC",
+      "gnn_score": 0.9999940395355225,
+      "correlation": 0.75,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "Federal Reserve",
+      "dst": "SWIFT",
+      "gnn_score": 0.9999910593032837,
+      "correlation": 0.85,
+      "actual": 1,
+      "type": "identity"
+    },
+    {
+      "src": "EU Parliament",
+      "dst": "Iran",
+      "gnn_score": 0.999990701675415,
+      "correlation": 0.69,
+      "actual": 1,
+      "type": "adjacency"
+    },
+    {
+      "src": "Trump",
+      "dst": "America",
+      "gnn_score": 0.9999901056289673,
+      "correlation": 0.79,
+      "actual": 1,
+      "type": "identity"
+    },
+    {
+      "src": "America",
+      "dst": "Iran",
+      "gnn_score": 0.999988317489624,
+      "correlation": 0.68,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "Federal Reserve",
+      "dst": "Stock Exchange",
+      "gnn_score": 0.9999829530715942,
+      "correlation": 0.82,
+      "actual": 1,
+      "type": "adjacency"
+    },
+    {
+      "src": "Stock Exchange",
+      "dst": "EU Parliament",
+      "gnn_score": 0.999980092048645,
+      "correlation": 0.71,
+      "actual": 1,
+      "type": "adjacency"
+    },
+    {
+      "src": "Ground Force",
+      "dst": "Operation Cycle",
+      "gnn_score": 0.9999781847000122,
+      "correlation": 0.76,
+      "actual": 1,
+      "type": "identity"
+    },
+    {
+      "src": "Senate",
+      "dst": "SWIFT",
+      "gnn_score": 0.9999769926071167,
+      "correlation": 0.74,
+      "actual": 1,
+      "type": "identity"
+    },
+    {
+      "src": "IMF",
+      "dst": "NATO",
+      "gnn_score": 0.9999716281890869,
+      "correlation": 0.78,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "NATO",
+      "dst": "Ground Force",
+      "gnn_score": 0.9999709129333496,
+      "correlation": 0.82,
+      "actual": 1,
+      "type": "identity"
+    },
+    {
+      "src": "OPEC",
+      "dst": "Iran",
+      "gnn_score": 0.9999656677246094,
+      "correlation": 0.72,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "WHO",
+      "dst": "Holy Father",
+      "gnn_score": 0.9999563694000244,
+      "correlation": 0.7,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "Solar",
+      "dst": "Al Aqsa",
+      "gnn_score": 0.999927282333374,
+      "correlation": 0.65,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "Trump",
+      "dst": "Electoral Cycle",
+      "gnn_score": 0.9999053478240967,
+      "correlation": 0.75,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "Pope",
+      "dst": "Holy Father",
+      "gnn_score": 0.9998974800109863,
+      "correlation": 0.88,
+      "actual": 1,
+      "type": "identity"
+    },
+    {
+      "src": "Rain",
+      "dst": "OPEC",
+      "gnn_score": 0.9998632669448853,
+      "correlation": 0.6,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "NATO",
+      "dst": "Operation Cycle",
+      "gnn_score": 0.999858021736145,
+      "correlation": 0.75,
+      "actual": 1,
+      "type": "identity"
+    },
+    {
+      "src": "Pope",
+      "dst": "Trump",
+      "gnn_score": 0.9998025298118591,
+      "correlation": 0.73,
+      "actual": 1,
+      "type": "multiplier"
+    },
+    {
+      "src": "Flood",
+      "dst": "Rain",
+      "gnn_score": 0.999606192111969,
+      "correlation": 0.75,
+      "actual": 1,
+      "type": "identity"
+    },
+    {
+      "src": "Pope",
+      "dst": "Al Aqsa",
+      "gnn_score": 0.0008221861207857728,
+      "correlation": 0.75,
+      "actual": 0,
+      "type": "identity"
+    },
+    {
+      "src": "Hurricane",
+      "dst": "Rain",
+      "gnn_score": 0.00038156373193487525,
+      "correlation": 0.82,
+      "actual": 0,
+      "type": "identity"
+    },
+    {
+      "src": "Senate",
+      "dst": "NATO",
+      "gnn_score": 0.0002490617334842682,
+      "correlation": 0.76,
+      "actual": 0,
+      "type": "multiplier"
+    },
+    {
+      "src": "OPEC",
+      "dst": "Temasek",
+      "gnn_score": 0.0002487321035005152,
+      "correlation": 0.68,
+      "actual": 0,
+      "type": "multiplier"
+    },
+    {
+      "src": "NATO",
+      "dst": "Senate",
+      "gnn_score": 0.00019345208420418203,
+      "correlation": 0.7,
+      "actual": 0,
+      "type": "adjacency"
+    },
+    {
+      "src": "Al Aqsa",
+      "dst": "Iran",
+      "gnn_score": 0.00019133294699713588,
+      "correlation": 0.71,
+      "actual": 0,
+      "type": "multiplier"
+    },
+    {
+      "src": "Federal Reserve",
+      "dst": "X-energy",
+      "gnn_score": 0.00017080680117942393,
+      "correlation": 0.8,
+      "actual": 0,
+      "type": "adjacency"
+    },
+    {
+      "src": "Trump",
+      "dst": "Policy Turn",
+      "gnn_score": 7.84362418926321e-05,
+      "correlation": 0.72,
+      "actual": 0,
+      "type": "identity"
+    },
+    {
+      "src": "Hurricane",
+      "dst": "Flood",
+      "gnn_score": 6.768209277652204e-05,
+      "correlation": 0.78,
+      "actual": 0,
+      "type": "identity"
+    },
+    {
+      "src": "Policy Turn",
+      "dst": "Electoral Cycle",
+      "gnn_score": 6.248628778848797e-05,
+      "correlation": 0.71,
+      "actual": 0,
+      "type": "identity"
+    },
+    {
+      "src": "Federal Reserve",
+      "dst": "IMF",
+      "gnn_score": 6.041403321432881e-05,
+      "correlation": 0.78,
+      "actual": 0,
+      "type": "multiplier"
+    },
+    {
+      "src": "Solar",
+      "dst": "Bitcoin",
+      "gnn_score": 1.4496924904960906e-06,
+      "correlation": 0.62,
+      "actual": 0,
+      "type": "multiplier"
+    },
+    {
+      "src": "Stock Exchange",
+      "dst": "Stagflation",
+      "gnn_score": 6.798544518460403e-07,
+      "correlation": 0.76,
+      "actual": 0,
+      "type": "identity"
+    },
+    {
+      "src": "Stock Exchange",
+      "dst": "Nasdaq",
+      "gnn_score": 6.005991508573061e-07,
+      "correlation": 0.88,
+      "actual": 0,
+      "type": "identity"
+    },
+    {
+      "src": "SWIFT",
+      "dst": "Bitcoin",
+      "gnn_score": 6.487545078925905e-08,
+      "correlation": 0.7,
+      "actual": 0,
+      "type": "identity"
+    },
+    {
+      "src": "Bitcoin",
+      "dst": "Nasdaq",
+      "gnn_score": 2.0922476196005846e-08,
+      "correlation": 0.7,
+      "actual": 0,
+      "type": "multiplier"
+    }
+  ],
+  "engine_v5_comparison": {
+    "engine_v5": {
+      "convergence_rate": 0.458,
+      "critical_days": 716,
+      "high_days": 338,
+      "total_signals": 1054,
+      "avg_active_windows": 1.541,
+      "binomial_p": 0.0,
+      "runs_test_clustered": true
+    },
+    "gnn_v22": {
+      "auc": 1.0,
+      "f1": 1.0
+    }
+  }
+}

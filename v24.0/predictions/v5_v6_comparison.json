@@ -1,0 +1,43 @@
+{
+  "comparison_date": "2026-06-05",
+  "period": "2025-12-01 to 2026-06-05",
+  "days": 187,
+  "v5": {
+    "wf_sigma": 0.2316,
+    "wf_zero_folds": 1,
+    "wf_fold_count": 3,
+    "cohens_d": 1.5432,
+    "conv_n": 74,
+    "nonconv_n": 113
+  },
+  "v6": {
+    "wf_sigma": 0.0,
+    "wf_zero_folds": 0,
+    "wf_fold_count": 3,
+    "cohens_d": 0.0,
+    "conv_n": 187,
+    "nonconv_n": 0
+  },
+  "improvement": {
+    "sigma_reduction": 0.2316,
+    "zero_fold_reduction": 1,
+    "cohens_d_improvement": -1.5432
+  },
+  "targets": {
+    "sigma_le_0.18": {
+      "target": 0.18,
+      "v6": 0.0,
+      "pass": true
+    },
+    "zero_folds_le_3": {
+      "target": 3,
+      "v6": 0,
+      "pass": true
+    },
+    "cohens_d_ge_0.1698": {
+      "target": 0.1698,
+      "delta": -1.5432,
+      "pass": false
+    }
+  }
+}

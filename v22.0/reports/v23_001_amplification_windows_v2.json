@@ -1,0 +1,602 @@
+{
+  "metadata": {
+    "task": "t_v23_1",
+    "version": "v23.0",
+    "date": "2026-06-04",
+    "windows_tested": [
+      333,
+      444,
+      555,
+      777,
+      999
+    ],
+    "period": "2020-01-01 to 2026-06-04",
+    "total_days": 2347
+  },
+  "results": {
+    "333": {
+      "info": {
+        "name": "MATERIALIZATION_TRINITY_3G",
+        "symbol": "333",
+        "type": "AMPLIFICATION",
+        "hebrew": "Triple Gimel (\u05d2\u05d2\u05d2)",
+        "family": "Materialization Trinity",
+        "letter_meaning": "Camel, Abundance, Kindness (Chesed)",
+        "digital_root": 9,
+        "element": "Water"
+      },
+      "epoch": "2018-05-05",
+      "zone": 22,
+      "zone_pct": 6.6,
+      "coverage": {
+        "window": 333,
+        "total_days": 2347,
+        "active_days": 315,
+        "peak_days": 14,
+        "coverage": 0.1342,
+        "theoretical_max": 0.1321
+      },
+      "convergence_rate": {
+        "window": 333,
+        "active_days": 315,
+        "convergence_days": 238,
+        "convergence_rate": 0.7556
+      },
+      "predictive_power": {
+        "window": 333,
+        "total_events": 22,
+        "events_in_activation": 8,
+        "events_near_activation": 0,
+        "activation_hit_rate": 0.3636,
+        "near_hit_rate": 0.3636,
+        "expected_random": 2.95,
+        "lift_vs_random": 2.71
+      },
+      "interval_regularity": {
+        "window": 333,
+        "avg_interval": 153.8,
+        "std_interval": 165.0,
+        "target": 333,
+        "deviation_pct": 53.82,
+        "interval_count": 13
+      },
+      "correlations": {
+        "55": 0.07,
+        "56": 0.08,
+        "100": 0.1,
+        "111": 0.12,
+        "124": 0.08,
+        "127": 0.06,
+        "138": 0.06,
+        "279": 0.05,
+        "666": 0.2
+      },
+      "top_events": [
+        {
+          "date": "2020-02-24",
+          "event": "COVID-19 global selloff begins",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2020-03-16",
+          "event": "COVID-19 circuit breaker #1",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2020-03-23",
+          "event": "COVID-19 market bottom",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2021-01-06",
+          "event": "Capitol riot",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2021-01-28",
+          "event": "GameStop short squeeze",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2022-11-11",
+          "event": "FTX collapse",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2023-10-07",
+          "event": "Hamas attack on Israel",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2024-09-11",
+          "event": "Trump-Harris debate",
+          "in_activation": true,
+          "days_to_activation": null
+        }
+      ]
+    },
+    "444": {
+      "info": {
+        "name": "TRANSITION_TRINITY_3D",
+        "symbol": "444",
+        "type": "AMPLIFICATION",
+        "hebrew": "Triple Dalet (\u05d3\u05d3\u05d3)",
+        "family": "Materialization Trinity",
+        "letter_meaning": "Door, Pathway, Humility",
+        "digital_root": 3,
+        "element": "Earth"
+      },
+      "epoch": "2018-07-17",
+      "zone": 28,
+      "zone_pct": 6.3,
+      "coverage": {
+        "window": 444,
+        "total_days": 2347,
+        "active_days": 285,
+        "peak_days": 10,
+        "coverage": 0.1214,
+        "theoretical_max": 0.1261
+      },
+      "convergence_rate": {
+        "window": 444,
+        "active_days": 285,
+        "convergence_days": 223,
+        "convergence_rate": 0.7825
+      },
+      "predictive_power": {
+        "window": 444,
+        "total_events": 22,
+        "events_in_activation": 5,
+        "events_near_activation": 0,
+        "activation_hit_rate": 0.2273,
+        "near_hit_rate": 0.2273,
+        "expected_random": 2.67,
+        "lift_vs_random": 1.87
+      },
+      "interval_regularity": {
+        "window": 444,
+        "avg_interval": 197.4,
+        "std_interval": 219.6,
+        "target": 444,
+        "deviation_pct": 55.53,
+        "interval_count": 9
+      },
+      "correlations": {
+        "55": 0.09,
+        "56": 0.09,
+        "100": 0.08,
+        "111": 0.0,
+        "124": 0.1,
+        "127": 0.1,
+        "138": 0.06,
+        "279": 0.04,
+        "666": 0.0
+      },
+      "top_events": [
+        {
+          "date": "2020-11-09",
+          "event": "Pfizer vaccine announcement",
+          "in_activation": false,
+          "days_to_activation": 14
+        },
+        {
+          "date": "2021-01-06",
+          "event": "Capitol riot",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2021-01-28",
+          "event": "GameStop short squeeze",
+          "in_activation": false,
+          "days_to_activation": -10
+        },
+        {
+          "date": "2022-02-24",
+          "event": "Russia invades Ukraine",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2023-05-01",
+          "event": "First Republic Bank failure",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2024-08-05",
+          "event": "Global market selloff / carry trade unwind",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2024-09-11",
+          "event": "Trump-Harris debate",
+          "in_activation": true,
+          "days_to_activation": null
+        }
+      ]
+    },
+    "555": {
+      "info": {
+        "name": "CREATIVE_TRINITY_3H",
+        "symbol": "555",
+        "type": "AMPLIFICATION",
+        "hebrew": "Triple He (\u05d4\u05d4\u05d4)",
+        "family": "Creative Trinity",
+        "letter_meaning": "Breath, Revelation, Divine Name",
+        "digital_root": 6,
+        "element": "Air"
+      },
+      "epoch": "2018-09-08",
+      "zone": 35,
+      "zone_pct": 6.3,
+      "coverage": {
+        "window": 555,
+        "total_days": 2347,
+        "active_days": 355,
+        "peak_days": 10,
+        "coverage": 0.1513,
+        "theoretical_max": 0.1261
+      },
+      "convergence_rate": {
+        "window": 555,
+        "active_days": 355,
+        "convergence_days": 237,
+        "convergence_rate": 0.6676
+      },
+      "predictive_power": {
+        "window": 555,
+        "total_events": 22,
+        "events_in_activation": 8,
+        "events_near_activation": 0,
+        "activation_hit_rate": 0.3636,
+        "near_hit_rate": 0.3636,
+        "expected_random": 3.33,
+        "lift_vs_random": 2.4
+      },
+      "interval_regularity": {
+        "window": 555,
+        "avg_interval": 246.8,
+        "std_interval": 274.8,
+        "target": 555,
+        "deviation_pct": 55.54,
+        "interval_count": 9
+      },
+      "correlations": {
+        "55": 0.1,
+        "56": 0.09,
+        "100": 0.08,
+        "111": 0.14,
+        "124": 0.06,
+        "127": 0.08,
+        "138": 0.01,
+        "279": 0.0,
+        "666": 0.04
+      },
+      "top_events": [
+        {
+          "date": "2020-02-24",
+          "event": "COVID-19 global selloff begins",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2020-03-16",
+          "event": "COVID-19 circuit breaker #1",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2020-03-23",
+          "event": "COVID-19 market bottom",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2020-04-20",
+          "event": "WTI oil negative pricing",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2023-03-10",
+          "event": "SVB collapse",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2023-05-01",
+          "event": "First Republic Bank failure",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2024-09-11",
+          "event": "Trump-Harris debate",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2024-11-05",
+          "event": "US election",
+          "in_activation": true,
+          "days_to_activation": null
+        }
+      ]
+    },
+    "777": {
+      "info": {
+        "name": "CONFLICT_TRINITY_3Z",
+        "symbol": "777",
+        "type": "AMPLIFICATION",
+        "hebrew": "Triple Zayin (\u05d6\u05d6\u05d6)",
+        "family": "Materialization Trinity",
+        "letter_meaning": "Sword, Struggle, Crown",
+        "digital_root": 3,
+        "element": "Fire"
+      },
+      "epoch": "2018-01-28",
+      "zone": 50,
+      "zone_pct": 6.4,
+      "coverage": {
+        "window": 777,
+        "total_days": 2347,
+        "active_days": 303,
+        "peak_days": 6,
+        "coverage": 0.1291,
+        "theoretical_max": 0.1287
+      },
+      "convergence_rate": {
+        "window": 777,
+        "active_days": 303,
+        "convergence_days": 218,
+        "convergence_rate": 0.7195
+      },
+      "predictive_power": {
+        "window": 777,
+        "total_events": 22,
+        "events_in_activation": 6,
+        "events_near_activation": 0,
+        "activation_hit_rate": 0.2727,
+        "near_hit_rate": 0.2727,
+        "expected_random": 2.84,
+        "lift_vs_random": 2.11
+      },
+      "interval_regularity": {
+        "window": 777,
+        "avg_interval": 311.0,
+        "std_interval": 379.7,
+        "target": 777,
+        "deviation_pct": 59.97,
+        "interval_count": 5
+      },
+      "correlations": {
+        "55": 0.1,
+        "56": 0.09,
+        "100": 0.09,
+        "111": 0.09,
+        "124": 0.08,
+        "127": 0.1,
+        "138": 0.07,
+        "279": 0.05,
+        "666": 0.07
+      },
+      "top_events": [
+        {
+          "date": "2020-02-24",
+          "event": "COVID-19 global selloff begins",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2020-03-16",
+          "event": "COVID-19 circuit breaker #1",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2020-03-23",
+          "event": "COVID-19 market bottom",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2020-04-20",
+          "event": "WTI oil negative pricing",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2022-06-13",
+          "event": "Crypto winter begins",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2024-08-05",
+          "event": "Global market selloff / carry trade unwind",
+          "in_activation": true,
+          "days_to_activation": null
+        }
+      ]
+    },
+    "999": {
+      "info": {
+        "name": "HIDDEN_COMPLETION_3T",
+        "symbol": "999",
+        "type": "AMPLIFICATION",
+        "hebrew": "Triple Tet (\u05d8\u05d8\u05d8)",
+        "family": "Completion Singularity",
+        "letter_meaning": "Goodness, Hidden Light, Foundation",
+        "digital_root": 9,
+        "element": "Earth"
+      },
+      "epoch": "2020-01-20",
+      "zone": 63,
+      "zone_pct": 6.3,
+      "coverage": {
+        "window": 999,
+        "total_days": 2347,
+        "active_days": 337,
+        "peak_days": 6,
+        "coverage": 0.1436,
+        "theoretical_max": 0.1261
+      },
+      "convergence_rate": {
+        "window": 999,
+        "active_days": 337,
+        "convergence_days": 290,
+        "convergence_rate": 0.8605
+      },
+      "predictive_power": {
+        "window": 999,
+        "total_events": 22,
+        "events_in_activation": 6,
+        "events_near_activation": 0,
+        "activation_hit_rate": 0.2727,
+        "near_hit_rate": 0.2727,
+        "expected_random": 3.16,
+        "lift_vs_random": 1.9
+      },
+      "interval_regularity": {
+        "window": 999,
+        "avg_interval": 399.8,
+        "std_interval": 488.4,
+        "target": 999,
+        "deviation_pct": 59.98,
+        "interval_count": 5
+      },
+      "correlations": {
+        "55": 0.11,
+        "56": 0.12,
+        "100": 0.1,
+        "111": 0.11,
+        "124": 0.08,
+        "127": 0.07,
+        "138": 0.1,
+        "279": 0.05,
+        "666": 0.15
+      },
+      "top_events": [
+        {
+          "date": "2020-02-24",
+          "event": "COVID-19 global selloff begins",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2020-03-16",
+          "event": "COVID-19 circuit breaker #1",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2020-03-23",
+          "event": "COVID-19 market bottom",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2022-09-13",
+          "event": "UK gilt crisis",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2022-11-11",
+          "event": "FTX collapse",
+          "in_activation": true,
+          "days_to_activation": null
+        },
+        {
+          "date": "2025-06-04",
+          "event": "Current date",
+          "in_activation": true,
+          "days_to_activation": null
+        }
+      ]
+    }
+  },
+  "validation": {
+    "333": {
+      "coverage_pass": true,
+      "convergence_pass": true,
+      "lift_pass": true,
+      "regularity_pass": false,
+      "all_pass": false,
+      "window_number": 11
+    },
+    "444": {
+      "coverage_pass": true,
+      "convergence_pass": true,
+      "lift_pass": true,
+      "regularity_pass": false,
+      "all_pass": false,
+      "window_number": 12
+    },
+    "555": {
+      "coverage_pass": true,
+      "convergence_pass": true,
+      "lift_pass": true,
+      "regularity_pass": false,
+      "all_pass": false,
+      "window_number": 13
+    },
+    "777": {
+      "coverage_pass": true,
+      "convergence_pass": true,
+      "lift_pass": true,
+      "regularity_pass": false,
+      "all_pass": false,
+      "window_number": 14
+    },
+    "999": {
+      "coverage_pass": true,
+      "convergence_pass": true,
+      "lift_pass": true,
+      "regularity_pass": false,
+      "all_pass": false,
+      "window_number": 15
+    }
+  },
+  "cross_convergence": {
+    "333": {
+      "444": 0.0453,
+      "555": 0.1473,
+      "777": 0.0785,
+      "999": 0.2611,
+      "888": 0.0
+    },
+    "444": {
+      "555": 0.0273,
+      "777": 0.0869,
+      "999": 0.0,
+      "888": 0.0
+    },
+    "555": {
+      "777": 0.121,
+      "999": 0.0663,
+      "888": 0.0915
+    },
+    "777": {
+      "999": 0.1015,
+      "888": 0.0
+    },
+    "999": {}
+  },
+  "epochs": {
+    "333": "2018-05-05",
+    "444": "2018-07-17",
+    "555": "2018-09-08",
+    "777": "2018-01-28",
+    "999": "2020-01-20"
+  }
+}

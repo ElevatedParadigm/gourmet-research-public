@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOURMET v21.0 — Entity Oracle Dashboard</title>
+<style>
+    :root {
+        --bg: #0a0a0f;
+        --card: #12121a;
+        --border: #1e1e2e;
+        --text: #e0e0e8;
+        --muted: #6a6a7a;
+        --accent: #7c3aed;
+        --critical: #ef4444;
+        --high: #f59e0b;
+        --moderate: #3b82f6;
+        --low: #22c55e;
+        --minimal: #6b7280;
+        --active-glow: #22c55e33;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+    .header {
+        background: linear-gradient(135deg, #1a0a2e 0%, #0a0a0f 100%);
+        border-bottom: 2px solid var(--accent);
+        padding: 20px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .header h1 {
+        font-size: 20px;
+        color: var(--accent);
+        text-shadow: 0 0 20px #7c3aed44;
+    }
+    .header .meta { color: var(--muted); font-size: 11px; text-align: right; }
+    .stats-bar {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 12px;
+        padding: 16px 30px;
+        background: var(--card);
+        border-bottom: 1px solid var(--border);
+    }
+    .stat {
+        text-align: center;
+        padding: 10px;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+    }
+    .stat .value { font-size: 24px; font-weight: bold; }
+    .stat .label { font-size: 10px; color: var(--muted); text-transform: uppercase; }
+    .stat.entities .value { color: var(--accent); }
+    .stat.active .value { color: var(--low); }
+    .stat.critical .value { color: var(--critical); }
+    .stat.high .value { color: var(--high); }
+    .stat.convergences .value { color: var(--moderate); }
+
+    .container { padding: 20px 30px; }
+    .section { margin-bottom: 30px; }
+    .section h2 {
+        font-size: 14px;
+        color: var(--accent);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 12px;
+        padding-bottom: 6px;
+        border-bottom: 1px solid var(--border);
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 12px;
+    }
+    th {
+        background: var(--card);
+        color: var(--muted);
+        text-transform: uppercase;
+        font-size: 10px;
+        letter-spacing: 0.5px;
+        padding: 8px 10px;
+        text-align: left;
+        border-bottom: 2px solid var(--border);
+        position: sticky;
+        top: 0;
+    }
+    td {
+        padding: 6px 10px;
+        border-bottom: 1px solid var(--border);
+    }
+    tr:hover { background: #1a1a2e; }
+    tr.active { background: var(--active-glow); }
+    tr.inactive { opacity: 0.6; }
+    tr.critical { border-left: 3px solid var(--critical); }
+    tr.high { border-left: 3px solid var(--high); }
+    tr.moderate { border-left: 3px solid var(--moderate); }
+    tr.low { border-left: 3px solid var(--low); }
+    tr.minimal { border-left: 3px solid var(--minimal); }
+
+    .tier {
+        display: inline-block;
+        padding: 2px 8px;
+        border-radius: 3px;
+        font-size: 10px;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+    .tier.critical { background: #ef444422; color: var(--critical); border: 1px solid var(--critical); }
+    .tier.high { background: #f59e0b22; color: var(--high); border: 1px solid var(--high); }
+    .tier.moderate { background: #3b82f622; color: var(--moderate); border: 1px solid var(--moderate); }
+    .tier.low { background: #22c55e22; color: var(--low); border: 1px solid var(--low); }
+    .tier.minimal { background: #6b728022; color: var(--minimal); border: 1px solid var(--minimal); }
+
+    code {
+        background: #1e1e2e;
+        padding: 1px 5px;
+        border-radius: 3px;
+        font-size: 11px;
+    }
+    .footer {
+        text-align: center;
+        padding: 20px;
+        color: var(--muted);
+        font-size: 10px;
+        border-top: 1px solid var(--border);
+    }
+    .gematria {
+        font-size: 10px;
+        color: var(--muted);
+        font-style: italic;
+    }
+</style>
+</head>
+<body>
+<div class="header">
+    <div>
+        <h1>GOURMET v21.0 — Entity Oracle Signal Dashboard</h1>
+        <div style="margin-top:4px; color:var(--muted); font-size:11px;">
+            22 Entity Mappings | 9 Temporal Windows | Real-Time Market Data
+        </div>
+    </div>
+    <div class="meta">
+        <div>Date: 2026-06-04</div>
+        <div>Generated: 2026-06-04 15:38:50 UTC</div>
+        <div>Engine: v21.0 | Model: entity_oracle_system.py</div>
+    </div>
+</div>
+
+<div class="stats-bar">
+    <div class="stat entities"><div class="value">22</div><div class="label">Entities</div></div>
+    <div class="stat active"><div class="value">5</div><div class="label">Temporally Active</div></div>
+    <div class="stat critical"><div class="value">0</div><div class="label">CRITICAL Signals</div></div>
+    <div class="stat high"><div class="value">0</div><div class="label">HIGH Signals</div></div>
+    <div class="stat convergences"><div class="value">0</div><div class="label">Convergences</div></div>
+</div>
+
+<div class="container">
+
+<div class="section">
+    <h2>Entity Signal Status</h2>
+    <table>
+    <thead>
+        <tr>
+            <th>Entity</th><th>ID</th><th>Symbol</th><th>Domain</th>
+            <th>Conf</th><th>Active</th><th>Phase</th>
+            <th>Price/Status</th><th>Identity %</th><th>Threshold</th>
+            <th>Convergences</th><th>Strength</th><th>Tier</th>
+        </tr>
+    </thead>
+    <tbody>
+    
+        <tr class="minimal">
+            <td><strong>VIX (Volatility Index)</strong></td>
+            <td>ENT-001</td>
+            <td><code>55</code></td>
+            <td>economic</td>
+            <td>0.97</td>
+            <td class="active">ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.3000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>S&P 500 (SPY)</strong></td>
+            <td>ENT-002</td>
+            <td><code>55</code></td>
+            <td>economic</td>
+            <td>0.88</td>
+            <td class="active">ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>$755.57</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.3000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>NATO Operations</strong></td>
+            <td>ENT-015</td>
+            <td><code>55</code></td>
+            <td>military</td>
+            <td>0.85</td>
+            <td class="active">ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.3000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Surah Ar-Rahman (Quran 55)</strong></td>
+            <td>ENT-020</td>
+            <td><code>55</code></td>
+            <td>religious</td>
+            <td>0.95</td>
+            <td class="active">ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>STATIC</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.3000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Mayon Volcano</strong></td>
+            <td>ENT-021</td>
+            <td><code>55</code></td>
+            <td>elements</td>
+            <td>0.82</td>
+            <td class="active">ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.3000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Nasdaq Composite</strong></td>
+            <td>ENT-003</td>
+            <td><code>56</code></td>
+            <td>economic</td>
+            <td>0.74</td>
+            <td class="inactive">—</td>
+            <td>CONVERGENCE</td>
+            <td>$26781.75</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Bitcoin (BTC)</strong></td>
+            <td>ENT-004</td>
+            <td><code>963</code></td>
+            <td>economic</td>
+            <td>0.70</td>
+            <td class="inactive">—</td>
+            <td>N/A</td>
+            <td>$63801.66</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Federal Funds Rate</strong></td>
+            <td>ENT-005</td>
+            <td><code>100</code></td>
+            <td>economic</td>
+            <td>0.76</td>
+            <td class="inactive">—</td>
+            <td>CONVERGENCE</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>US Dollar Index (DXY)</strong></td>
+            <td>ENT-006</td>
+            <td><code>127</code></td>
+            <td>economic</td>
+            <td>0.79</td>
+            <td class="inactive">—</td>
+            <td>LATE_CYCLE</td>
+            <td>$99.36</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Gold (GLD)</strong></td>
+            <td>ENT-007</td>
+            <td><code>279</code></td>
+            <td>economic</td>
+            <td>0.69</td>
+            <td class="inactive">—</td>
+            <td>CONVERGENCE</td>
+            <td>$410.61</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>10-Year Treasury Yield</strong></td>
+            <td>ENT-008</td>
+            <td><code>138</code></td>
+            <td>economic</td>
+            <td>0.85</td>
+            <td class="inactive">—</td>
+            <td>LATE_CYCLE</td>
+            <td>$4.46</td>
+            <td>N/A</td>
+            <td>below</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>US Senate</strong></td>
+            <td>ENT-009</td>
+            <td><code>100</code></td>
+            <td>political</td>
+            <td>0.80</td>
+            <td class="inactive">—</td>
+            <td>CONVERGENCE</td>
+            <td>CALENDAR</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Pope Leo XIV</strong></td>
+            <td>ENT-010</td>
+            <td><code>124</code></td>
+            <td>religious</td>
+            <td>0.92</td>
+            <td class="inactive">—</td>
+            <td>LATE_CYCLE</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Marco Rubio</strong></td>
+            <td>ENT-011</td>
+            <td><code>124</code></td>
+            <td>political</td>
+            <td>0.85</td>
+            <td class="inactive">—</td>
+            <td>LATE_CYCLE</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Executive Orders</strong></td>
+            <td>ENT-012</td>
+            <td><code>111</code></td>
+            <td>political</td>
+            <td>0.82</td>
+            <td class="inactive">—</td>
+            <td>MID_CYCLE</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>US Sanctions</strong></td>
+            <td>ENT-013</td>
+            <td><code>111</code></td>
+            <td>political</td>
+            <td>0.80</td>
+            <td class="inactive">—</td>
+            <td>MID_CYCLE</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Iran (Geopolitical Bridge)</strong></td>
+            <td>ENT-014</td>
+            <td><code>124</code></td>
+            <td>military</td>
+            <td>0.88</td>
+            <td class="inactive">—</td>
+            <td>LATE_CYCLE</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>127th Military Intelligence</strong></td>
+            <td>ENT-016</td>
+            <td><code>127</code></td>
+            <td>military</td>
+            <td>0.82</td>
+            <td class="inactive">—</td>
+            <td>LATE_CYCLE</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Weapons Systems</strong></td>
+            <td>ENT-017</td>
+            <td><code>111</code></td>
+            <td>military</td>
+            <td>0.78</td>
+            <td class="inactive">—</td>
+            <td>MID_CYCLE</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Jerusalem / Al Aqsa</strong></td>
+            <td>ENT-018</td>
+            <td><code>963</code></td>
+            <td>religious</td>
+            <td>0.85</td>
+            <td class="inactive">—</td>
+            <td>N/A</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Vatican</strong></td>
+            <td>ENT-019</td>
+            <td><code>124</code></td>
+            <td>religious</td>
+            <td>0.88</td>
+            <td class="inactive">—</td>
+            <td>LATE_CYCLE</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Hurricane Season</strong></td>
+            <td>ENT-022</td>
+            <td><code>124</code></td>
+            <td>elements</td>
+            <td>0.78</td>
+            <td class="inactive">—</td>
+            <td>LATE_CYCLE</td>
+            <td>NEWS</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>0</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+    </tbody>
+    </table>
+</div>
+
+<div class="section">
+    <h2>Window Convergences</h2>
+    <table>
+    <thead><tr><th>Pair</th><th>Correlation</th><th>Tier</th></tr></thead>
+    <tbody></tbody>
+    </table>
+</div>
+
+<div class="section">
+    <h2>Temporal Window Status</h2>
+    <table>
+    <thead><tr><th>Window</th><th>Active</th><th>Phase</th><th>Position</th><th>Days to Next</th><th>Cycle</th><th>Peak</th></tr></thead>
+    <tbody>
+        <tr>
+            <td><strong>55-day</strong></td>
+            <td class="active">ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>50</td>
+            <td>5</td>
+            <td>15</td>
+            <td>—</td>
+        </tr>
+        <tr>
+            <td><strong>56-day</strong></td>
+            <td class="inactive">inactive</td>
+            <td>CONVERGENCE</td>
+            <td>34</td>
+            <td>22</td>
+            <td>15</td>
+            <td>—</td>
+        </tr>
+        <tr>
+            <td><strong>100-day</strong></td>
+            <td class="inactive">inactive</td>
+            <td>CONVERGENCE</td>
+            <td>66</td>
+            <td>34</td>
+            <td>8</td>
+            <td>—</td>
+        </tr>
+        <tr>
+            <td><strong>111-day</strong></td>
+            <td class="inactive">inactive</td>
+            <td>MID_CYCLE</td>
+            <td>45</td>
+            <td>66</td>
+            <td>7</td>
+            <td>—</td>
+        </tr>
+        <tr>
+            <td><strong>124-day</strong></td>
+            <td class="inactive">inactive</td>
+            <td>LATE_CYCLE</td>
+            <td>110</td>
+            <td>14</td>
+            <td>6</td>
+            <td>—</td>
+        </tr>
+        <tr>
+            <td><strong>127-day</strong></td>
+            <td class="inactive">inactive</td>
+            <td>LATE_CYCLE</td>
+            <td>97</td>
+            <td>30</td>
+            <td>6</td>
+            <td>—</td>
+        </tr>
+        <tr>
+            <td><strong>138-day</strong></td>
+            <td class="inactive">inactive</td>
+            <td>LATE_CYCLE</td>
+            <td>104</td>
+            <td>34</td>
+            <td>5</td>
+            <td>—</td>
+        </tr>
+        <tr>
+            <td><strong>279-day</strong></td>
+            <td class="inactive">inactive</td>
+            <td>CONVERGENCE</td>
+            <td>175</td>
+            <td>104</td>
+            <td>2</td>
+            <td>—</td>
+        </tr>
+        <tr>
+            <td><strong>666-day</strong></td>
+            <td class="inactive">inactive</td>
+            <td>MID_CYCLE</td>
+            <td>307</td>
+            <td>359</td>
+            <td>0</td>
+            <td>—</td>
+        </tr></tbody>
+    </table>
+</div>
+
+</div>
+
+<div class="footer">
+    GOURMET v21.0 Entity Oracle System | Task t_v21_7 | Knowledge is commons — access is obligation
+</div>
+</body>
+</html>

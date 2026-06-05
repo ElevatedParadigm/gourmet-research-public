@@ -1,0 +1,25 @@
+{
+  "period": "2025-12-01 to 2026-06-04",
+  "total_days": 186,
+  "mean_conv_rate": 0.4528,
+  "std_conv_rate": 0.0503,
+  "regime_distribution": {
+    "HIGH_CONV": 8,
+    "MODERATE_CONV": 178
+  },
+  "transitions": [
+    {
+      "date": "2025-12-01",
+      "from": "STABLE",
+      "to": "HIGH_CONV",
+      "ema_rate": 0.5833
+    },
+    {
+      "date": "2025-12-09",
+      "from": "HIGH_CONV",
+      "to": "MODERATE_CONV",
+      "ema_rate": 0.4866
+    }
+  ],
+  "transition_count": 2
+}

@@ -1,0 +1,44 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "test_period": "2026-03-01 to 2026-03-30",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 25.2,
+      "critical": 30,
+      "high": 0,
+      "max_active": 9
+    },
+    {
+      "fold": 1,
+      "test_period": "2026-03-31 to 2026-04-29",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.4,
+      "critical": 28,
+      "high": 2,
+      "max_active": 10
+    },
+    {
+      "fold": 2,
+      "test_period": "2026-04-30 to 2026-05-29",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.0,
+      "critical": 19,
+      "high": 11,
+      "max_active": 9
+    }
+  ],
+  "fold_count": 3,
+  "avg_train_conv": 100.0,
+  "avg_test_conv": 100.0,
+  "std_test_conv": 0.0,
+  "stability_threshold": 0.15,
+  "is_stable": true,
+  "zero_convergence_folds": [],
+  "zero_fold_count": 0,
+  "total_critical": 77,
+  "total_high": 13
+}

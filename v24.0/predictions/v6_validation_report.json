@@ -1,0 +1,222 @@
+{
+  "validation_date": "2026-06-04",
+  "engine": "V6",
+  "version": "v24.0",
+  "backtest": {
+    "period": "2025-12-01 to 2026-06-04",
+    "total_days": 186,
+    "active_pct": 1.0,
+    "convergence_pct": 1.0,
+    "critical_days": 148,
+    "high_days": 38,
+    "total_signals": 186,
+    "avg_active_windows": 5.941,
+    "max_active_windows": 11,
+    "cohens_d": 0,
+    "window_pass": 15,
+    "window_warn": 10
+  },
+  "walk_forward": {
+    "fold_count": 3,
+    "avg_train_conv_pct": 100.0,
+    "avg_test_conv_pct": 100.0,
+    "sigma": 0.0,
+    "is_stable": true,
+    "zero_fold_count": 0,
+    "total_critical": 77,
+    "total_high": 13
+  },
+  "target_comparison": {
+    "wf_sigma": {
+      "v5": 0.27,
+      "target": 0.18,
+      "v6": 0.0,
+      "pass": true
+    },
+    "zero_folds": {
+      "v5": 6,
+      "target_max": 3,
+      "v6": 0,
+      "pass": true
+    },
+    "cohens_d_target": 0.1698,
+    "cohens_d_note": "V5 baseline needed for comparison"
+  },
+  "window_coverage": {
+    "1": {
+      "active_days": 186,
+      "peak_days": 186,
+      "coverage": 1.0,
+      "target": 0.3,
+      "status": "PASS"
+    },
+    "6": {
+      "active_days": 186,
+      "peak_days": 62,
+      "coverage": 1.0,
+      "target": 0.3,
+      "status": "PASS"
+    },
+    "20": {
+      "active_days": 63,
+      "peak_days": 18,
+      "coverage": 0.3387,
+      "target": 0.3,
+      "status": "PASS"
+    },
+    "30": {
+      "active_days": 59,
+      "peak_days": 14,
+      "coverage": 0.3172,
+      "target": 0.2667,
+      "status": "PASS"
+    },
+    "40": {
+      "active_days": 36,
+      "peak_days": 8,
+      "coverage": 0.1935,
+      "target": 0.25,
+      "status": "WARN"
+    },
+    "50": {
+      "active_days": 36,
+      "peak_days": 8,
+      "coverage": 0.1935,
+      "target": 0.2,
+      "status": "PASS"
+    },
+    "55": {
+      "active_days": 48,
+      "peak_days": 6,
+      "coverage": 0.2581,
+      "target": 0.2909,
+      "status": "PASS"
+    },
+    "56": {
+      "active_days": 45,
+      "peak_days": 6,
+      "coverage": 0.2419,
+      "target": 0.2857,
+      "status": "PASS"
+    },
+    "70": {
+      "active_days": 85,
+      "peak_days": 2,
+      "coverage": 0.457,
+      "target": 0.2286,
+      "status": "PASS"
+    },
+    "100": {
+      "active_days": 34,
+      "peak_days": 4,
+      "coverage": 0.1828,
+      "target": 0.18,
+      "status": "PASS"
+    },
+    "111": {
+      "active_days": 34,
+      "peak_days": 4,
+      "coverage": 0.1828,
+      "target": 0.1622,
+      "status": "PASS"
+    },
+    "124": {
+      "active_days": 19,
+      "peak_days": 2,
+      "coverage": 0.1022,
+      "target": 0.1613,
+      "status": "WARN"
+    },
+    "127": {
+      "active_days": 19,
+      "peak_days": 2,
+      "coverage": 0.1022,
+      "target": 0.1575,
+      "status": "WARN"
+    },
+    "136": {
+      "active_days": 89,
+      "peak_days": 14,
+      "coverage": 0.4785,
+      "target": 0.1765,
+      "status": "PASS"
+    },
+    "138": {
+      "active_days": 19,
+      "peak_days": 2,
+      "coverage": 0.1022,
+      "target": 0.1449,
+      "status": "WARN"
+    },
+    "222": {
+      "active_days": 41,
+      "peak_days": 7,
+      "coverage": 0.2204,
+      "target": 0.1982,
+      "status": "PASS"
+    },
+    "279": {
+      "active_days": 22,
+      "peak_days": 2,
+      "coverage": 0.1183,
+      "target": 0.086,
+      "status": "PASS"
+    },
+    "333": {
+      "active_days": 0,
+      "peak_days": 0,
+      "coverage": 0.0,
+      "target": 0.1982,
+      "status": "WARN"
+    },
+    "400": {
+      "active_days": 37,
+      "peak_days": 2,
+      "coverage": 0.1989,
+      "target": 0.1,
+      "status": "PASS"
+    },
+    "444": {
+      "active_days": 0,
+      "peak_days": 0,
+      "coverage": 0.0,
+      "target": 0.1982,
+      "status": "WARN"
+    },
+    "555": {
+      "active_days": 7,
+      "peak_days": 0,
+      "coverage": 0.0376,
+      "target": 0.1982,
+      "status": "WARN"
+    },
+    "666": {
+      "active_days": 0,
+      "peak_days": 0,
+      "coverage": 0.0,
+      "target": 0.042,
+      "status": "WARN"
+    },
+    "777": {
+      "active_days": 0,
+      "peak_days": 0,
+      "coverage": 0.0,
+      "target": 0.1982,
+      "status": "WARN"
+    },
+    "888": {
+      "active_days": 0,
+      "peak_days": 0,
+      "coverage": 0.0,
+      "target": 0.1982,
+      "status": "WARN"
+    },
+    "999": {
+      "active_days": 40,
+      "peak_days": 7,
+      "coverage": 0.2151,
+      "target": 0.1982,
+      "status": "PASS"
+    }
+  }
+}

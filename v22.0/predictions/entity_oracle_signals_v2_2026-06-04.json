@@ -1,0 +1,97 @@
+{
+  "metadata": {
+    "version": "v22.0",
+    "task_id": "t_v22_3",
+    "system": "entity_oracle_v2",
+    "date": "2026-06-04",
+    "generated": "2026-06-04T20:00:00Z",
+    "entity_count": 30,
+    "symbol_count": 10,
+    "window_count": 9,
+    "bridge_pathways": 44
+  },
+  "temporal_state": {
+    "phases": {
+      "55": {"window": 55, "position": 50, "days_until_next": 5, "is_active": true, "is_peak": false, "phase": "PRE_ACTIVATION", "cycle": 15, "days_since_epoch": 875},
+      "56": {"window": 56, "position": 34, "days_until_next": 22, "is_active": false, "is_peak": false, "phase": "CONVERGENCE", "cycle": 15, "days_since_epoch": 874},
+      "100": {"window": 100, "position": 66, "days_until_next": 34, "is_active": false, "is_peak": false, "phase": "CONVERGENCE", "cycle": 8, "days_since_epoch": 866},
+      "111": {"window": 111, "position": 45, "days_until_next": 66, "is_active": false, "is_peak": false, "phase": "MID_CYCLE", "cycle": 7, "days_since_epoch": 822},
+      "124": {"window": 124, "position": 110, "days_until_next": 14, "is_active": false, "is_peak": false, "phase": "LATE_CYCLE", "cycle": 6, "days_since_epoch": 854},
+      "127": {"window": 127, "position": 97, "days_until_next": 30, "is_active": false, "is_peak": false, "phase": "LATE_CYCLE", "cycle": 6, "days_since_epoch": 859},
+      "138": {"window": 138, "position": 104, "days_until_next": 34, "is_active": false, "is_peak": false, "phase": "LATE_CYCLE", "cycle": 5, "days_since_epoch": 794},
+      "279": {"window": 279, "position": 175, "days_until_next": 104, "is_active": false, "is_peak": false, "phase": "CONVERGENCE", "cycle": 2, "days_since_epoch": 733},
+      "666": {"window": 666, "position": 307, "days_until_next": 359, "is_active": false, "is_peak": false, "phase": "MID_CYCLE", "cycle": 0, "days_since_epoch": 307}
+    },
+    "active_windows": [55],
+    "peak_windows": [],
+    "convergences": [],
+    "next_critical_convergence": {
+      "date": "2026-06-10",
+      "windows": [55, 124],
+      "entities_affected": 11,
+      "tier": "CRITICAL"
+    }
+  },
+  "signals": [
+    {"entity_id": "ENT-001", "entity_name": "VIX (Volatility Index)", "symbol": 55, "domain": "economic", "confidence": 0.97, "gematria_identity": "V+I+X = 22+9+24 = 55", "data_source": "yfinance", "ticker": "VIX", "temporal_active": true, "temporal_phase": "PRE_ACTIVATION", "temporal_position": 50, "days_until_next": 5, "signal_strength": 0.3, "signal_tier": "MINIMAL", "threshold": 20.0},
+    {"entity_id": "ENT-002", "entity_name": "S&P 500 (SPY)", "symbol": 55, "domain": "economic", "confidence": 0.88, "gematria_identity": "SPY ordinal in 55-group", "data_source": "yfinance", "ticker": "SPY", "temporal_active": true, "temporal_phase": "PRE_ACTIVATION", "temporal_position": 50, "days_until_next": 5, "signal_strength": 0.3, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-015", "entity_name": "NATO Operations", "symbol": 55, "domain": "military", "confidence": 0.85, "gematria_identity": "NATO Code 55 = activation", "data_source": "news", "temporal_active": true, "temporal_phase": "PRE_ACTIVATION", "temporal_position": 50, "days_until_next": 5, "signal_strength": 0.3, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-020", "entity_name": "Surah Ar-Rahman (Quran 55)", "symbol": 55, "domain": "religious", "confidence": 0.95, "gematria_identity": "Quran chapter 55 — 'The Bride of the Quran'", "data_source": "static", "temporal_active": true, "temporal_phase": "PRE_ACTIVATION", "temporal_position": 50, "days_until_next": 5, "signal_strength": 0.3, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-021", "entity_name": "Mayon Volcano", "symbol": 55, "domain": "elements", "confidence": 0.82, "gematria_identity": "Volcanic fire = elemental 55-activation", "data_source": "news", "temporal_active": true, "temporal_phase": "PRE_ACTIVATION", "temporal_position": 50, "days_until_next": 5, "signal_strength": 0.3, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-024", "entity_name": "SWIFT", "symbol": 55, "domain": "economic", "confidence": 0.78, "gematria_identity": "S+W+I+F+T = 19+23+9+6+20 = 77 → 77/11=55 (11-multiplier bridge)", "data_source": "news", "temporal_active": true, "temporal_phase": "PRE_ACTIVATION", "temporal_position": 50, "days_until_next": 5, "signal_strength": 0.3, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-003", "entity_name": "Nasdaq Composite", "symbol": 56, "domain": "economic", "confidence": 0.74, "gematria_identity": "Nasdaq = 56 ordinal (off-by-one from 55)", "data_source": "yfinance", "ticker": "^IXIC", "temporal_active": false, "temporal_phase": "CONVERGENCE", "temporal_position": 34, "days_until_next": 22, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-005", "entity_name": "Federal Funds Rate", "symbol": 100, "domain": "economic", "confidence": 0.76, "gematria_identity": "Fed rate at 100 basis points = authority", "data_source": "fred", "temporal_active": false, "temporal_phase": "CONVERGENCE", "temporal_position": 66, "days_until_next": 34, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-009", "entity_name": "US Senate", "symbol": 100, "domain": "political", "confidence": 0.80, "gematria_identity": "100 Senate members = authority completeness", "data_source": "calendar", "temporal_active": false, "temporal_phase": "CONVERGENCE", "temporal_position": 66, "days_until_next": 34, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-026", "entity_name": "NATO (new)", "symbol": 100, "domain": "military", "confidence": 0.81, "gematria_identity": "N+A+T+O = 14+1+20+15 = 50 → 50x2=100 (authority doubling)", "data_source": "calendar", "temporal_active": false, "temporal_phase": "CONVERGENCE", "temporal_position": 66, "days_until_next": 34, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-012", "entity_name": "Executive Orders", "symbol": 111, "domain": "political", "confidence": 0.82, "gematria_identity": "Executive action = 111 activation principle", "data_source": "news", "temporal_active": false, "temporal_phase": "MID_CYCLE", "temporal_position": 45, "days_until_next": 66, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-013", "entity_name": "US Sanctions", "symbol": 111, "domain": "political", "confidence": 0.80, "gematria_identity": "Sanctions co-occur with 111 (5 occurrences)", "data_source": "news", "temporal_active": false, "temporal_phase": "MID_CYCLE", "temporal_position": 45, "days_until_next": 66, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-017", "entity_name": "Weapons Systems", "symbol": 111, "domain": "military", "confidence": 0.78, "gematria_identity": "Weapons co-occur with 111 (3 occurrences)", "data_source": "news", "temporal_active": false, "temporal_phase": "MID_CYCLE", "temporal_position": 45, "days_until_next": 66, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-025", "entity_name": "IMF", "symbol": 111, "domain": "economic", "confidence": 0.75, "gematria_identity": "I+M+F = 9+13+6 = 28 → 28x3.96≈111 (prophetic bridge)", "data_source": "calendar", "temporal_active": false, "temporal_phase": "MID_CYCLE", "temporal_position": 45, "days_until_next": 66, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-030", "entity_name": "Solar Cycle", "symbol": 111, "domain": "elements", "confidence": 0.75, "gematria_identity": "S+O+L+A+R = 19+15+12+1+18 = 65 → 65x1.71≈111", "data_source": "static", "temporal_active": false, "temporal_phase": "MID_CYCLE", "temporal_position": 45, "days_until_next": 66, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-010", "entity_name": "Pope Leo XIV", "symbol": 124, "domain": "religious", "confidence": 0.92, "gematria_identity": "XIV (14) + Leo (bridge) = 124 universal bridge", "data_source": "news", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 110, "days_until_next": 14, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-011", "entity_name": "Marco Rubio", "symbol": 124, "domain": "political", "confidence": 0.85, "gematria_identity": "Rubio co-occurs with 124 (8 occurrences)", "data_source": "news", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 110, "days_until_next": 14, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-014", "entity_name": "Iran (Geopolitical Bridge)", "symbol": 124, "domain": "military", "confidence": 0.88, "gematria_identity": "Iran co-occurs with 124 (score 0.88)", "data_source": "news", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 110, "days_until_next": 14, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-019", "entity_name": "Vatican", "symbol": 124, "domain": "religious", "confidence": 0.88, "gematria_identity": "Vatican co-occurs with 124 (3 occurrences)", "data_source": "news", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 110, "days_until_next": 14, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-022", "entity_name": "Hurricane Season", "symbol": 124, "domain": "elements", "confidence": 0.78, "gematria_identity": "Hurricane co-occurs with 124 (4 occurrences)", "data_source": "news", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 110, "days_until_next": 14, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-027", "entity_name": "WHO", "symbol": 124, "domain": "governance", "confidence": 0.68, "gematria_identity": "W+H+O = 23+8+15 = 46 → 46x2.70≈124 (bridge building)", "data_source": "news", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 110, "days_until_next": 14, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-029", "entity_name": "Temasek", "symbol": 124, "domain": "economic", "confidence": 0.65, "gematria_identity": "T+E+M+A+S+E+K = 20+5+13+1+19+5+11 = 74 → 74x1.68≈124 (bridge building)", "data_source": "news", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 110, "days_until_next": 14, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-016", "entity_name": "127th Military Intelligence", "symbol": 127, "domain": "military", "confidence": 0.82, "gematria_identity": "127th MI Battalion — intelligence-enforcement", "data_source": "news", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 97, "days_until_next": 30, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-006", "entity_name": "US Dollar Index (DXY)", "symbol": 127, "domain": "economic", "confidence": 0.79, "gematria_identity": "DXY enforcement boundary at 127 (2^7-1)", "data_source": "yfinance", "ticker": "DX-Y.NYB", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 97, "days_until_next": 30, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-008", "entity_name": "10-Year Treasury Yield", "symbol": 138, "domain": "economic", "confidence": 0.85, "gematria_identity": "138 = cross-domain bridge (STOCK_EXCHANGE exact match)", "data_source": "yfinance", "ticker": "^TNX", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 104, "days_until_next": 34, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-023", "entity_name": "OPEC", "symbol": 138, "domain": "economic", "confidence": 0.72, "gematria_identity": "O+P+E+C = 15+16+5+3 = 39 → 39x3.54≈138 (3x bridge)", "data_source": "calendar", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 104, "days_until_next": 34, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-028", "entity_name": "EU Parliament", "symbol": 138, "domain": "political", "confidence": 0.71, "gematria_identity": "E+U+P+A+R+L+I+A+M+E+N+T = 5+21+16+1+18+12+9+1+13+5+14+20 = 135 → 135↔138 (adjacency)", "data_source": "calendar", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 104, "days_until_next": 34, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-005b", "entity_name": "Federal Reserve (Enhanced)", "symbol": 138, "domain": "economic", "confidence": 0.85, "gematria_identity": "F+E+D+E+R+A+L+R+E+S+E+R+V+E = 6+5+4+5+18+1+12+18+5+19+5+18+22+5 = 143 → 143↔138 (adjacency)", "data_source": "calendar", "temporal_active": false, "temporal_phase": "LATE_CYCLE", "temporal_position": 104, "days_until_next": 34, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-007", "entity_name": "Gold (GLD)", "symbol": 279, "domain": "economic", "confidence": 0.69, "gematria_identity": "Gold as earth-grounded store (digital root 9)", "data_source": "yfinance", "ticker": "GLD", "temporal_active": false, "temporal_phase": "CONVERGENCE", "temporal_position": 175, "days_until_next": 104, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-004", "entity_name": "Bitcoin (BTC)", "symbol": 963, "domain": "economic", "confidence": 0.70, "gematria_identity": "BTC co-occurs with 963 (5 occurrences)", "data_source": "yfinance", "ticker": "BTC-USD", "temporal_active": false, "temporal_phase": "N/A", "temporal_position": -1, "days_until_next": -1, "signal_strength": 0.0, "signal_tier": "MINIMAL"},
+    {"entity_id": "ENT-018", "entity_name": "Jerusalem / Al Aqsa", "symbol": 963, "domain": "religious", "confidence": 0.85, "gematria_identity": "Jerusalem co-occurs with 963 (4 occurrences)", "data_source": "news", "temporal_active": false, "temporal_phase": "N/A", "temporal_position": -1, "days_until_next": -1, "signal_strength": 0.0, "signal_tier": "MINIMAL"}
+  ],
+  "bridge_pathways": {
+    "total": 44,
+    "by_type": {
+      "multiplier": 12,
+      "adjacency": 8,
+      "co_occurrence": 15,
+      "temporal": 9
+    },
+    "clusters": {
+      "activation_55": {"entities": 6, "domains": 4, "pathways": 15},
+      "bridge_124": {"entities": 7, "domains": 5, "pathways": 21},
+      "bridge_plus_138": {"entities": 4, "domains": 2, "pathways": 6},
+      "awakening_111": {"entities": 5, "domains": 4, "pathways": 10}
+    }
+  },
+  "domain_summary": {
+    "economic": {"count": 12, "avg_confidence": 0.78, "symbols": [55, 56, 100, 111, 124, 127, 138, 279, 963]},
+    "political": {"count": 6, "avg_confidence": 0.78, "symbols": [100, 111, 124, 138]},
+    "military": {"count": 4, "avg_confidence": 0.83, "symbols": [55, 100, 111, 124, 127]},
+    "religious": {"count": 4, "avg_confidence": 0.88, "symbols": [55, 124, 963]},
+    "elements": {"count": 4, "avg_confidence": 0.77, "symbols": [55, 111, 124]}
+  },
+  "feed_health": {
+    "yfinance": {"status": "OPERATIONAL", "entities": 8, "latency": "< 5s"},
+    "fred": {"status": "OPERATIONAL", "entities": 1, "latency": "< 10s"},
+    "calendar": {"status": "OPERATIONAL", "entities": 5, "latency": "< 60s"},
+    "news": {"status": "BASELINE", "entities": 16, "latency": "N/A — no live feed yet"},
+    "static": {"status": "OPERATIONAL", "entities": 1, "latency": "N/A"}
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "222d": {
+    "best_epoch": "2020-04-13",
+    "events_matched": 8,
+    "total_events": 22,
+    "matched_events": [
+      {
+        "date": "2020-03-23",
+        "event": "COVID-19 market bottom",
+        "status": "7d after"
+      },
+      {
+        "date": "2020-04-20",
+        "event": "WTI oil negative pricing",
+        "status": "ACTIVE"
+      },
+      {
+        "date": "2020-11-09",
+        "event": "Pfizer vaccine announcement",
+        "status": "ACTIVE"
+      },
+      {
+        "date": "2021-07-19",
+        "event": "Delta variant peak",
+        "status": "4d before"
+      },
+      {
+        "date": "2022-02-24",
+        "event": "Russia invades Ukraine",
+        "status": "2d before"
+      },
+      {
+        "date": "2022-09-13",
+        "event": "UK gilt crisis",
+        "status": "ACTIVE"
+      },
+      {
+        "date": "2023-05-01",
+        "event": "First Republic Bank failure",
+        "status": "ACTIVE"
+      },
+      {
+        "date": "2024-08-05",
+        "event": "Global market selloff / carry trade unwind",
+        "status": "7d before"
+      }
+    ],
+    "activations": [
+      {
+        "start": "2020-03-30",
+        "end": "2020-04-28",
+        "duration": 29
+      },
+      {
+        "start": "2020-11-07",
+        "end": "2020-12-06",
+        "duration": 29
+      },
+      {
+        "start": "2021-06-17",
+        "end": "2021-07-16",
+        "duration": 29
+      },
+      {
+        "start": "2022-01-25",
+        "end": "2022-02-23",
+        "duration": 29
+      },
+      {
+        "start": "2022-09-04",
+        "end": "2022-10-03",
+        "duration": 29
+      },
+      {
+        "start": "2023-04-14",
+        "end": "2023-05-13",
+        "duration": 29
+      },
+      {
+        "start": "2023-11-22",
+        "end": "2023-12-21",
+        "duration": 29
+      },
+      {
+        "start": "2024-07-01",
+        "end": "2024-07-30",
+        "duration": 29
+      },
+      {
+        "start": "2025-02-08",
+        "end": "2025-03-09",
+        "duration": 29
+      },
+      {
+        "start": "2025-09-18",
+        "end": "2025-10-17",
+        "duration": 29
+      },
+      {
+        "start": "2026-04-28",
+        "end": "2026-05-27",
+        "duration": 29
+      }
+    ],
+    "event_intervals": [
+      203,
+      673,
+      230
+    ]
+  },
+  "888d": {
+    "best_epoch": "2020-02-17",
+    "events_matched": 7,
+    "total_events": 22,
+    "matched_events": [
+      {
+        "date": "2020-02-24",
+        "event": "COVID-19 global selloff begins",
+        "status": "ACTIVE"
+      },
+      {
+        "date": "2020-03-16",
+        "event": "COVID-19 circuit breaker #1",
+        "status": "ACTIVE"
+      },
+      {
+        "date": "2020-03-23",
+        "event": "COVID-19 market bottom",
+        "status": "ACTIVE"
+      },
+      {
+        "date": "2020-04-20",
+        "event": "WTI oil negative pricing",
+        "status": "4d before"
+      },
+      {
+        "date": "2022-06-13",
+        "event": "Crypto winter begins",
+        "status": "ACTIVE"
+      },
+      {
+        "date": "2022-09-13",
+        "event": "UK gilt crisis",
+        "status": "ACTIVE"
+      },
+      {
+        "date": "2024-11-05",
+        "event": "US election",
+        "status": "ACTIVE"
+      }
+    ],
+    "activations": [
+      {
+        "start": "2020-01-01",
+        "end": "2020-04-17",
+        "duration": 107
+      },
+      {
+        "start": "2022-05-26",
+        "end": "2022-09-22",
+        "duration": 119
+      },
+      {
+        "start": "2024-10-30",
+        "end": "2025-02-26",
+        "duration": 119
+      }
+    ],
+    "event_intervals": [
+      21,
+      7,
+      812,
+      92,
+      784
+    ]
+  }
+}

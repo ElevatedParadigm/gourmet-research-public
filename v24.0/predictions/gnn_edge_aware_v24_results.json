@@ -1,0 +1,115 @@
+{
+  "metadata": {
+    "version": "v24.0",
+    "task_id": "t_v24_2",
+    "date": "2026-06-04T23:30:51.385348",
+    "model": "EdgeAwareGNNV24",
+    "device": "cpu",
+    "num_entities": 40,
+    "num_edges": 58,
+    "graph_density": 0.07435897435897436,
+    "avg_degree": 2.9
+  },
+  "phase1_graph": {
+    "total_entities": 40,
+    "original_entities": 30,
+    "new_entities": 10,
+    "total_edges": 58,
+    "original_edges": 42,
+    "new_edges": 16,
+    "positive_edges": 18,
+    "negative_edges": 40,
+    "density": 0.07435897435897436,
+    "avg_degree": 2.9
+  },
+  "phase2_architectures": {
+    "GraphSAGE V24 (baseline)": {
+      "auc": 1.0,
+      "ap": 1.0
+    },
+    "Edge-Aware GNN V24": {
+      "auc": 1.0,
+      "ap": 1.0
+    },
+    "Edge-Aware GNN V24 (reg)": {
+      "auc": 1.0,
+      "ap": 1.0
+    }
+  },
+  "phase3_sampling": {
+    "graph_saint_working": false,
+    "cluster_gcn_working": false,
+    "recommendation": "Full-batch for <100 entities, GraphSAINT for 100+"
+  },
+  "phase4_recent_events": {
+    "GraphSAGE V24": {
+      "gnn_auc": 0.9487179487179487,
+      "corr_auc": 0.41709401709401717,
+      "ensemble_25_75_auc": 0.947008547008547,
+      "ensemble_50_50_auc": 0.947008547008547
+    },
+    "Edge-Aware GNN V24": {
+      "gnn_auc": 0.9709401709401709,
+      "corr_auc": 0.41709401709401717,
+      "ensemble_25_75_auc": 0.947008547008547,
+      "ensemble_50_50_auc": 0.947008547008547
+    },
+    "Edge-Aware GNN V24 (reg)": {
+      "gnn_auc": 0.9658119658119657,
+      "corr_auc": 0.41709401709401717,
+      "ensemble_25_75_auc": 0.9470085470085471,
+      "ensemble_50_50_auc": 0.947008547008547
+    }
+  },
+  "phase4_older_events": {
+    "GraphSAGE V24": {
+      "gnn_auc": 0.9083333333333333,
+      "corr_auc": 0.3833333333333333,
+      "ensemble_25_75_auc": 0.89375
+    },
+    "Edge-Aware GNN V24": {
+      "gnn_auc": 0.8833333333333333,
+      "corr_auc": 0.3833333333333333,
+      "ensemble_25_75_auc": 0.8916666666666667
+    },
+    "Edge-Aware GNN V24 (reg)": {
+      "gnn_auc": 0.9083333333333333,
+      "corr_auc": 0.3833333333333333,
+      "ensemble_25_75_auc": 0.89375
+    }
+  },
+  "phase5_feature_importance": {
+    "edge_features": {
+      "correlation": 0.0,
+      "type_identity": 0.0,
+      "type_multiplier": 0.0,
+      "type_adjacency": 0.0,
+      "shared_events": 0.0,
+      "validation": 0.0
+    },
+    "node_features": {
+      "gematria_norm": 0.002777777777777768,
+      "dr_norm": 0.0,
+      "domain_econ": 0.08750000000000002,
+      "domain_pol": 0.019444444444444486,
+      "domain_mil": 0.001388888888888884,
+      "domain_rel": 0.001388888888888884,
+      "domain_elem": 0.001388888888888884,
+      "bridge_norm": 0.0,
+      "avg_strength": 0.0,
+      "window_norm": 0.0,
+      "signals_norm": 0.0,
+      "degree_centrality": 0.011111111111111072,
+      "betweenness": 0.0,
+      "clustering": 0.04861111111111116
+    },
+    "topology_total_importance": 0.05972222222222223
+  },
+  "comparison_with_v23": {
+    "v23_gnn_auc_recent": 0.81,
+    "v23_corr_auc_recent": 0.542,
+    "v23_ensemble_auc_recent": 0.832,
+    "v24_edge_aware_auc_recent": 0.9709401709401709,
+    "v24_ensemble_auc_recent": 0.947008547008547
+  }
+}

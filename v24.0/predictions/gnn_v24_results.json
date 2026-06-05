@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "version": "v24.0",
+    "task_id": "t_6974cd2a",
+    "date": "2026-06-05T00:53:57.854128",
+    "model": "EdgeAttrGNN_V24",
+    "device": "cuda",
+    "num_entities": 55,
+    "num_edges": 94,
+    "graph_density": 0.0632996632996633,
+    "avg_degree": 3.418181818181818
+  },
+  "phase1_graph": {
+    "total_entities": 55,
+    "original_entities": 30,
+    "new_entities": 25,
+    "total_edges": 94,
+    "original_edges": 42,
+    "new_edges": 42,
+    "positive_edges": 29,
+    "negative_edges": 65,
+    "density": 0.0632996632996633,
+    "avg_degree": 3.418181818181818
+  },
+  "phase2_architectures": {
+    "GraphSAGE_Baseline_V24": {
+      "train_auc": 1.0,
+      "test_auc": 0.879392212725546
+    },
+    "EdgeAware_GNN_V24": {
+      "train_auc": 0.9973474801061009,
+      "test_auc": 0.8850902184235517
+    }
+  },
+  "phase3_walk_forward": {
+    "n_folds": 10,
+    "baseline_mean_auc": 0.8767671798236144,
+    "baseline_std_auc": 0.053358763983622486,
+    "edge_aware_mean_auc": 0.878468549148929,
+    "edge_aware_std_auc": 0.06637281639414706,
+    "delta": 0.0017013693253146167,
+    "baseline_fold_aucs": [
+      0.9545454545454546,
+      0.9215189873417722,
+      0.9105485232067511,
+      0.7777777777777778,
+      0.8,
+      0.8825757575757576,
+      0.9133928571428571,
+      0.8793922127255461,
+      0.8945868945868946,
+      0.8333333333333333
+    ],
+    "edge_aware_fold_aucs": [
+      0.9393939393939394,
+      0.8987341772151899,
+      0.9215189873417721,
+      0.7611111111111111,
+      0.8222222222222222,
+      0.9204545454545454,
+      0.9339285714285714,
+      0.9050332383665717,
+      0.9211775878442545,
+      0.7611111111111112
+    ]
+  },
+  "phase4_sampling": {
+    "full_batch_55": {
+      "auc": 0.9354226020892688,
+      "time": 2.494286,
+      "entities": 55
+    },
+    "graph_saint_55": {
+      "auc": null,
+      "time": null,
+      "entities": 55,
+      "error": ""
+    },
+    "cluster_gcn_55": {
+      "auc": null,
+      "time": null,
+      "entities": 55,
+      "error": "'ClusterData' requires either 'pyg-lib' or 'torch-sparse'"
+    }
+  },
+  "phase5_feature_importance": {
+    "edge_features": {
+      "correlation": -0.0018993352326684976,
+      "type_identity": 0.0,
+      "type_multiplier": -0.019943019943020057,
+      "type_adjacency": -0.014245014245014231,
+      "shared_events": 0.0,
+      "validation": -0.005698005698005715,
+      "gematria_distance": 0.028490028490028463,
+      "domain_same": 0.07312440645773965,
+      "window_distance": 0.01899335232668553,
+      "entity_age": -0.0018993352326684976
+    },
+    "node_features": {
+      "gematria_norm": 0.0047483380816714105,
+      "dr_norm": -0.00949667616334271,
+      "domain_econ": -0.010446343779677125,
+      "domain_pol": -0.015194681861348647,
+      "domain_mil": -0.007597340930674323,
+      "domain_rel": 0.006647673314340019,
+      "domain_elem": 0.012345679012345623,
+      "bridge_norm": -0.005698005698005715,
+      "avg_strength": -0.0018993352326684976,
+      "window_norm": -0.0009496676163343043,
+      "signals_norm": 0.002849002849002802,
+      "degree_centrality": 0.006647673314340019,
+      "betweenness": -0.012345679012345623,
+      "clustering": 0.013295346628679927
+    },
+    "topology_importance": 0.12698412698412867
+  },
+  "phase6_ensemble": {
+    "v23_gnn_auc": 0.81,
+    "v23_corr_auc": 0.542,
+    "v23_ensemble_auc": 0.832,
+    "v24_gnn_auc": 0.8850902184235517,
+    "v24_best_ensemble_auc": 0.8850902184235517,
+    "v24_best_gnn_weight": 1.0,
+    "target_auc": 0.88,
+    "gap_to_target": -0.005090218423551729
+  }
+}

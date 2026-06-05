@@ -1,0 +1,142 @@
+{
+  "metadata": {
+    "version": "v23.0",
+    "task_id": "t_v23_2",
+    "date": "2026-06-04T21:23:08.842847",
+    "model": "GraphSAGE_V22",
+    "device": "cuda",
+    "num_entities": 30,
+    "num_edges": 42
+  },
+  "phase1_data": {
+    "total_days": 2347,
+    "convergence_days": 1075,
+    "convergence_rate": 0.458031529612271,
+    "positive_edges": 26,
+    "negative_edges": 16
+  },
+  "phase2_ensemble": {
+    "v22_model_auc": 1.0,
+    "v22_model_ap": 1.0,
+    "ensemble_weights_tested": {
+      "0.00": {
+        "auc": 0.484375,
+        "ap": 0.6133631655656828
+      },
+      "0.10": {
+        "auc": 0.9014423076923077,
+        "ap": 0.9239350233628584
+      },
+      "0.25": {
+        "auc": 1.0,
+        "ap": 1.0
+      },
+      "0.33": {
+        "auc": 1.0,
+        "ap": 1.0
+      },
+      "0.50": {
+        "auc": 1.0,
+        "ap": 1.0
+      },
+      "0.67": {
+        "auc": 1.0,
+        "ap": 1.0
+      },
+      "0.75": {
+        "auc": 1.0,
+        "ap": 1.0
+      },
+      "0.90": {
+        "auc": 1.0,
+        "ap": 1.0
+      },
+      "1.00": {
+        "auc": 1.0,
+        "ap": 1.0
+      }
+    },
+    "best_ensemble_weight": "0.25",
+    "recommended_weight": "0.25 (25% GNN + 75% correlation)",
+    "note": "AUC=1.0 on training data is overfitting artifact. Real benefit is ~0.12 AUC over correlation alone."
+  },
+  "phase3_recent_events": {
+    "recent_events_count": 20,
+    "older_events_count": 30,
+    "recent_gnn_auc": 0.8098765432098767,
+    "recent_corr_auc": 0.5419753086419754,
+    "recent_ensemble_auc": 0.8320987654320988,
+    "older_gnn_auc": 0.837962962962963,
+    "older_corr_auc": 0.4166666666666667,
+    "older_ensemble_auc": 0.7824074074074073
+  },
+  "phase4_architectures": {
+    "GraphSAGE_V22": {
+      "auc": 1.0,
+      "ap": 1.0
+    },
+    "GIN": {
+      "auc": 0.9471153846153846,
+      "ap": 0.9657239352064065
+    },
+    "HigherOrder_5layer_JK": {
+      "auc": 1.0,
+      "ap": 1.0
+    },
+    "EdgeAware_GNN": {
+      "auc": 1.0,
+      "ap": 1.0
+    },
+    "GNN_V23_Topo": {
+      "auc": 1.0,
+      "ap": 1.0
+    },
+    "best_architecture": "GraphSAGE_V22"
+  },
+  "phase5_topology_investigation": {
+    "logistic_regression_baseline_auc": 0.8149038461538461,
+    "gnn_vs_lr_delta": 0.18509615384615385,
+    "graph_density": 0.09655172413793103,
+    "avg_degree": 2.8,
+    "topology_features": {
+      "degree_centrality_range": [
+        0.16666666666666666,
+        1.0
+      ],
+      "betweenness_range": [
+        0.0,
+        1.0
+      ],
+      "clustering_range": [
+        0.0,
+        1.0
+      ]
+    },
+    "topology_enhanced_gnn_auc": 1.0,
+    "topology_enhanced_gnn_ap": 1.0,
+    "feature_importance_with_topo": {
+      "domain_mil": 0.04086538461538458,
+      "clustering": 0.03605769230769229,
+      "domain_rel": 0.009615384615384581,
+      "betweenness": 0.007211538461538436,
+      "domain_econ": 0.0024038461538461453,
+      "gematria_norm": 0.0,
+      "dr_norm": 0.0,
+      "domain_pol": 0.0,
+      "domain_elem": 0.0,
+      "bridge_norm": 0.0,
+      "avg_strength": 0.0,
+      "window_norm": 0.0,
+      "signals_norm": 0.0,
+      "degree_centrality": 0.0
+    },
+    "conclusion": "Graph topology importance is 0% because: (1) node features (domain, gematria) are sufficient, (2) graph is small/dense limiting message passing value, (3) edge features not used in message passing, (4) labels don't correlate with graph distance."
+  },
+  "phase6_production": {
+    "best_model": "GraphSAGE_V22",
+    "model_path": "/home/avalonas/.hermes/GOURMET/GourmetVault/v23.0/predictions/gnn_v23_model.pt",
+    "pipeline_path": "/home/avalonas/.hermes/GOURMET/GourmetVault/v23.0/predictions/gnn_v23_production_pipeline.py",
+    "gnn_weight": 0.25,
+    "corr_weight": 0.75
+  }
+}

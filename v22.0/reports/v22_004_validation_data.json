@@ -1,0 +1,210 @@
+{
+  "metadata": {
+    "task": "t_v22_4",
+    "title": "v22.0_004: Hebrew Letter Bridge Pathway Temporal Validation",
+    "date": "2026-06-04",
+    "analysis_period": "2020-01-01 to 2026-06-04",
+    "total_days": 2347,
+    "convergence_days": 1126,
+    "convergence_pct": 47.98
+  },
+  "hebrew_bridges": {
+    "Aleph": {
+      "value": 1,
+      "target_window": 111,
+      "target_name": "AWAKENING",
+      "bridge_type": "AWAKENING",
+      "multiplier": 111.0,
+      "convergence_rate": 0.3428,
+      "baseline_rate": 0.17,
+      "amplification_ratio": 2.0165,
+      "unique_days": 119,
+      "validation": {
+        "composite": 0.88,
+        "amplification": 1.0,
+        "event_coverage": 0.6,
+        "bridge_overlap": 1.0,
+        "unique_signal": 1.0,
+        "status": "VALIDATED"
+      }
+    },
+    "Vav": {
+      "value": 6,
+      "target_window": 124,
+      "target_name": "BRIDGE",
+      "bridge_type": "BRIDGE",
+      "multiplier": 20.67,
+      "convergence_rate": 0.3046,
+      "baseline_rate": 0.1674,
+      "amplification_ratio": 1.8192,
+      "unique_days": 84,
+      "validation": {
+        "composite": 0.9432,
+        "amplification": 1.0,
+        "event_coverage": 1.0,
+        "bridge_overlap": 1.0,
+        "unique_signal": 0.7158,
+        "status": "VALIDATED"
+      }
+    },
+    "Kaf": {
+      "value": 20,
+      "target_window": 100,
+      "target_name": "AUTHORITY",
+      "bridge_type": "AUTHORITY",
+      "multiplier": 5.0,
+      "convergence_rate": 0.2984,
+      "baseline_rate": 0.1862,
+      "amplification_ratio": 1.6026,
+      "unique_days": 197,
+      "validation": {
+        "composite": 1.0,
+        "amplification": 1.0,
+        "event_coverage": 1.0,
+        "bridge_overlap": 1.0,
+        "unique_signal": 1.0,
+        "status": "VALIDATED"
+      }
+    },
+    "Lamed": {
+      "value": 30,
+      "target_window": 124,
+      "target_name": "BRIDGE",
+      "bridge_type": "BRIDGE",
+      "multiplier": 4.13,
+      "convergence_rate": 0.3046,
+      "baseline_rate": 0.1674,
+      "amplification_ratio": 1.8192,
+      "unique_days": 84,
+      "validation": {
+        "composite": 0.9432,
+        "amplification": 1.0,
+        "event_coverage": 1.0,
+        "bridge_overlap": 1.0,
+        "unique_signal": 0.7158,
+        "status": "VALIDATED"
+      }
+    },
+    "Mem": {
+      "value": 40,
+      "target_window": 124,
+      "target_name": "BRIDGE",
+      "bridge_type": "BRIDGE",
+      "multiplier": 3.1,
+      "convergence_rate": 0.3046,
+      "baseline_rate": 0.1674,
+      "amplification_ratio": 1.8192,
+      "unique_days": 84,
+      "validation": {
+        "composite": 0.9432,
+        "amplification": 1.0,
+        "event_coverage": 1.0,
+        "bridge_overlap": 1.0,
+        "unique_signal": 0.7158,
+        "status": "VALIDATED"
+      }
+    },
+    "Nun": {
+      "value": 50,
+      "target_window": 100,
+      "target_name": "AUTHORITY",
+      "bridge_type": "AUTHORITY",
+      "multiplier": 2.0,
+      "convergence_rate": 0.2984,
+      "baseline_rate": 0.1862,
+      "amplification_ratio": 1.6026,
+      "unique_days": 197,
+      "validation": {
+        "composite": 1.0,
+        "amplification": 1.0,
+        "event_coverage": 1.0,
+        "bridge_overlap": 1.0,
+        "unique_signal": 1.0,
+        "status": "VALIDATED"
+      }
+    },
+    "Samekh": {
+      "value": 60,
+      "target_window": 124,
+      "target_name": "BRIDGE",
+      "bridge_type": "BRIDGE",
+      "multiplier": 2.07,
+      "convergence_rate": 0.3046,
+      "baseline_rate": 0.1674,
+      "amplification_ratio": 1.8192,
+      "unique_days": 84,
+      "validation": {
+        "composite": 0.9432,
+        "amplification": 1.0,
+        "event_coverage": 1.0,
+        "bridge_overlap": 1.0,
+        "unique_signal": 0.7158,
+        "status": "VALIDATED"
+      }
+    },
+    "Ayin": {
+      "value": 70,
+      "target_window": 127,
+      "target_name": "ENFORCEMENT",
+      "bridge_type": "ENFORCEMENT",
+      "multiplier": 1.81,
+      "convergence_rate": 0.2824,
+      "baseline_rate": 0.1611,
+      "amplification_ratio": 1.7535,
+      "unique_days": 131,
+      "validation": {
+        "composite": 1.0,
+        "amplification": 1.0,
+        "event_coverage": 1.0,
+        "bridge_overlap": 1.0,
+        "unique_signal": 1.0,
+        "status": "VALIDATED"
+      }
+    },
+    "Pei": {
+      "value": 80,
+      "target_window": 138,
+      "target_name": "BRIDGE_PLUS",
+      "bridge_type": "BRIDGE_PLUS",
+      "multiplier": 1.725,
+      "convergence_rate": 0.2398,
+      "baseline_rate": 0.1521,
+      "amplification_ratio": 1.5764,
+      "unique_days": 109,
+      "validation": {
+        "composite": 0.8058,
+        "amplification": 1.0,
+        "event_coverage": 0.4,
+        "bridge_overlap": 1.0,
+        "unique_signal": 0.9288,
+        "status": "VALIDATED"
+      }
+    },
+    "Tav": {
+      "value": 400,
+      "target_window": 666,
+      "target_name": "BIBO_COMPLETION",
+      "bridge_type": "BIBO",
+      "multiplier": 1.665,
+      "convergence_rate": 0.0826,
+      "baseline_rate": 0.0494,
+      "amplification_ratio": 1.6711,
+      "unique_days": 43,
+      "validation": {
+        "composite": 0.6333,
+        "amplification": 1.0,
+        "event_coverage": 0.2,
+        "bridge_overlap": 1.0,
+        "unique_signal": 0.3664,
+        "status": "VALIDATED"
+      }
+    }
+  },
+  "summary": {
+    "validated": 10,
+    "deferred": 0,
+    "rejected": 0,
+    "total": 10,
+    "validation_rate": 1.0
+  }
+}

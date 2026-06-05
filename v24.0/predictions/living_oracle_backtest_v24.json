@@ -1,0 +1,1056 @@
+{
+  "summary": {
+    "period": "2024-01-01 to 2026-06-05",
+    "total_days": 887,
+    "elapsed_seconds": 220.3,
+    "avg_living_score": 0.6285,
+    "std_living_score": 0.092,
+    "avg_confidence": 0.2302,
+    "avg_improvement_over_temporal": -0.185,
+    "critical_days": 19,
+    "high_days": 534,
+    "tier_distribution": {
+      "MODERATE": 334,
+      "HIGH": 534,
+      "CRITICAL": 19
+    },
+    "regime_distribution": {
+      "HIGH": 887
+    },
+    "avg_components": {
+      "temporal": 0.8135,
+      "entity": 0.3425,
+      "gnn": 0.5894,
+      "external": 0.5578,
+      "vix54": 0.1448
+    },
+    "monthly_trends": {
+      "2024-01": {
+        "avg": 0.6643,
+        "max": 0.7946,
+        "min": 0.4507,
+        "std": 0.0977,
+        "days": 31
+      },
+      "2024-02": {
+        "avg": 0.6259,
+        "max": 0.7419,
+        "min": 0.518,
+        "std": 0.0623,
+        "days": 29
+      },
+      "2024-03": {
+        "avg": 0.6226,
+        "max": 0.7837,
+        "min": 0.4458,
+        "std": 0.0949,
+        "days": 31
+      },
+      "2024-04": {
+        "avg": 0.6195,
+        "max": 0.7502,
+        "min": 0.4927,
+        "std": 0.0762,
+        "days": 30
+      },
+      "2024-05": {
+        "avg": 0.6239,
+        "max": 0.7387,
+        "min": 0.4688,
+        "std": 0.079,
+        "days": 31
+      },
+      "2024-06": {
+        "avg": 0.7154,
+        "max": 0.7856,
+        "min": 0.5275,
+        "std": 0.0526,
+        "days": 30
+      },
+      "2024-07": {
+        "avg": 0.5708,
+        "max": 0.7507,
+        "min": 0.4528,
+        "std": 0.0799,
+        "days": 31
+      },
+      "2024-08": {
+        "avg": 0.6824,
+        "max": 0.8184,
+        "min": 0.4284,
+        "std": 0.0786,
+        "days": 31
+      },
+      "2024-09": {
+        "avg": 0.5129,
+        "max": 0.627,
+        "min": 0.4226,
+        "std": 0.0522,
+        "days": 30
+      },
+      "2024-10": {
+        "avg": 0.6754,
+        "max": 0.8343,
+        "min": 0.447,
+        "std": 0.1209,
+        "days": 31
+      },
+      "2024-11": {
+        "avg": 0.5903,
+        "max": 0.7072,
+        "min": 0.4866,
+        "std": 0.053,
+        "days": 30
+      },
+      "2024-12": {
+        "avg": 0.6647,
+        "max": 0.8222,
+        "min": 0.4757,
+        "std": 0.0836,
+        "days": 31
+      },
+      "2025-01": {
+        "avg": 0.5878,
+        "max": 0.7392,
+        "min": 0.425,
+        "std": 0.0878,
+        "days": 31
+      },
+      "2025-02": {
+        "avg": 0.7123,
+        "max": 0.8026,
+        "min": 0.6271,
+        "std": 0.0445,
+        "days": 28
+      },
+      "2025-03": {
+        "avg": 0.6423,
+        "max": 0.7663,
+        "min": 0.535,
+        "std": 0.0609,
+        "days": 31
+      },
+      "2025-04": {
+        "avg": 0.5594,
+        "max": 0.7124,
+        "min": 0.4322,
+        "std": 0.0899,
+        "days": 30
+      },
+      "2025-05": {
+        "avg": 0.6206,
+        "max": 0.7681,
+        "min": 0.4467,
+        "std": 0.0877,
+        "days": 31
+      },
+      "2025-06": {
+        "avg": 0.6394,
+        "max": 0.7355,
+        "min": 0.4818,
+        "std": 0.0669,
+        "days": 30
+      },
+      "2025-07": {
+        "avg": 0.5984,
+        "max": 0.7216,
+        "min": 0.4748,
+        "std": 0.0635,
+        "days": 31
+      },
+      "2025-08": {
+        "avg": 0.539,
+        "max": 0.6447,
+        "min": 0.4455,
+        "std": 0.0503,
+        "days": 31
+      },
+      "2025-09": {
+        "avg": 0.6704,
+        "max": 0.7697,
+        "min": 0.5139,
+        "std": 0.0724,
+        "days": 30
+      },
+      "2025-10": {
+        "avg": 0.6854,
+        "max": 0.7551,
+        "min": 0.5548,
+        "std": 0.0412,
+        "days": 31
+      },
+      "2025-11": {
+        "avg": 0.5929,
+        "max": 0.7759,
+        "min": 0.4088,
+        "std": 0.1009,
+        "days": 30
+      },
+      "2025-12": {
+        "avg": 0.6782,
+        "max": 0.8263,
+        "min": 0.4993,
+        "std": 0.0879,
+        "days": 31
+      },
+      "2026-01": {
+        "avg": 0.5881,
+        "max": 0.8227,
+        "min": 0.4377,
+        "std": 0.1034,
+        "days": 31
+      },
+      "2026-02": {
+        "avg": 0.6679,
+        "max": 0.8195,
+        "min": 0.4807,
+        "std": 0.0916,
+        "days": 28
+      },
+      "2026-03": {
+        "avg": 0.6285,
+        "max": 0.7646,
+        "min": 0.4561,
+        "std": 0.0808,
+        "days": 31
+      },
+      "2026-04": {
+        "avg": 0.6725,
+        "max": 0.761,
+        "min": 0.5954,
+        "std": 0.0441,
+        "days": 30
+      },
+      "2026-05": {
+        "avg": 0.589,
+        "max": 0.7606,
+        "min": 0.4854,
+        "std": 0.0729,
+        "days": 31
+      },
+      "2026-06": {
+        "avg": 0.6052,
+        "max": 0.6363,
+        "min": 0.5537,
+        "std": 0.0317,
+        "days": 5
+      }
+    },
+    "top_convergences": [
+      {
+        "date": "2024-10-14",
+        "score": 0.8343,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          40,
+          55,
+          56,
+          70,
+          111,
+          124,
+          127,
+          136,
+          333
+        ]
+      },
+      {
+        "date": "2024-10-15",
+        "score": 0.8275,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          40,
+          55,
+          56,
+          70,
+          111,
+          124,
+          127,
+          136,
+          333
+        ]
+      },
+      {
+        "date": "2025-12-26",
+        "score": 0.8263,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          55,
+          100,
+          111,
+          136,
+          999
+        ]
+      },
+      {
+        "date": "2025-12-31",
+        "score": 0.8251,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          30,
+          40,
+          55,
+          70,
+          111,
+          136,
+          999
+        ]
+      },
+      {
+        "date": "2026-01-01",
+        "score": 0.8227,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          30,
+          40,
+          55,
+          70,
+          111,
+          136,
+          999
+        ]
+      },
+      {
+        "date": "2024-12-06",
+        "score": 0.8222,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          30,
+          55,
+          56,
+          136,
+          555
+        ]
+      },
+      {
+        "date": "2026-02-23",
+        "score": 0.8195,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          55,
+          124,
+          127,
+          136,
+          138
+        ]
+      },
+      {
+        "date": "2024-10-17",
+        "score": 0.8186,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          40,
+          55,
+          56,
+          70,
+          111,
+          136,
+          333
+        ]
+      },
+      {
+        "date": "2024-10-16",
+        "score": 0.8185,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          40,
+          55,
+          56,
+          70,
+          111,
+          127,
+          136,
+          333
+        ]
+      },
+      {
+        "date": "2024-10-18",
+        "score": 0.8185,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          40,
+          55,
+          56,
+          70,
+          111,
+          136,
+          333
+        ]
+      },
+      {
+        "date": "2024-08-19",
+        "score": 0.8184,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          55,
+          56,
+          70,
+          138
+        ]
+      },
+      {
+        "date": "2026-01-02",
+        "score": 0.8171,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          30,
+          40,
+          55,
+          56,
+          70,
+          111,
+          136,
+          999
+        ]
+      },
+      {
+        "date": "2024-12-13",
+        "score": 0.8114,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          55,
+          56,
+          70,
+          555,
+          888
+        ]
+      },
+      {
+        "date": "2025-12-30",
+        "score": 0.8106,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          30,
+          40,
+          55,
+          70,
+          111,
+          136,
+          999
+        ]
+      },
+      {
+        "date": "2024-08-20",
+        "score": 0.8099,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          55,
+          56,
+          70,
+          138
+        ]
+      },
+      {
+        "date": "2025-12-29",
+        "score": 0.803,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          30,
+          40,
+          55,
+          70,
+          111,
+          136,
+          999
+        ]
+      },
+      {
+        "date": "2025-02-04",
+        "score": 0.8026,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          30,
+          55,
+          56,
+          111,
+          124,
+          127,
+          136,
+          222,
+          400
+        ]
+      },
+      {
+        "date": "2025-02-05",
+        "score": 0.8015,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          30,
+          55,
+          56,
+          111,
+          124,
+          127,
+          136,
+          222,
+          400
+        ]
+      },
+      {
+        "date": "2024-08-21",
+        "score": 0.8008,
+        "tier": "CRITICAL",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          55,
+          56,
+          70,
+          138
+        ]
+      },
+      {
+        "date": "2026-02-20",
+        "score": 0.7965,
+        "tier": "HIGH",
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          55,
+          124,
+          127,
+          138
+        ]
+      }
+    ],
+    "critical_day_details": [
+      {
+        "date": "2024-08-19",
+        "score": 0.8184,
+        "confidence": 0.284,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          55,
+          56,
+          70,
+          138
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2024-08-20",
+        "score": 0.8099,
+        "confidence": 0.2884,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          55,
+          56,
+          70,
+          138
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2024-08-21",
+        "score": 0.8008,
+        "confidence": 0.2934,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          55,
+          56,
+          70,
+          138
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2024-10-14",
+        "score": 0.8343,
+        "confidence": 0.3977,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          40,
+          55,
+          56,
+          70,
+          111,
+          124,
+          127,
+          136,
+          333
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2024-10-15",
+        "score": 0.8275,
+        "confidence": 0.4032,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          40,
+          55,
+          56,
+          70,
+          111,
+          124,
+          127,
+          136,
+          333
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2024-10-16",
+        "score": 0.8185,
+        "confidence": 0.3529,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          40,
+          55,
+          56,
+          70,
+          111,
+          127,
+          136,
+          333
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2024-10-17",
+        "score": 0.8186,
+        "confidence": 0.32,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          40,
+          55,
+          56,
+          70,
+          111,
+          136,
+          333
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2024-10-18",
+        "score": 0.8185,
+        "confidence": 0.3175,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          40,
+          55,
+          56,
+          70,
+          111,
+          136,
+          333
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2024-12-06",
+        "score": 0.8222,
+        "confidence": 0.2559,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          30,
+          55,
+          56,
+          136,
+          555
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2024-12-13",
+        "score": 0.8114,
+        "confidence": 0.2762,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          55,
+          56,
+          70,
+          555,
+          888
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2025-02-04",
+        "score": 0.8026,
+        "confidence": 0.3887,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          30,
+          55,
+          56,
+          111,
+          124,
+          127,
+          136,
+          222,
+          400
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2025-02-05",
+        "score": 0.8015,
+        "confidence": 0.392,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          30,
+          55,
+          56,
+          111,
+          124,
+          127,
+          136,
+          222,
+          400
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2025-12-26",
+        "score": 0.8263,
+        "confidence": 0.3003,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          55,
+          100,
+          111,
+          136,
+          999
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2025-12-29",
+        "score": 0.803,
+        "confidence": 0.3299,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          30,
+          40,
+          55,
+          70,
+          111,
+          136,
+          999
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2025-12-30",
+        "score": 0.8106,
+        "confidence": 0.3214,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          30,
+          40,
+          55,
+          70,
+          111,
+          136,
+          999
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2025-12-31",
+        "score": 0.8251,
+        "confidence": 0.3061,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          30,
+          40,
+          55,
+          70,
+          111,
+          136,
+          999
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2026-01-01",
+        "score": 0.8227,
+        "confidence": 0.306,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          30,
+          40,
+          55,
+          70,
+          111,
+          136,
+          999
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2026-01-02",
+        "score": 0.8171,
+        "confidence": 0.3327,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          20,
+          30,
+          40,
+          55,
+          56,
+          70,
+          111,
+          136,
+          999
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      },
+      {
+        "date": "2026-02-23",
+        "score": 0.8195,
+        "confidence": 0.3462,
+        "regime": "HIGH",
+        "windows": [
+          1,
+          6,
+          55,
+          124,
+          127,
+          136,
+          138
+        ],
+        "entities": [
+          "VIX (Volatility Index)",
+          "S&P 500 (SPY)",
+          "NATO Operations",
+          "Surah Ar-Rahman (Quran 55)",
+          "Mayon Volcano"
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "version": "v24.0",
+    "engine": "Living Oracle V24",
+    "generated": "2026-06-04T21:28:05.770824Z"
+  }
+}

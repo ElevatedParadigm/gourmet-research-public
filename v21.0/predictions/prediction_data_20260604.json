@@ -1,0 +1,87 @@
+{
+  "date": "2026-06-04",
+  "active_windows": [
+    55
+  ],
+  "convergence_count": 0,
+  "signals": [],
+  "window_scores": {
+    "55": 0.264,
+    "56": 0.275,
+    "100": 0.272,
+    "111": 0.279,
+    "124": 0.938,
+    "127": 0.279,
+    "138": 0.128,
+    "279": 0.702,
+    "666": 0.787
+  },
+  "bibo_666": {
+    "cycle": "666-day BIBO",
+    "epoch": "2008-09-15",
+    "epoch_event": "Lehman Brothers collapse (2008-09-15)",
+    "current_date": "2026-06-04",
+    "days_since_epoch": 6471,
+    "cycle_number": 9,
+    "position_in_cycle": 477,
+    "days_until_next_window": 189,
+    "next_window_start": "2026-12-10",
+    "next_window_end": "2027-01-07",
+    "phase": "CONVERGENCE",
+    "is_active": false,
+    "validation": {
+      "events_count": 9,
+      "avg_interval": 661.1,
+      "target_interval": 666,
+      "deviation_pct": 0.7,
+      "confidence": 0.81
+    },
+    "validation_events": [
+      {
+        "date": "2008-09-15",
+        "event": "Lehman Brothers collapse",
+        "days_from_epoch": 0
+      },
+      {
+        "date": "2010-05-06",
+        "event": "Flash Crash",
+        "days_from_epoch": 599
+      },
+      {
+        "date": "2011-08-05",
+        "event": "US credit rating downgrade",
+        "days_from_epoch": 1055
+      },
+      {
+        "date": "2013-06-19",
+        "event": "Taper Tantrum peak",
+        "days_from_epoch": 1738
+      },
+      {
+        "date": "2015-08-24",
+        "event": "Black Monday China crash",
+        "days_from_epoch": 2535
+      },
+      {
+        "date": "2017-05-17",
+        "event": "Trump-Russia investigation peak",
+        "days_from_epoch": 3167
+      },
+      {
+        "date": "2019-08-14",
+        "event": "Yield curve inversion",
+        "days_from_epoch": 3986
+      },
+      {
+        "date": "2021-01-28",
+        "event": "GameStop short squeeze",
+        "days_from_epoch": 4519
+      },
+      {
+        "date": "2023-03-10",
+        "event": "SVB collapse",
+        "days_from_epoch": 5279
+      }
+    ]
+  }
+}

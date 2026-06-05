@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOURMET v22.0 — Entity Oracle Dashboard</title>
+<style>
+    :root {
+        --bg: #0a0a0f;
+        --card: #12121a;
+        --border: #1e1e2e;
+        --text: #e0e0e8;
+        --muted: #6a6a7a;
+        --accent: #7c3aed;
+        --critical: #ef4444;
+        --high: #f59e0b;
+        --moderate: #3b82f6;
+        --low: #22c55e;
+        --minimal: #6b7280;
+        --active-glow: #22c55e33;
+        --new-badge: #f59e0b;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+    .header {
+        background: linear-gradient(135deg, #1a0a2e 0%, #0a0a0f 100%);
+        border-bottom: 2px solid var(--accent);
+        padding: 20px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .header h1 {
+        font-size: 20px;
+        color: var(--accent);
+        text-shadow: 0 0 20px #7c3aed44;
+    }
+    .header .meta { color: var(--muted); font-size: 11px; text-align: right; }
+    .stats-bar {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 12px;
+        padding: 16px 30px;
+        background: var(--card);
+        border-bottom: 1px solid var(--border);
+    }
+    .stat {
+        text-align: center;
+        padding: 10px;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+    }
+    .stat .value { font-size: 24px; font-weight: bold; }
+    .stat .label { font-size: 10px; color: var(--muted); text-transform: uppercase; }
+    .stat.entities .value { color: var(--accent); }
+    .stat.active .value { color: var(--low); }
+    .stat.critical .value { color: var(--critical); }
+    .stat.high .value { color: var(--high); }
+    .stat.convergences .value { color: var(--moderate); }
+    .stat.bridges .value { color: #a855f7; }
+
+    .container { padding: 20px 30px; }
+    .section { margin-bottom: 30px; }
+    .section h2 {
+        font-size: 14px;
+        color: var(--accent);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 12px;
+        padding-bottom: 6px;
+        border-bottom: 1px solid var(--border);
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 12px;
+    }
+    th {
+        background: var(--card);
+        color: var(--muted);
+        text-transform: uppercase;
+        font-size: 10px;
+        letter-spacing: 0.5px;
+        padding: 8px 10px;
+        text-align: left;
+        border-bottom: 2px solid var(--border);
+        position: sticky;
+        top: 0;
+    }
+    td {
+        padding: 6px 10px;
+        border-bottom: 1px solid var(--border);
+    }
+    tr:hover { background: #1a1a2e; }
+    tr.active { background: var(--active-glow); }
+    tr.inactive { opacity: 0.6; }
+    tr.critical { border-left: 3px solid var(--critical); }
+    tr.high { border-left: 3px solid var(--high); }
+    tr.moderate { border-left: 3px solid var(--moderate); }
+    tr.low { border-left: 3px solid var(--low); }
+    tr.minimal { border-left: 3px solid var(--minimal); }
+    tr.new-entity { background: #f59e0b11; }
+
+    .tier {
+        display: inline-block;
+        padding: 2px 8px;
+        border-radius: 3px;
+        font-size: 10px;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+    .tier.critical { background: #ef444422; color: var(--critical); border: 1px solid var(--critical); }
+    .tier.high { background: #f59e0b22; color: var(--high); border: 1px solid var(--high); }
+    .tier.moderate { background: #3b82f622; color: var(--moderate); border: 1px solid var(--moderate); }
+    .tier.low { background: #22c55e22; color: var(--low); border: 1px solid var(--low); }
+    .tier.minimal { background: #6b728022; color: var(--minimal); border: 1px solid var(--minimal); }
+
+    .new-badge {
+        display: inline-block;
+        padding: 1px 5px;
+        border-radius: 3px;
+        font-size: 9px;
+        font-weight: bold;
+        text-transform: uppercase;
+        background: var(--new-badge);
+        color: #000;
+        margin-left: 4px;
+    }
+
+    code {
+        background: #1e1e2e;
+        padding: 1px 5px;
+        border-radius: 3px;
+        font-size: 11px;
+    }
+    .footer {
+        text-align: center;
+        padding: 20px;
+        color: var(--muted);
+        font-size: 10px;
+        border-top: 1px solid var(--border);
+    }
+    .gematria {
+        font-size: 10px;
+        color: var(--muted);
+        font-style: italic;
+    }
+    .alert-box {
+        background: #ef444422;
+        border: 1px solid var(--critical);
+        border-radius: 6px;
+        padding: 12px 16px;
+        margin-bottom: 20px;
+    }
+    .alert-box .alert-title {
+        color: var(--critical);
+        font-weight: bold;
+        font-size: 12px;
+        margin-bottom: 4px;
+    }
+    .alert-box .alert-body {
+        color: var(--text);
+        font-size: 11px;
+    }
+    .feed-health {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        margin-right: 4px;
+    }
+    .feed-health.operational { background: var(--low); }
+    .feed-health.baseline { background: var(--high); }
+    .feed-health.error { background: var(--critical); }
+    .domain-tag {
+        display: inline-block;
+        padding: 1px 6px;
+        border-radius: 3px;
+        font-size: 9px;
+        text-transform: uppercase;
+    }
+    .domain-tag.economic { background: #3b82f622; color: #3b82f6; }
+    .domain-tag.political { background: #a855f722; color: #a855f7; }
+    .domain-tag.military { background: #ef444422; color: #ef4444; }
+    .domain-tag.religious { background: #22c55e22; color: #22c55e; }
+    .domain-tag.elements { background: #f59e0b22; color: #f59e0b; }
+    .domain-tag.governance { background: #ec489922; color: #ec4899; }
+</style>
+</head>
+<body>
+<div class="header">
+    <div>
+        <h1>GOURMET v22.0 — Entity Oracle Signal Dashboard</h1>
+        <div style="margin-top:4px; color:var(--muted); font-size:11px;">
+            30 Entity Mappings | 10 Symbols | 44 Bridge Pathways | Real-Time Market Data
+        </div>
+    </div>
+    <div class="meta">
+        <div>Date: 2026-06-04</div>
+        <div>Generated: 2026-06-04 20:00:00 UTC</div>
+        <div>Engine: v22.0 | Model: entity_oracle_v2</div>
+    </div>
+</div>
+
+<div class="stats-bar">
+    <div class="stat entities"><div class="value">30</div><div class="label">Entities</div></div>
+    <div class="stat active"><div class="value">6</div><div class="label">Temporally Active</div></div>
+    <div class="stat critical"><div class="value">0</div><div class="label">CRITICAL Signals</div></div>
+    <div class="stat high"><div class="value">0</div><div class="label">HIGH Signals</div></div>
+    <div class="stat convergences"><div class="value">0</div><div class="label">Convergences</div></div>
+    <div class="stat bridges"><div class="value">44</div><div class="label">Bridge Pathways</div></div>
+</div>
+
+<div class="container">
+
+<div class="alert-box">
+    <div class="alert-title">ALERT: CRITICAL Convergence Approaching</div>
+    <div class="alert-body">
+        55d + 124d convergence predicted for <strong>June 10-17, 2026</strong> (6-13 days).
+        11 entities across all 5 domains will activate simultaneously.
+        Affected: VIX, SPY, SWIFT, NATO ops, Quran 55, Mayon, Pope Leo XIV, Marco Rubio, Iran, Vatican, Hurricane, WHO, Temasek.
+    </div>
+</div>
+
+<div class="section">
+    <h2>Entity Signal Status (30 Entities)</h2>
+    <table>
+    <thead>
+        <tr>
+            <th>Entity</th><th>ID</th><th>Symbol</th><th>Domain</th>
+            <th>Conf</th><th>Active</th><th>Phase</th>
+            <th>Signal</th><th>Strength</th><th>Tier</th>
+        </tr>
+    </thead>
+    <tbody>
+
+        <!-- === ACTIVE ENTITIES (Symbol 55 + SWIFT) === -->
+        <tr class="minimal">
+            <td><strong>VIX (Volatility Index)</strong></td>
+            <td>ENT-001</td>
+            <td><code>55</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.97</td>
+            <td>ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>SIG-001</td>
+            <td><strong>0.3000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>S&P 500 (SPY)</strong></td>
+            <td>ENT-002</td>
+            <td><code>55</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.88</td>
+            <td>ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>SIG-002</td>
+            <td><strong>0.3000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>SWIFT</strong><span class="new-badge">NEW</span></td>
+            <td>ENT-024</td>
+            <td><code>55</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.78</td>
+            <td>ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>SIG-024</td>
+            <td><strong>0.3000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>NATO Operations</strong></td>
+            <td>ENT-015</td>
+            <td><code>55</code></td>
+            <td><span class="domain-tag military">military</span></td>
+            <td>0.85</td>
+            <td>ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>SIG-015</td>
+            <td><strong>0.3000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Surah Ar-Rahman (Quran 55)</strong></td>
+            <td>ENT-020</td>
+            <td><code>55</code></td>
+            <td><span class="domain-tag religious">religious</span></td>
+            <td>0.95</td>
+            <td>ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>SIG-020</td>
+            <td><strong>0.3000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Mayon Volcano</strong></td>
+            <td>ENT-021</td>
+            <td><code>55</code></td>
+            <td><span class="domain-tag elements">elements</span></td>
+            <td>0.82</td>
+            <td>ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>SIG-021</td>
+            <td><strong>0.3000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+
+        <!-- === INACTIVE: SYMBOL 56 === -->
+        <tr class="minimal">
+            <td><strong>Nasdaq Composite</strong></td>
+            <td>ENT-003</td>
+            <td><code>56</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.74</td>
+            <td>—</td>
+            <td>CONVERGENCE</td>
+            <td>SIG-003</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+
+        <!-- === INACTIVE: SYMBOL 100 === -->
+        <tr class="minimal">
+            <td><strong>Federal Funds Rate</strong></td>
+            <td>ENT-005</td>
+            <td><code>100</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.76</td>
+            <td>—</td>
+            <td>CONVERGENCE</td>
+            <td>SIG-005</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>US Senate</strong></td>
+            <td>ENT-009</td>
+            <td><code>100</code></td>
+            <td><span class="domain-tag political">political</span></td>
+            <td>0.80</td>
+            <td>—</td>
+            <td>CONVERGENCE</td>
+            <td>SIG-009</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal new-entity">
+            <td><strong>NATO (Enhanced)</strong><span class="new-badge">NEW</span></td>
+            <td>ENT-026</td>
+            <td><code>100</code></td>
+            <td><span class="domain-tag military">military</span></td>
+            <td>0.81</td>
+            <td>—</td>
+            <td>CONVERGENCE</td>
+            <td>SIG-026</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+
+        <!-- === INACTIVE: SYMBOL 111 === -->
+        <tr class="minimal">
+            <td><strong>Executive Orders</strong></td>
+            <td>ENT-012</td>
+            <td><code>111</code></td>
+            <td><span class="domain-tag political">political</span></td>
+            <td>0.82</td>
+            <td>—</td>
+            <td>MID_CYCLE</td>
+            <td>SIG-012</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>US Sanctions</strong></td>
+            <td>ENT-013</td>
+            <td><code>111</code></td>
+            <td><span class="domain-tag political">political</span></td>
+            <td>0.80</td>
+            <td>—</td>
+            <td>MID_CYCLE</td>
+            <td>SIG-013</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Weapons Systems</strong></td>
+            <td>ENT-017</td>
+            <td><code>111</code></td>
+            <td><span class="domain-tag military">military</span></td>
+            <td>0.78</td>
+            <td>—</td>
+            <td>MID_CYCLE</td>
+            <td>SIG-017</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal new-entity">
+            <td><strong>IMF</strong><span class="new-badge">NEW</span></td>
+            <td>ENT-025</td>
+            <td><code>111</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.75</td>
+            <td>—</td>
+            <td>MID_CYCLE</td>
+            <td>SIG-025</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal new-entity">
+            <td><strong>Solar Cycle</strong><span class="new-badge">NEW</span></td>
+            <td>ENT-030</td>
+            <td><code>111</code></td>
+            <td><span class="domain-tag elements">elements</span></td>
+            <td>0.75</td>
+            <td>—</td>
+            <td>MID_CYCLE</td>
+            <td>SIG-030</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+
+        <!-- === INACTIVE: SYMBOL 124 === -->
+        <tr class="minimal">
+            <td><strong>Pope Leo XIV</strong></td>
+            <td>ENT-010</td>
+            <td><code>124</code></td>
+            <td><span class="domain-tag religious">religious</span></td>
+            <td>0.92</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-010</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Marco Rubio</strong></td>
+            <td>ENT-011</td>
+            <td><code>124</code></td>
+            <td><span class="domain-tag political">political</span></td>
+            <td>0.85</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-011</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Iran (Geopolitical Bridge)</strong></td>
+            <td>ENT-014</td>
+            <td><code>124</code></td>
+            <td><span class="domain-tag military">military</span></td>
+            <td>0.88</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-014</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Vatican</strong></td>
+            <td>ENT-019</td>
+            <td><code>124</code></td>
+            <td><span class="domain-tag religious">religious</span></td>
+            <td>0.88</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-019</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Hurricane Season</strong></td>
+            <td>ENT-022</td>
+            <td><code>124</code></td>
+            <td><span class="domain-tag elements">elements</span></td>
+            <td>0.78</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-022</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal new-entity">
+            <td><strong>WHO</strong><span class="new-badge">NEW</span></td>
+            <td>ENT-027</td>
+            <td><code>124</code></td>
+            <td><span class="domain-tag governance">governance</span></td>
+            <td>0.68</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-027</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal new-entity">
+            <td><strong>Temasek</strong><span class="new-badge">NEW</span></td>
+            <td>ENT-029</td>
+            <td><code>124</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.65</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-029</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+
+        <!-- === INACTIVE: SYMBOL 127 === -->
+        <tr class="minimal">
+            <td><strong>127th Military Intelligence</strong></td>
+            <td>ENT-016</td>
+            <td><code>127</code></td>
+            <td><span class="domain-tag military">military</span></td>
+            <td>0.82</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-016</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>US Dollar Index (DXY)</strong></td>
+            <td>ENT-006</td>
+            <td><code>127</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.79</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-006</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+
+        <!-- === INACTIVE: SYMBOL 138 === -->
+        <tr class="minimal">
+            <td><strong>10-Year Treasury Yield</strong></td>
+            <td>ENT-008</td>
+            <td><code>138</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.85</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-008</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal new-entity">
+            <td><strong>OPEC</strong><span class="new-badge">NEW</span></td>
+            <td>ENT-023</td>
+            <td><code>138</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.72</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-023</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal new-entity">
+            <td><strong>EU Parliament</strong><span class="new-badge">NEW</span></td>
+            <td>ENT-028</td>
+            <td><code>138</code></td>
+            <td><span class="domain-tag political">political</span></td>
+            <td>0.71</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-028</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal new-entity">
+            <td><strong>Federal Reserve (Enhanced)</strong><span class="new-badge">NEW</span></td>
+            <td>ENT-005b</td>
+            <td><code>138</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.85</td>
+            <td>—</td>
+            <td>LATE_CYCLE</td>
+            <td>SIG-005b</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+
+        <!-- === INACTIVE: SYMBOL 279 === -->
+        <tr class="minimal">
+            <td><strong>Gold (GLD)</strong></td>
+            <td>ENT-007</td>
+            <td><code>279</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.69</td>
+            <td>—</td>
+            <td>CONVERGENCE</td>
+            <td>SIG-007</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+
+        <!-- === INACTIVE: SYMBOL 963 === -->
+        <tr class="minimal">
+            <td><strong>Bitcoin (BTC)</strong></td>
+            <td>ENT-004</td>
+            <td><code>963</code></td>
+            <td><span class="domain-tag economic">economic</span></td>
+            <td>0.70</td>
+            <td>—</td>
+            <td>N/A</td>
+            <td>SIG-004</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+        <tr class="minimal">
+            <td><strong>Jerusalem / Al Aqsa</strong></td>
+            <td>ENT-018</td>
+            <td><code>963</code></td>
+            <td><span class="domain-tag religious">religious</span></td>
+            <td>0.85</td>
+            <td>—</td>
+            <td>N/A</td>
+            <td>SIG-018</td>
+            <td><strong>0.0000</strong></td>
+            <td><span class="tier minimal">MINIMAL</span></td>
+        </tr>
+    </tbody>
+    </table>
+</div>
+
+<div class="section">
+    <h2>Bridge Pathway Clusters (44 pathways, 4 clusters)</h2>
+    <table>
+    <thead><tr><th>Cluster</th><th>Symbol</th><th>Window</th><th>Entities</th><th>Domains</th><th>Pathways</th></tr></thead>
+    <tbody>
+        <tr>
+            <td><strong>ACTIVATION</strong></td>
+            <td><code>55</code></td>
+            <td>55d</td>
+            <td>6</td>
+            <td>4 (econ, military, religious, elements)</td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td><strong>BRIDGE</strong></td>
+            <td><code>124</code></td>
+            <td>124d</td>
+            <td>7</td>
+            <td>5 (all domains)</td>
+            <td>21</td>
+        </tr>
+        <tr>
+            <td><strong>BRIDGE+</strong></td>
+            <td><code>138</code></td>
+            <td>138d</td>
+            <td>4</td>
+            <td>2 (econ, political)</td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td><strong>AWAKENING</strong></td>
+            <td><code>111</code></td>
+            <td>111d</td>
+            <td>5</td>
+            <td>4 (political, military, economic, elements)</td>
+            <td>10</td>
+        </tr>
+    </tbody>
+    </table>
+</div>
+
+<div class="section">
+    <h2>Temporal Window Status</h2>
+    <table>
+    <thead><tr><th>Window</th><th>Active</th><th>Phase</th><th>Position</th><th>Days to Next</th><th>Cycle</th><th>Entities</th></tr></thead>
+    <tbody>
+        <tr>
+            <td><strong>55-day</strong></td>
+            <td>ACTIVE</td>
+            <td>PRE_ACTIVATION</td>
+            <td>50</td>
+            <td>5</td>
+            <td>15</td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td><strong>56-day</strong></td>
+            <td>inactive</td>
+            <td>CONVERGENCE</td>
+            <td>34</td>
+            <td>22</td>
+            <td>15</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td><strong>100-day</strong></td>
+            <td>inactive</td>
+            <td>CONVERGENCE</td>
+            <td>66</td>
+            <td>34</td>
+            <td>8</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td><strong>111-day</strong></td>
+            <td>inactive</td>
+            <td>MID_CYCLE</td>
+            <td>45</td>
+            <td>66</td>
+            <td>7</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td><strong>124-day</strong></td>
+            <td>inactive</td>
+            <td>LATE_CYCLE</td>
+            <td>110</td>
+            <td>14</td>
+            <td>6</td>
+            <td>7</td>
+        </tr>
+        <tr>
+            <td><strong>127-day</strong></td>
+            <td>inactive</td>
+            <td>LATE_CYCLE</td>
+            <td>97</td>
+            <td>30</td>
+            <td>6</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td><strong>138-day</strong></td>
+            <td>inactive</td>
+            <td>LATE_CYCLE</td>
+            <td>104</td>
+            <td>34</td>
+            <td>5</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td><strong>279-day</strong></td>
+            <td>inactive</td>
+            <td>CONVERGENCE</td>
+            <td>175</td>
+            <td>104</td>
+            <td>2</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td><strong>666-day</strong></td>
+            <td>inactive</td>
+            <td>MID_CYCLE</td>
+            <td>307</td>
+            <td>359</td>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+    </tbody>
+    </table>
+</div>
+
+<div class="section">
+    <h2>Feed Health</h2>
+    <table>
+    <thead><tr><th>Feed</th><th>Status</th><th>Entities</th><th>Latency</th></tr></thead>
+    <tbody>
+        <tr><td><span class="feed-health operational"></span>yfinance (market data)</td><td>OPERATIONAL</td><td>8</td><td>&lt; 5s</td></tr>
+        <tr><td><span class="feed-health operational"></span>FRED (economic data)</td><td>OPERATIONAL</td><td>1</td><td>&lt; 10s</td></tr>
+        <tr><td><span class="feed-health operational"></span>Calendar feeds</td><td>OPERATIONAL</td><td>5</td><td>&lt; 60s</td></tr>
+        <tr><td><span class="feed-health baseline"></span>News feeds</td><td>BASELINE</td><td>16</td><td>N/A — no live feed yet</td></tr>
+        <tr><td><span class="feed-health operational"></span>Static/computed</td><td>OPERATIONAL</td><td>1</td><td>N/A</td></tr>
+    </tbody>
+    </table>
+</div>
+
+<div class="section">
+    <h2>Forward Predictions (Next 90 Days)</h2>
+    <table>
+    <thead><tr><th>Date Range</th><th>Windows</th><th>Type</th><th>Entities</th><th>Tier</th></tr></thead>
+    <tbody>
+        <tr><td>2026-06-09</td><td>55d</td><td>Single</td><td>6</td><td>LOW</td></tr>
+        <tr class="critical"><td><strong>2026-06-10 to 06-17</strong></td><td>55d+124d</td><td><strong>Activation-Bridge</strong></td><td><strong>11</strong></td><td><strong>CRITICAL</strong></td></tr>
+        <tr class="critical"><td><strong>2026-06-18 to 06-19</strong></td><td>56d+124d</td><td><strong>Shadow-Bridge</strong></td><td><strong>8</strong></td><td><strong>CRITICAL</strong></td></tr>
+        <tr><td>2026-06-25</td><td>55d+111d</td><td>Activation-Awakening</td><td>11</td><td>HIGH</td></tr>
+        <tr><td>2026-07-01</td><td>100d+138d</td><td>Authority-Bridge+</td><td>7</td><td>MODERATE</td></tr>
+        <tr><td>2026-07-15</td><td>111d+124d</td><td>Awakening-Bridge</td><td>12</td><td>HIGH</td></tr>
+        <tr><td>2026-08-01</td><td>55d+138d</td><td>Activation-Bridge+</td><td>10</td><td>MODERATE</td></tr>
+    </tbody>
+    </table>
+</div>
+
+</div>
+
+<div class="footer">
+    GOURMET v22.0 — Entity Oracle Expansion | Task: t_v22_3 | 30 Entities | 44 Bridges | 30 Signals<br>
+    Generated: 2026-06-04T20:00:00 UTC | deepseek/deepseek-chat-v3-0324<br>
+    Access is obligation because knowledge is commons.
+</div>
+</body>
+</html>

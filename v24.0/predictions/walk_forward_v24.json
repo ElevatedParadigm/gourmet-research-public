@@ -1,0 +1,764 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "test_period": "2020-03-31 to 2020-04-29",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 25.3,
+      "critical": 25,
+      "high": 5,
+      "max_active": 10
+    },
+    {
+      "fold": 1,
+      "test_period": "2020-04-30 to 2020-05-29",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 24.5,
+      "critical": 26,
+      "high": 4,
+      "max_active": 10
+    },
+    {
+      "fold": 2,
+      "test_period": "2020-05-30 to 2020-06-28",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 28.8,
+      "critical": 20,
+      "high": 10,
+      "max_active": 10
+    },
+    {
+      "fold": 3,
+      "test_period": "2020-06-29 to 2020-07-28",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 27.6,
+      "critical": 23,
+      "high": 7,
+      "max_active": 11
+    },
+    {
+      "fold": 4,
+      "test_period": "2020-07-29 to 2020-08-27",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 25.1,
+      "critical": 21,
+      "high": 9,
+      "max_active": 9
+    },
+    {
+      "fold": 5,
+      "test_period": "2020-08-28 to 2020-09-26",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.0,
+      "critical": 29,
+      "high": 1,
+      "max_active": 10
+    },
+    {
+      "fold": 6,
+      "test_period": "2020-09-27 to 2020-10-26",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.5,
+      "critical": 28,
+      "high": 2,
+      "max_active": 10
+    },
+    {
+      "fold": 7,
+      "test_period": "2020-10-27 to 2020-11-25",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 27.9,
+      "critical": 25,
+      "high": 5,
+      "max_active": 10
+    },
+    {
+      "fold": 8,
+      "test_period": "2020-11-26 to 2020-12-25",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.9,
+      "critical": 19,
+      "high": 11,
+      "max_active": 8
+    },
+    {
+      "fold": 9,
+      "test_period": "2020-12-26 to 2021-01-24",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.1,
+      "critical": 27,
+      "high": 3,
+      "max_active": 9
+    },
+    {
+      "fold": 10,
+      "test_period": "2021-01-25 to 2021-02-23",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 23.7,
+      "critical": 19,
+      "high": 11,
+      "max_active": 9
+    },
+    {
+      "fold": 11,
+      "test_period": "2021-02-24 to 2021-03-25",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 21.6,
+      "critical": 21,
+      "high": 9,
+      "max_active": 9
+    },
+    {
+      "fold": 12,
+      "test_period": "2021-03-26 to 2021-04-24",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 25.1,
+      "critical": 22,
+      "high": 8,
+      "max_active": 10
+    },
+    {
+      "fold": 13,
+      "test_period": "2021-04-25 to 2021-05-24",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 21.6,
+      "critical": 30,
+      "high": 0,
+      "max_active": 9
+    },
+    {
+      "fold": 14,
+      "test_period": "2021-05-25 to 2021-06-23",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 24.5,
+      "critical": 25,
+      "high": 5,
+      "max_active": 8
+    },
+    {
+      "fold": 15,
+      "test_period": "2021-06-24 to 2021-07-23",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 20.7,
+      "critical": 18,
+      "high": 12,
+      "max_active": 8
+    },
+    {
+      "fold": 16,
+      "test_period": "2021-07-24 to 2021-08-22",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 27.7,
+      "critical": 23,
+      "high": 7,
+      "max_active": 9
+    },
+    {
+      "fold": 17,
+      "test_period": "2021-08-23 to 2021-09-21",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 23.9,
+      "critical": 25,
+      "high": 5,
+      "max_active": 11
+    },
+    {
+      "fold": 18,
+      "test_period": "2021-09-22 to 2021-10-21",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.1,
+      "critical": 29,
+      "high": 1,
+      "max_active": 11
+    },
+    {
+      "fold": 19,
+      "test_period": "2021-10-22 to 2021-11-20",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 26.4,
+      "critical": 30,
+      "high": 0,
+      "max_active": 10
+    },
+    {
+      "fold": 20,
+      "test_period": "2021-11-21 to 2021-12-20",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 28.4,
+      "critical": 27,
+      "high": 3,
+      "max_active": 10
+    },
+    {
+      "fold": 21,
+      "test_period": "2021-12-21 to 2022-01-19",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 27.7,
+      "critical": 25,
+      "high": 5,
+      "max_active": 13
+    },
+    {
+      "fold": 22,
+      "test_period": "2022-01-20 to 2022-02-18",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 28.7,
+      "critical": 25,
+      "high": 5,
+      "max_active": 13
+    },
+    {
+      "fold": 23,
+      "test_period": "2022-02-19 to 2022-03-20",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 23.6,
+      "critical": 18,
+      "high": 12,
+      "max_active": 8
+    },
+    {
+      "fold": 24,
+      "test_period": "2022-03-21 to 2022-04-19",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 23.6,
+      "critical": 22,
+      "high": 8,
+      "max_active": 8
+    },
+    {
+      "fold": 25,
+      "test_period": "2022-04-20 to 2022-05-19",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 25.7,
+      "critical": 24,
+      "high": 6,
+      "max_active": 11
+    },
+    {
+      "fold": 26,
+      "test_period": "2022-05-20 to 2022-06-18",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 20.0,
+      "critical": 23,
+      "high": 7,
+      "max_active": 11
+    },
+    {
+      "fold": 27,
+      "test_period": "2022-06-19 to 2022-07-18",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 23.9,
+      "critical": 25,
+      "high": 5,
+      "max_active": 8
+    },
+    {
+      "fold": 28,
+      "test_period": "2022-07-19 to 2022-08-17",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 19.7,
+      "critical": 18,
+      "high": 12,
+      "max_active": 7
+    },
+    {
+      "fold": 29,
+      "test_period": "2022-08-18 to 2022-09-16",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 28.9,
+      "critical": 24,
+      "high": 6,
+      "max_active": 11
+    },
+    {
+      "fold": 30,
+      "test_period": "2022-09-17 to 2022-10-16",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 23.7,
+      "critical": 25,
+      "high": 5,
+      "max_active": 10
+    },
+    {
+      "fold": 31,
+      "test_period": "2022-10-17 to 2022-11-15",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.7,
+      "critical": 24,
+      "high": 6,
+      "max_active": 8
+    },
+    {
+      "fold": 32,
+      "test_period": "2022-11-16 to 2022-12-15",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 34.3,
+      "critical": 30,
+      "high": 0,
+      "max_active": 13
+    },
+    {
+      "fold": 33,
+      "test_period": "2022-12-16 to 2023-01-14",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 23.9,
+      "critical": 21,
+      "high": 9,
+      "max_active": 10
+    },
+    {
+      "fold": 34,
+      "test_period": "2023-01-15 to 2023-02-13",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 24.1,
+      "critical": 30,
+      "high": 0,
+      "max_active": 9
+    },
+    {
+      "fold": 35,
+      "test_period": "2023-02-14 to 2023-03-15",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 20.3,
+      "critical": 21,
+      "high": 9,
+      "max_active": 8
+    },
+    {
+      "fold": 36,
+      "test_period": "2023-03-16 to 2023-04-14",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 29.9,
+      "critical": 21,
+      "high": 9,
+      "max_active": 11
+    },
+    {
+      "fold": 37,
+      "test_period": "2023-04-15 to 2023-05-14",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 21.5,
+      "critical": 19,
+      "high": 11,
+      "max_active": 9
+    },
+    {
+      "fold": 38,
+      "test_period": "2023-05-15 to 2023-06-13",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 27.5,
+      "critical": 29,
+      "high": 1,
+      "max_active": 10
+    },
+    {
+      "fold": 39,
+      "test_period": "2023-06-14 to 2023-07-13",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 23.2,
+      "critical": 16,
+      "high": 14,
+      "max_active": 9
+    },
+    {
+      "fold": 40,
+      "test_period": "2023-07-14 to 2023-08-12",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 23.6,
+      "critical": 25,
+      "high": 5,
+      "max_active": 9
+    },
+    {
+      "fold": 41,
+      "test_period": "2023-08-13 to 2023-09-11",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 17.9,
+      "critical": 17,
+      "high": 13,
+      "max_active": 7
+    },
+    {
+      "fold": 42,
+      "test_period": "2023-09-12 to 2023-10-11",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 28.9,
+      "critical": 28,
+      "high": 2,
+      "max_active": 10
+    },
+    {
+      "fold": 43,
+      "test_period": "2023-10-12 to 2023-11-10",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.4,
+      "critical": 16,
+      "high": 14,
+      "max_active": 11
+    },
+    {
+      "fold": 44,
+      "test_period": "2023-11-11 to 2023-12-10",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 31.5,
+      "critical": 24,
+      "high": 6,
+      "max_active": 11
+    },
+    {
+      "fold": 45,
+      "test_period": "2023-12-11 to 2024-01-09",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 20.0,
+      "critical": 25,
+      "high": 5,
+      "max_active": 11
+    },
+    {
+      "fold": 46,
+      "test_period": "2024-01-10 to 2024-02-08",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 30.0,
+      "critical": 30,
+      "high": 0,
+      "max_active": 12
+    },
+    {
+      "fold": 47,
+      "test_period": "2024-02-09 to 2024-03-09",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 25.9,
+      "critical": 22,
+      "high": 8,
+      "max_active": 9
+    },
+    {
+      "fold": 48,
+      "test_period": "2024-03-10 to 2024-04-08",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 20.3,
+      "critical": 18,
+      "high": 12,
+      "max_active": 9
+    },
+    {
+      "fold": 49,
+      "test_period": "2024-04-09 to 2024-05-08",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 23.3,
+      "critical": 25,
+      "high": 5,
+      "max_active": 11
+    },
+    {
+      "fold": 50,
+      "test_period": "2024-05-09 to 2024-06-07",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 25.5,
+      "critical": 22,
+      "high": 8,
+      "max_active": 9
+    },
+    {
+      "fold": 51,
+      "test_period": "2024-06-08 to 2024-07-07",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 26.8,
+      "critical": 27,
+      "high": 3,
+      "max_active": 9
+    },
+    {
+      "fold": 52,
+      "test_period": "2024-07-08 to 2024-08-06",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.5,
+      "critical": 18,
+      "high": 12,
+      "max_active": 9
+    },
+    {
+      "fold": 53,
+      "test_period": "2024-08-07 to 2024-09-05",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 21.2,
+      "critical": 23,
+      "high": 7,
+      "max_active": 7
+    },
+    {
+      "fold": 54,
+      "test_period": "2024-09-06 to 2024-10-05",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.5,
+      "critical": 23,
+      "high": 7,
+      "max_active": 9
+    },
+    {
+      "fold": 55,
+      "test_period": "2024-10-06 to 2024-11-04",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 27.6,
+      "critical": 21,
+      "high": 9,
+      "max_active": 12
+    },
+    {
+      "fold": 56,
+      "test_period": "2024-11-05 to 2024-12-04",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.0,
+      "critical": 21,
+      "high": 9,
+      "max_active": 8
+    },
+    {
+      "fold": 57,
+      "test_period": "2024-12-05 to 2025-01-03",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 27.6,
+      "critical": 22,
+      "high": 8,
+      "max_active": 9
+    },
+    {
+      "fold": 58,
+      "test_period": "2025-01-04 to 2025-02-02",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.7,
+      "critical": 21,
+      "high": 9,
+      "max_active": 11
+    },
+    {
+      "fold": 59,
+      "test_period": "2025-02-03 to 2025-03-04",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 35.6,
+      "critical": 30,
+      "high": 0,
+      "max_active": 12
+    },
+    {
+      "fold": 60,
+      "test_period": "2025-03-05 to 2025-04-03",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 23.6,
+      "critical": 23,
+      "high": 7,
+      "max_active": 9
+    },
+    {
+      "fold": 61,
+      "test_period": "2025-04-04 to 2025-05-03",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 18.9,
+      "critical": 17,
+      "high": 13,
+      "max_active": 8
+    },
+    {
+      "fold": 62,
+      "test_period": "2025-05-04 to 2025-06-02",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 28.0,
+      "critical": 26,
+      "high": 4,
+      "max_active": 10
+    },
+    {
+      "fold": 63,
+      "test_period": "2025-06-03 to 2025-07-02",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.1,
+      "critical": 24,
+      "high": 6,
+      "max_active": 9
+    },
+    {
+      "fold": 64,
+      "test_period": "2025-07-03 to 2025-08-01",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 24.5,
+      "critical": 27,
+      "high": 3,
+      "max_active": 9
+    },
+    {
+      "fold": 65,
+      "test_period": "2025-08-02 to 2025-08-31",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 18.5,
+      "critical": 16,
+      "high": 14,
+      "max_active": 10
+    },
+    {
+      "fold": 66,
+      "test_period": "2025-09-01 to 2025-09-30",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 30.0,
+      "critical": 24,
+      "high": 6,
+      "max_active": 12
+    },
+    {
+      "fold": 67,
+      "test_period": "2025-10-01 to 2025-10-30",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 28.3,
+      "critical": 29,
+      "high": 1,
+      "max_active": 10
+    },
+    {
+      "fold": 68,
+      "test_period": "2025-10-31 to 2025-11-29",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 19.7,
+      "critical": 20,
+      "high": 10,
+      "max_active": 8
+    },
+    {
+      "fold": 69,
+      "test_period": "2025-11-30 to 2025-12-29",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 26.8,
+      "critical": 21,
+      "high": 9,
+      "max_active": 11
+    },
+    {
+      "fold": 70,
+      "test_period": "2025-12-30 to 2026-01-28",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 20.9,
+      "critical": 18,
+      "high": 12,
+      "max_active": 11
+    },
+    {
+      "fold": 71,
+      "test_period": "2026-01-29 to 2026-02-27",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 25.1,
+      "critical": 26,
+      "high": 4,
+      "max_active": 9
+    },
+    {
+      "fold": 72,
+      "test_period": "2026-02-28 to 2026-03-29",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 25.6,
+      "critical": 30,
+      "high": 0,
+      "max_active": 9
+    },
+    {
+      "fold": 73,
+      "test_period": "2026-03-30 to 2026-04-28",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.0,
+      "critical": 28,
+      "high": 2,
+      "max_active": 10
+    },
+    {
+      "fold": 74,
+      "test_period": "2026-04-29 to 2026-05-28",
+      "train_conv_pct": 100.0,
+      "test_conv_pct": 100.0,
+      "test_active_pct": 22.4,
+      "critical": 20,
+      "high": 10,
+      "max_active": 9
+    }
+  ],
+  "fold_count": 75,
+  "avg_train_conv": 100.0,
+  "avg_test_conv": 100.0,
+  "std_test_conv": 0.0,
+  "stability_threshold": 0.15,
+  "is_stable": true,
+  "zero_convergence_folds": [],
+  "zero_fold_count": 0,
+  "total_critical": 1759,
+  "total_high": 491
+}
