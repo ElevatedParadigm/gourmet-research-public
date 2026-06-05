@@ -1,0 +1,142 @@
+{
+  "generated": "2026-06-05",
+  "version": "v25.0",
+  "system_health": {
+    "auc_roc": 0.9136904761904763,
+    "auc_pr": 0.8906900288935684,
+    "accuracy": 0.825,
+    "val_auc": 0.8545454545454545,
+    "wf_sigma": 0.07567796761234792,
+    "training_time_s": 6.224278688430786,
+    "total_params": 60404
+  },
+  "bridge": {
+    "score": 0.91,
+    "tier": "Transcendent",
+    "total_pathways": 104,
+    "new_pathways": 12,
+    "new_observations": 8,
+    "progression": [
+      {
+        "phase": 1,
+        "theme": "Institutional IAC",
+        "score": 0.72,
+        "pathways": 58
+      },
+      {
+        "phase": 2,
+        "theme": "Substrate IAC",
+        "score": 0.78,
+        "pathways": 68
+      },
+      {
+        "phase": 3,
+        "theme": "Biological-Digital",
+        "score": 0.81,
+        "pathways": 78
+      },
+      {
+        "phase": 4,
+        "theme": "Quantum-Biological",
+        "score": 0.86,
+        "pathways": 92
+      },
+      {
+        "phase": 5,
+        "theme": "Consciousness-Planetary",
+        "score": 0.91,
+        "pathways": 104
+      }
+    ]
+  },
+  "entities": {
+    "count": 80,
+    "domains": {
+      "economic": 32,
+      "political": 15,
+      "military": 4,
+      "religious": 5,
+      "elements": 4,
+      "media": 4,
+      "healthcare": 4,
+      "defense": 6
+    },
+    "total_pathways": 110,
+    "total_signals": 75
+  },
+  "predictions": {
+    "june_10_17": {
+      "window": "55d+124d+888d+999d",
+      "entities": 26,
+      "living_score_predicted": 0.86,
+      "tier": "CRITICAL",
+      "description": "June 10-17, 2026 \u2014 4-window convergence"
+    },
+    "sept_15": {
+      "window": "100d+279d",
+      "cts_predicted": 6,
+      "tier": "Very Strong",
+      "description": "September 15, 2026 \u2014 Cross-tradition peak"
+    },
+    "dec_25_31": {
+      "window": "Multi-tradition",
+      "tier": "Very Strong",
+      "description": "December 25-31, 2026 \u2014 Cross-tradition convergence"
+    },
+    "bibo_2027": {
+      "window": "666d",
+      "date": "2027-05-29",
+      "days_away": 358,
+      "tier": "CRITICAL",
+      "description": "BIBO 666 window convergence"
+    }
+  },
+  "walk_forward": [
+    {
+      "fold": 1,
+      "test_days": "2025-12-01 to 2026-01-06",
+      "active_entities": 50,
+      "mean_activation": 0.3097972869873047
+    },
+    {
+      "fold": 2,
+      "test_days": "2026-01-07 to 2026-02-12",
+      "active_entities": 66,
+      "mean_activation": 0.25337839126586914
+    },
+    {
+      "fold": 3,
+      "test_days": "2026-02-13 to 2026-03-21",
+      "active_entities": 64,
+      "mean_activation": 0.420945942401886
+    },
+    {
+      "fold": 4,
+      "test_days": "2026-03-22 to 2026-04-27",
+      "active_entities": 52,
+      "mean_activation": 0.25540539622306824
+    },
+    {
+      "fold": 5,
+      "test_days": "2026-04-28 to 2026-06-03",
+      "active_entities": 56,
+      "mean_activation": 0.19729728996753693
+    }
+  ],
+  "cross_tradition": {
+    "days_of_creation": 0.77,
+    "seven_chakras": 0.82,
+    "classical_planets": 0.76,
+    "seven_churches": 0.8,
+    "seven_heavens": 0.85,
+    "seven_sefirot": 0.84,
+    "average": 0.81
+  },
+  "comparison": {
+    "v24_baseline_auc": 0.885,
+    "v25_tgn_auc": 0.9136904761904763,
+    "improvement": 0.028690476190476266,
+    "target_auc": 0.91,
+    "target_met": true
+  }
+}

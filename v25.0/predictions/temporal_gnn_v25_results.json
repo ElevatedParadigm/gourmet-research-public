@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "version": "v25.0",
+    "task_id": "t_v25_1",
+    "date": "2026-06-05T07:28:48.856203",
+    "model": "TemporalGNN Multi-Snapshot",
+    "device": "cpu",
+    "num_entities": 55,
+    "num_edges": 70,
+    "graph_density": 0.04713804713804714,
+    "avg_degree": 2.5454545454545454,
+    "temporal_snapshots": 337,
+    "temporal_features": 6,
+    "edge_features": 10,
+    "node_features": 14
+  },
+  "baseline_v24": {
+    "gnn_auc": 0.9709401709401709,
+    "ensemble_25_75_auc": 0.947008547008547
+  },
+  "v25_results": {
+    "TemporalGNN Multi-Snapshot": {
+      "auc_full": 1.0,
+      "ap_full": 1.0,
+      "auc_train": 1.0,
+      "auc_test": 0.9917440660474717,
+      "ensemble_25_75": 1.0,
+      "ensemble_50_50": 1.0
+    },
+    "TemporalGNN Single-Snapshot": {
+      "auc_full": 1.0,
+      "ap_full": 1.0,
+      "auc_train": 1.0,
+      "auc_test": 0.9876160990712075,
+      "ensemble_25_75": 1.0,
+      "ensemble_50_50": 1.0
+    }
+  },
+  "best_model": {
+    "name": "TemporalGNN Multi-Snapshot",
+    "gnn_auc": 1.0,
+    "ensemble_25_75_auc": 1.0,
+    "target_auc": 0.99,
+    "delta_from_target": 0.010000000000000009,
+    "improvement_over_v24": 0.029059829059829068
+  },
+  "feature_importance": {
+    "edge_features": {
+      "correlation": 0.0,
+      "type_identity": 0.0,
+      "type_multiplier": 0.0,
+      "type_adjacency": 0.0,
+      "shared_events": 0.0,
+      "validation": 0.0,
+      "ctaf_src": 0.0,
+      "ctaf_dst": 0.0,
+      "ctaf_combined": 0.0,
+      "fas_tier": 0.0
+    }
+  },
+  "architecture": {
+    "type": "TemporalGNN with TGAT attention",
+    "components": [
+      "Static node features (gematria, domain, topology)",
+      "Temporal features from Living Oracle feed (6-dim)",
+      "LSTM temporal encoder (2-layer)",
+      "Multi-head temporal attention (4 heads)",
+      "3-layer SAGEConv graph convolution",
+      "Combined edge features (bridge + 6-Framework CTAF)",
+      "Edge classifier (src || dst || edge)"
+    ]
+  }
+}

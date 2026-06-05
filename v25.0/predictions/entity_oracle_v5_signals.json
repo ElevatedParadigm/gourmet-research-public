@@ -1,0 +1,1882 @@
+{
+  "version": "v25.0",
+  "entity_count": 92,
+  "domains": {
+    "economic": 29,
+    "political": 18,
+    "military": 4,
+    "religious": 4,
+    "elements": 4,
+    "corporate_tech": 15,
+    "healthcare": 1,
+    "defense": 2,
+    "conservation": 3,
+    "media": 6,
+    "education": 6
+  },
+  "total_pathways": 154,
+  "total_signals": 88,
+  "entities": [
+    {
+      "id": "ENT-005b",
+      "name": "Federal Reserve",
+      "gematria": 143,
+      "dr": 8,
+      "domain": "economic",
+      "window": 138,
+      "confidence": 0.85,
+      "bridges": 4,
+      "avg_strength": 0.79,
+      "exact_match": false,
+      "signals": 1
+    },
+    {
+      "id": "ENT-005",
+      "name": "Federal Funds Rate",
+      "gematria": 28,
+      "dr": 1,
+      "domain": "economic",
+      "window": 100,
+      "confidence": 0.76,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-006",
+      "name": "US Dollar Index",
+      "gematria": 127,
+      "dr": 1,
+      "domain": "economic",
+      "window": 127,
+      "confidence": 0.79,
+      "bridges": 4,
+      "avg_strength": 0.81,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-008",
+      "name": "10-Year Treasury",
+      "gematria": 138,
+      "dr": 3,
+      "domain": "economic",
+      "window": 138,
+      "confidence": 0.85,
+      "bridges": 5,
+      "avg_strength": 0.82,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-007",
+      "name": "Gold",
+      "gematria": 279,
+      "dr": 9,
+      "domain": "economic",
+      "window": 279,
+      "confidence": 0.69,
+      "bridges": 2,
+      "avg_strength": 0.67,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-001",
+      "name": "VIX",
+      "gematria": 55,
+      "dr": 1,
+      "domain": "economic",
+      "window": 55,
+      "confidence": 0.97,
+      "bridges": 6,
+      "avg_strength": 0.85,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-002",
+      "name": "S&P 500",
+      "gematria": 55,
+      "dr": 1,
+      "domain": "economic",
+      "window": 55,
+      "confidence": 0.88,
+      "bridges": 5,
+      "avg_strength": 0.82,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-003",
+      "name": "Nasdaq",
+      "gematria": 56,
+      "dr": 2,
+      "domain": "economic",
+      "window": 56,
+      "confidence": 0.74,
+      "bridges": 4,
+      "avg_strength": 0.74,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-004",
+      "name": "Bitcoin",
+      "gematria": 963,
+      "dr": 9,
+      "domain": "economic",
+      "window": 963,
+      "confidence": 0.7,
+      "bridges": 2,
+      "avg_strength": 0.68,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-023",
+      "name": "OPEC",
+      "gematria": 39,
+      "dr": 3,
+      "domain": "economic",
+      "window": 138,
+      "confidence": 0.72,
+      "bridges": 4,
+      "avg_strength": 0.76,
+      "exact_match": false,
+      "signals": 1
+    },
+    {
+      "id": "ENT-024",
+      "name": "SWIFT",
+      "gematria": 77,
+      "dr": 5,
+      "domain": "economic",
+      "window": 55,
+      "confidence": 0.78,
+      "bridges": 3,
+      "avg_strength": 0.75,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-025",
+      "name": "IMF",
+      "gematria": 28,
+      "dr": 1,
+      "domain": "economic",
+      "window": 111,
+      "confidence": 0.75,
+      "bridges": 4,
+      "avg_strength": 0.76,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-029",
+      "name": "Temasek",
+      "gematria": 74,
+      "dr": 2,
+      "domain": "economic",
+      "window": 124,
+      "confidence": 0.65,
+      "bridges": 3,
+      "avg_strength": 0.68,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-031",
+      "name": "World Bank",
+      "gematria": 100,
+      "dr": 1,
+      "domain": "economic",
+      "window": 100,
+      "confidence": 0.77,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-032",
+      "name": "BIS",
+      "gematria": 371,
+      "dr": 2,
+      "domain": "economic",
+      "window": 371,
+      "confidence": 0.73,
+      "bridges": 2,
+      "avg_strength": 0.69,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-035",
+      "name": "BRICS",
+      "gematria": 51,
+      "dr": 6,
+      "domain": "economic",
+      "window": 55,
+      "confidence": 0.72,
+      "bridges": 3,
+      "avg_strength": 0.7,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-038",
+      "name": "European Central Bank",
+      "gematria": 196,
+      "dr": 7,
+      "domain": "economic",
+      "window": 196,
+      "confidence": 0.71,
+      "bridges": 2,
+      "avg_strength": 0.67,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-039",
+      "name": "WTO",
+      "gematria": 269,
+      "dr": 8,
+      "domain": "economic",
+      "window": 279,
+      "confidence": 0.69,
+      "bridges": 2,
+      "avg_strength": 0.66,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-009",
+      "name": "US Senate",
+      "gematria": 100,
+      "dr": 1,
+      "domain": "political",
+      "window": 100,
+      "confidence": 0.8,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-012",
+      "name": "Executive Orders",
+      "gematria": 111,
+      "dr": 3,
+      "domain": "political",
+      "window": 111,
+      "confidence": 0.82,
+      "bridges": 4,
+      "avg_strength": 0.78,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-013",
+      "name": "US Sanctions",
+      "gematria": 111,
+      "dr": 3,
+      "domain": "political",
+      "window": 111,
+      "confidence": 0.8,
+      "bridges": 3,
+      "avg_strength": 0.76,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-011",
+      "name": "Marco Rubio",
+      "gematria": 124,
+      "dr": 7,
+      "domain": "political",
+      "window": 124,
+      "confidence": 0.85,
+      "bridges": 4,
+      "avg_strength": 0.8,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-028",
+      "name": "EU Parliament",
+      "gematria": 135,
+      "dr": 9,
+      "domain": "political",
+      "window": 138,
+      "confidence": 0.71,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-033",
+      "name": "G7",
+      "gematria": 7,
+      "dr": 7,
+      "domain": "political",
+      "window": 56,
+      "confidence": 0.7,
+      "bridges": 2,
+      "avg_strength": 0.66,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-034",
+      "name": "G20",
+      "gematria": 7,
+      "dr": 7,
+      "domain": "political",
+      "window": 56,
+      "confidence": 0.7,
+      "bridges": 3,
+      "avg_strength": 0.68,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-036",
+      "name": "ASEAN",
+      "gematria": 40,
+      "dr": 4,
+      "domain": "political",
+      "window": 40,
+      "confidence": 0.68,
+      "bridges": 4,
+      "avg_strength": 0.7,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-037",
+      "name": "African Union",
+      "gematria": 125,
+      "dr": 8,
+      "domain": "political",
+      "window": 124,
+      "confidence": 0.74,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-040",
+      "name": "United Nations",
+      "gematria": 165,
+      "dr": 3,
+      "domain": "political",
+      "window": 55,
+      "confidence": 0.72,
+      "bridges": 3,
+      "avg_strength": 0.68,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-041",
+      "name": "European Union",
+      "gematria": 26,
+      "dr": 8,
+      "domain": "political",
+      "window": 26,
+      "confidence": 0.74,
+      "bridges": 3,
+      "avg_strength": 0.7,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-042",
+      "name": "Mercosur",
+      "gematria": 112,
+      "dr": 4,
+      "domain": "political",
+      "window": 111,
+      "confidence": 0.66,
+      "bridges": 2,
+      "avg_strength": 0.64,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-043",
+      "name": "GCC",
+      "gematria": 13,
+      "dr": 4,
+      "domain": "political",
+      "window": 13,
+      "confidence": 0.63,
+      "bridges": 2,
+      "avg_strength": 0.6,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-045",
+      "name": "CPTPP",
+      "gematria": 71,
+      "dr": 8,
+      "domain": "political",
+      "window": 71,
+      "confidence": 0.6,
+      "bridges": 2,
+      "avg_strength": 0.58,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-070",
+      "name": "CARICOM",
+      "gematria": 62,
+      "dr": 8,
+      "domain": "political",
+      "window": 62,
+      "confidence": 0.58,
+      "bridges": 3,
+      "avg_strength": 0.64,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-071",
+      "name": "ECOWAS",
+      "gematria": 66,
+      "dr": 3,
+      "domain": "political",
+      "window": 70,
+      "confidence": 0.61,
+      "bridges": 2,
+      "avg_strength": 0.62,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-026",
+      "name": "NATO",
+      "gematria": 50,
+      "dr": 5,
+      "domain": "military",
+      "window": 100,
+      "confidence": 0.81,
+      "bridges": 4,
+      "avg_strength": 0.76,
+      "exact_match": false,
+      "signals": 1
+    },
+    {
+      "id": "ENT-014",
+      "name": "Iran",
+      "gematria": 124,
+      "dr": 7,
+      "domain": "military",
+      "window": 124,
+      "confidence": 0.88,
+      "bridges": 5,
+      "avg_strength": 0.82,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-016",
+      "name": "127th MI",
+      "gematria": 127,
+      "dr": 1,
+      "domain": "military",
+      "window": 127,
+      "confidence": 0.82,
+      "bridges": 4,
+      "avg_strength": 0.84,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-017",
+      "name": "Weapons Systems",
+      "gematria": 111,
+      "dr": 3,
+      "domain": "military",
+      "window": 111,
+      "confidence": 0.78,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-010",
+      "name": "Pope Leo XIV",
+      "gematria": 124,
+      "dr": 7,
+      "domain": "religious",
+      "window": 124,
+      "confidence": 0.92,
+      "bridges": 5,
+      "avg_strength": 0.84,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-019",
+      "name": "Vatican",
+      "gematria": 124,
+      "dr": 7,
+      "domain": "religious",
+      "window": 124,
+      "confidence": 0.88,
+      "bridges": 4,
+      "avg_strength": 0.82,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-018",
+      "name": "Al Aqsa",
+      "gematria": 963,
+      "dr": 9,
+      "domain": "religious",
+      "window": 963,
+      "confidence": 0.85,
+      "bridges": 2,
+      "avg_strength": 0.78,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-027",
+      "name": "WHO",
+      "gematria": 46,
+      "dr": 1,
+      "domain": "religious",
+      "window": 124,
+      "confidence": 0.68,
+      "bridges": 3,
+      "avg_strength": 0.68,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-020",
+      "name": "Surah Ar-Rahman",
+      "gematria": 55,
+      "dr": 1,
+      "domain": "elements",
+      "window": 55,
+      "confidence": 0.95,
+      "bridges": 4,
+      "avg_strength": 0.82,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-021",
+      "name": "Mayon Volcano",
+      "gematria": 55,
+      "dr": 1,
+      "domain": "elements",
+      "window": 55,
+      "confidence": 0.82,
+      "bridges": 3,
+      "avg_strength": 0.76,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-022",
+      "name": "Hurricane Season",
+      "gematria": 124,
+      "dr": 7,
+      "domain": "elements",
+      "window": 124,
+      "confidence": 0.78,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-007b",
+      "name": "Solar Cycle",
+      "gematria": 64,
+      "dr": 1,
+      "domain": "elements",
+      "window": 111,
+      "confidence": 0.75,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-046",
+      "name": "Apple",
+      "gematria": 50,
+      "dr": 5,
+      "domain": "corporate_tech",
+      "window": 55,
+      "confidence": 0.82,
+      "bridges": 4,
+      "avg_strength": 0.78,
+      "exact_match": false,
+      "signals": 1
+    },
+    {
+      "id": "ENT-047",
+      "name": "Google",
+      "gematria": 61,
+      "dr": 7,
+      "domain": "corporate_tech",
+      "window": 56,
+      "confidence": 0.78,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-048",
+      "name": "Amazon",
+      "gematria": 70,
+      "dr": 7,
+      "domain": "corporate_tech",
+      "window": 70,
+      "confidence": 0.76,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-049",
+      "name": "Tesla",
+      "gematria": 57,
+      "dr": 3,
+      "domain": "corporate_tech",
+      "window": 56,
+      "confidence": 0.79,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-050",
+      "name": "Microsoft",
+      "gematria": 118,
+      "dr": 1,
+      "domain": "corporate_tech",
+      "window": 124,
+      "confidence": 0.75,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-051",
+      "name": "Saudi Aramco",
+      "gematria": 70,
+      "dr": 7,
+      "domain": "corporate_tech",
+      "window": 70,
+      "confidence": 0.81,
+      "bridges": 3,
+      "avg_strength": 0.76,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-052",
+      "name": "BlackRock",
+      "gematria": 76,
+      "dr": 4,
+      "domain": "corporate_tech",
+      "window": 77,
+      "confidence": 0.77,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-053",
+      "name": "Vanguard",
+      "gematria": 88,
+      "dr": 7,
+      "domain": "corporate_tech",
+      "window": 88,
+      "confidence": 0.72,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-054",
+      "name": "TSMC",
+      "gematria": 55,
+      "dr": 1,
+      "domain": "corporate_tech",
+      "window": 55,
+      "confidence": 0.88,
+      "bridges": 5,
+      "avg_strength": 0.84,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-055",
+      "name": "Nvidia",
+      "gematria": 59,
+      "dr": 5,
+      "domain": "corporate_tech",
+      "window": 56,
+      "confidence": 0.83,
+      "bridges": 3,
+      "avg_strength": 0.76,
+      "exact_match": false,
+      "signals": 1
+    },
+    {
+      "id": "ENT-061",
+      "name": "Meta",
+      "gematria": 39,
+      "dr": 3,
+      "domain": "corporate_tech",
+      "window": 40,
+      "confidence": 0.72,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-062",
+      "name": "Samsung",
+      "gematria": 94,
+      "dr": 4,
+      "domain": "corporate_tech",
+      "window": 94,
+      "confidence": 0.76,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-079",
+      "name": "Palantir",
+      "gematria": 127,
+      "dr": 1,
+      "domain": "corporate_tech",
+      "window": 127,
+      "confidence": 0.81,
+      "bridges": 4,
+      "avg_strength": 0.84,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-056",
+      "name": "BarrickGold",
+      "gematria": 100,
+      "dr": 1,
+      "domain": "economic",
+      "window": 100,
+      "confidence": 0.71,
+      "bridges": 2,
+      "avg_strength": 0.68,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-057",
+      "name": "StJamesPlace",
+      "gematria": 124,
+      "dr": 7,
+      "domain": "economic",
+      "window": 124,
+      "confidence": 0.62,
+      "bridges": 2,
+      "avg_strength": 0.62,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-058",
+      "name": "Shopify",
+      "gematria": 124,
+      "dr": 7,
+      "domain": "corporate_tech",
+      "window": 124,
+      "confidence": 0.68,
+      "bridges": 2,
+      "avg_strength": 0.64,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-059",
+      "name": "DollarGeneral",
+      "gematria": 124,
+      "dr": 7,
+      "domain": "corporate_tech",
+      "window": 124,
+      "confidence": 0.58,
+      "bridges": 2,
+      "avg_strength": 0.6,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-060",
+      "name": "BioNTech",
+      "gematria": 100,
+      "dr": 1,
+      "domain": "healthcare",
+      "window": 100,
+      "confidence": 0.65,
+      "bridges": 2,
+      "avg_strength": 0.62,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-044",
+      "name": "AfDB",
+      "gematria": 211,
+      "dr": 4,
+      "domain": "economic",
+      "window": 211,
+      "confidence": 0.61,
+      "bridges": 2,
+      "avg_strength": 0.62,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-063",
+      "name": "Toyota",
+      "gematria": 96,
+      "dr": 6,
+      "domain": "economic",
+      "window": 100,
+      "confidence": 0.74,
+      "bridges": 3,
+      "avg_strength": 0.7,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-064",
+      "name": "Ford",
+      "gematria": 124,
+      "dr": 7,
+      "domain": "economic",
+      "window": 124,
+      "confidence": 0.77,
+      "bridges": 5,
+      "avg_strength": 0.78,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-065",
+      "name": "Ferrari",
+      "gematria": 111,
+      "dr": 3,
+      "domain": "economic",
+      "window": 111,
+      "confidence": 0.69,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-068",
+      "name": "ExxonMobil",
+      "gematria": 133,
+      "dr": 7,
+      "domain": "economic",
+      "window": 138,
+      "confidence": 0.79,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "exact_match": false,
+      "signals": 1
+    },
+    {
+      "id": "ENT-069",
+      "name": "Walmart",
+      "gematria": 88,
+      "dr": 7,
+      "domain": "economic",
+      "window": 88,
+      "confidence": 0.81,
+      "bridges": 3,
+      "avg_strength": 0.76,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-066",
+      "name": "JPMorgan",
+      "gematria": 94,
+      "dr": 4,
+      "domain": "economic",
+      "window": 94,
+      "confidence": 0.8,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-067",
+      "name": "Visa",
+      "gematria": 77,
+      "dr": 5,
+      "domain": "economic",
+      "window": 77,
+      "confidence": 0.74,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-080",
+      "name": "Berkshire Hathaway",
+      "gematria": 182,
+      "dr": 2,
+      "domain": "economic",
+      "window": 182,
+      "confidence": 0.83,
+      "bridges": 2,
+      "avg_strength": 0.72,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-077",
+      "name": "Lockheed Martin",
+      "gematria": 138,
+      "dr": 3,
+      "domain": "defense",
+      "window": 138,
+      "confidence": 0.84,
+      "bridges": 4,
+      "avg_strength": 0.8,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-078",
+      "name": "Northrop Grumman",
+      "gematria": 211,
+      "dr": 4,
+      "domain": "defense",
+      "window": 211,
+      "confidence": 0.82,
+      "bridges": 3,
+      "avg_strength": 0.78,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-072",
+      "name": "SCO",
+      "gematria": 37,
+      "dr": 1,
+      "domain": "political",
+      "window": 40,
+      "confidence": 0.67,
+      "bridges": 3,
+      "avg_strength": 0.7,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-073",
+      "name": "Quad",
+      "gematria": 43,
+      "dr": 7,
+      "domain": "political",
+      "window": 40,
+      "confidence": 0.65,
+      "bridges": 2,
+      "avg_strength": 0.66,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-074",
+      "name": "Yellowstone",
+      "gematria": 165,
+      "dr": 3,
+      "domain": "conservation",
+      "window": 165,
+      "confidence": 0.55,
+      "bridges": 2,
+      "avg_strength": 0.64,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-075",
+      "name": "Antarctic Ice Sheet",
+      "gematria": 163,
+      "dr": 1,
+      "domain": "conservation",
+      "window": 163,
+      "confidence": 0.52,
+      "bridges": 2,
+      "avg_strength": 0.62,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-076",
+      "name": "Great Barrier Reef",
+      "gematria": 156,
+      "dr": 3,
+      "domain": "conservation",
+      "window": 156,
+      "confidence": 0.54,
+      "bridges": 2,
+      "avg_strength": 0.62,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-081",
+      "name": "UNESCO",
+      "gematria": 77,
+      "dr": 5,
+      "domain": "education",
+      "window": 77,
+      "confidence": 0.71,
+      "bridges": 3,
+      "avg_strength": 0.78,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-082",
+      "name": "Sky",
+      "gematria": 55,
+      "dr": 1,
+      "domain": "media",
+      "window": 55,
+      "confidence": 0.68,
+      "bridges": 3,
+      "avg_strength": 0.79,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-083",
+      "name": "Tuck",
+      "gematria": 55,
+      "dr": 1,
+      "domain": "education",
+      "window": 55,
+      "confidence": 0.58,
+      "bridges": 3,
+      "avg_strength": 0.77,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-084",
+      "name": "McGill",
+      "gematria": 56,
+      "dr": 2,
+      "domain": "education",
+      "window": 56,
+      "confidence": 0.62,
+      "bridges": 3,
+      "avg_strength": 0.77,
+      "exact_match": true,
+      "signals": 0
+    },
+    {
+      "id": "ENT-085",
+      "name": "DreamWorks",
+      "gematria": 127,
+      "dr": 1,
+      "domain": "media",
+      "window": 127,
+      "confidence": 0.64,
+      "bridges": 3,
+      "avg_strength": 0.79,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-086",
+      "name": "SonyMusic",
+      "gematria": 138,
+      "dr": 3,
+      "domain": "media",
+      "window": 138,
+      "confidence": 0.73,
+      "bridges": 3,
+      "avg_strength": 0.78,
+      "exact_match": true,
+      "signals": 1
+    },
+    {
+      "id": "ENT-087",
+      "name": "Disney",
+      "gematria": 76,
+      "dr": 4,
+      "domain": "media",
+      "window": 77,
+      "confidence": 0.82,
+      "bridges": 3,
+      "avg_strength": 0.78,
+      "exact_match": false,
+      "signals": 1
+    },
+    {
+      "id": "ENT-088",
+      "name": "Harvard",
+      "gematria": 72,
+      "dr": 9,
+      "domain": "education",
+      "window": 77,
+      "confidence": 0.78,
+      "bridges": 3,
+      "avg_strength": 0.73,
+      "exact_match": false,
+      "signals": 1
+    },
+    {
+      "id": "ENT-089",
+      "name": "Oxford",
+      "gematria": 82,
+      "dr": 1,
+      "domain": "education",
+      "window": 77,
+      "confidence": 0.74,
+      "bridges": 3,
+      "avg_strength": 0.75,
+      "exact_match": false,
+      "signals": 0
+    },
+    {
+      "id": "ENT-090",
+      "name": "Netflix",
+      "gematria": 90,
+      "dr": 9,
+      "domain": "media",
+      "window": 88,
+      "confidence": 0.8,
+      "bridges": 3,
+      "avg_strength": 0.76,
+      "exact_match": false,
+      "signals": 1
+    },
+    {
+      "id": "ENT-091",
+      "name": "WarnerBros",
+      "gematria": 133,
+      "dr": 7,
+      "domain": "media",
+      "window": 138,
+      "confidence": 0.71,
+      "bridges": 3,
+      "avg_strength": 0.73,
+      "exact_match": false,
+      "signals": 1
+    },
+    {
+      "id": "ENT-092",
+      "name": "Princeton",
+      "gematria": 114,
+      "dr": 6,
+      "domain": "education",
+      "window": 112,
+      "confidence": 0.69,
+      "bridges": 3,
+      "avg_strength": 0.73,
+      "exact_match": false,
+      "signals": 0
+    }
+  ],
+  "exact_window_matches": [
+    {
+      "entity": "US Dollar Index",
+      "gematria": 127,
+      "window": 127
+    },
+    {
+      "entity": "10-Year Treasury",
+      "gematria": 138,
+      "window": 138
+    },
+    {
+      "entity": "Gold",
+      "gematria": 279,
+      "window": 279
+    },
+    {
+      "entity": "VIX",
+      "gematria": 55,
+      "window": 55
+    },
+    {
+      "entity": "S&P 500",
+      "gematria": 55,
+      "window": 55
+    },
+    {
+      "entity": "Nasdaq",
+      "gematria": 56,
+      "window": 56
+    },
+    {
+      "entity": "Bitcoin",
+      "gematria": 963,
+      "window": 963
+    },
+    {
+      "entity": "World Bank",
+      "gematria": 100,
+      "window": 100
+    },
+    {
+      "entity": "BIS",
+      "gematria": 371,
+      "window": 371
+    },
+    {
+      "entity": "European Central Bank",
+      "gematria": 196,
+      "window": 196
+    },
+    {
+      "entity": "US Senate",
+      "gematria": 100,
+      "window": 100
+    },
+    {
+      "entity": "Executive Orders",
+      "gematria": 111,
+      "window": 111
+    },
+    {
+      "entity": "US Sanctions",
+      "gematria": 111,
+      "window": 111
+    },
+    {
+      "entity": "Marco Rubio",
+      "gematria": 124,
+      "window": 124
+    },
+    {
+      "entity": "ASEAN",
+      "gematria": 40,
+      "window": 40
+    },
+    {
+      "entity": "European Union",
+      "gematria": 26,
+      "window": 26
+    },
+    {
+      "entity": "GCC",
+      "gematria": 13,
+      "window": 13
+    },
+    {
+      "entity": "CPTPP",
+      "gematria": 71,
+      "window": 71
+    },
+    {
+      "entity": "CARICOM",
+      "gematria": 62,
+      "window": 62
+    },
+    {
+      "entity": "Iran",
+      "gematria": 124,
+      "window": 124
+    },
+    {
+      "entity": "127th MI",
+      "gematria": 127,
+      "window": 127
+    },
+    {
+      "entity": "Weapons Systems",
+      "gematria": 111,
+      "window": 111
+    },
+    {
+      "entity": "Pope Leo XIV",
+      "gematria": 124,
+      "window": 124
+    },
+    {
+      "entity": "Vatican",
+      "gematria": 124,
+      "window": 124
+    },
+    {
+      "entity": "Al Aqsa",
+      "gematria": 963,
+      "window": 963
+    },
+    {
+      "entity": "Surah Ar-Rahman",
+      "gematria": 55,
+      "window": 55
+    },
+    {
+      "entity": "Mayon Volcano",
+      "gematria": 55,
+      "window": 55
+    },
+    {
+      "entity": "Hurricane Season",
+      "gematria": 124,
+      "window": 124
+    },
+    {
+      "entity": "Amazon",
+      "gematria": 70,
+      "window": 70
+    },
+    {
+      "entity": "Saudi Aramco",
+      "gematria": 70,
+      "window": 70
+    },
+    {
+      "entity": "Vanguard",
+      "gematria": 88,
+      "window": 88
+    },
+    {
+      "entity": "TSMC",
+      "gematria": 55,
+      "window": 55
+    },
+    {
+      "entity": "Samsung",
+      "gematria": 94,
+      "window": 94
+    },
+    {
+      "entity": "Palantir",
+      "gematria": 127,
+      "window": 127
+    },
+    {
+      "entity": "BarrickGold",
+      "gematria": 100,
+      "window": 100
+    },
+    {
+      "entity": "StJamesPlace",
+      "gematria": 124,
+      "window": 124
+    },
+    {
+      "entity": "Shopify",
+      "gematria": 124,
+      "window": 124
+    },
+    {
+      "entity": "DollarGeneral",
+      "gematria": 124,
+      "window": 124
+    },
+    {
+      "entity": "BioNTech",
+      "gematria": 100,
+      "window": 100
+    },
+    {
+      "entity": "AfDB",
+      "gematria": 211,
+      "window": 211
+    },
+    {
+      "entity": "Ford",
+      "gematria": 124,
+      "window": 124
+    },
+    {
+      "entity": "Ferrari",
+      "gematria": 111,
+      "window": 111
+    },
+    {
+      "entity": "Walmart",
+      "gematria": 88,
+      "window": 88
+    },
+    {
+      "entity": "JPMorgan",
+      "gematria": 94,
+      "window": 94
+    },
+    {
+      "entity": "Visa",
+      "gematria": 77,
+      "window": 77
+    },
+    {
+      "entity": "Berkshire Hathaway",
+      "gematria": 182,
+      "window": 182
+    },
+    {
+      "entity": "Lockheed Martin",
+      "gematria": 138,
+      "window": 138
+    },
+    {
+      "entity": "Northrop Grumman",
+      "gematria": 211,
+      "window": 211
+    },
+    {
+      "entity": "Yellowstone",
+      "gematria": 165,
+      "window": 165
+    },
+    {
+      "entity": "Antarctic Ice Sheet",
+      "gematria": 163,
+      "window": 163
+    },
+    {
+      "entity": "Great Barrier Reef",
+      "gematria": 156,
+      "window": 156
+    }
+  ],
+  "new_entities_v5": [
+    {
+      "id": "ENT-070",
+      "name": "CARICOM",
+      "gematria": 62,
+      "dr": 8,
+      "domain": "political",
+      "window": 62,
+      "confidence": 0.58,
+      "bridges": 3,
+      "avg_strength": 0.64,
+      "signals": 0
+    },
+    {
+      "id": "ENT-071",
+      "name": "ECOWAS",
+      "gematria": 66,
+      "dr": 3,
+      "domain": "political",
+      "window": 70,
+      "confidence": 0.61,
+      "bridges": 2,
+      "avg_strength": 0.62,
+      "signals": 0
+    },
+    {
+      "id": "ENT-061",
+      "name": "Meta",
+      "gematria": 39,
+      "dr": 3,
+      "domain": "corporate_tech",
+      "window": 40,
+      "confidence": 0.72,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "signals": 0
+    },
+    {
+      "id": "ENT-062",
+      "name": "Samsung",
+      "gematria": 94,
+      "dr": 4,
+      "domain": "corporate_tech",
+      "window": 94,
+      "confidence": 0.76,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "signals": 0
+    },
+    {
+      "id": "ENT-079",
+      "name": "Palantir",
+      "gematria": 127,
+      "dr": 1,
+      "domain": "corporate_tech",
+      "window": 127,
+      "confidence": 0.81,
+      "bridges": 4,
+      "avg_strength": 0.84,
+      "signals": 1
+    },
+    {
+      "id": "ENT-063",
+      "name": "Toyota",
+      "gematria": 96,
+      "dr": 6,
+      "domain": "economic",
+      "window": 100,
+      "confidence": 0.74,
+      "bridges": 3,
+      "avg_strength": 0.7,
+      "signals": 0
+    },
+    {
+      "id": "ENT-064",
+      "name": "Ford",
+      "gematria": 124,
+      "dr": 7,
+      "domain": "economic",
+      "window": 124,
+      "confidence": 0.77,
+      "bridges": 5,
+      "avg_strength": 0.78,
+      "signals": 1
+    },
+    {
+      "id": "ENT-065",
+      "name": "Ferrari",
+      "gematria": 111,
+      "dr": 3,
+      "domain": "economic",
+      "window": 111,
+      "confidence": 0.69,
+      "bridges": 3,
+      "avg_strength": 0.72,
+      "signals": 0
+    },
+    {
+      "id": "ENT-068",
+      "name": "ExxonMobil",
+      "gematria": 133,
+      "dr": 7,
+      "domain": "economic",
+      "window": 138,
+      "confidence": 0.79,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "signals": 1
+    },
+    {
+      "id": "ENT-069",
+      "name": "Walmart",
+      "gematria": 88,
+      "dr": 7,
+      "domain": "economic",
+      "window": 88,
+      "confidence": 0.81,
+      "bridges": 3,
+      "avg_strength": 0.76,
+      "signals": 1
+    },
+    {
+      "id": "ENT-066",
+      "name": "JPMorgan",
+      "gematria": 94,
+      "dr": 4,
+      "domain": "economic",
+      "window": 94,
+      "confidence": 0.8,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "signals": 1
+    },
+    {
+      "id": "ENT-067",
+      "name": "Visa",
+      "gematria": 77,
+      "dr": 5,
+      "domain": "economic",
+      "window": 77,
+      "confidence": 0.74,
+      "bridges": 3,
+      "avg_strength": 0.74,
+      "signals": 0
+    },
+    {
+      "id": "ENT-080",
+      "name": "Berkshire Hathaway",
+      "gematria": 182,
+      "dr": 2,
+      "domain": "economic",
+      "window": 182,
+      "confidence": 0.83,
+      "bridges": 2,
+      "avg_strength": 0.72,
+      "signals": 0
+    },
+    {
+      "id": "ENT-077",
+      "name": "Lockheed Martin",
+      "gematria": 138,
+      "dr": 3,
+      "domain": "defense",
+      "window": 138,
+      "confidence": 0.84,
+      "bridges": 4,
+      "avg_strength": 0.8,
+      "signals": 1
+    },
+    {
+      "id": "ENT-078",
+      "name": "Northrop Grumman",
+      "gematria": 211,
+      "dr": 4,
+      "domain": "defense",
+      "window": 211,
+      "confidence": 0.82,
+      "bridges": 3,
+      "avg_strength": 0.78,
+      "signals": 1
+    },
+    {
+      "id": "ENT-072",
+      "name": "SCO",
+      "gematria": 37,
+      "dr": 1,
+      "domain": "political",
+      "window": 40,
+      "confidence": 0.67,
+      "bridges": 3,
+      "avg_strength": 0.7,
+      "signals": 0
+    },
+    {
+      "id": "ENT-073",
+      "name": "Quad",
+      "gematria": 43,
+      "dr": 7,
+      "domain": "political",
+      "window": 40,
+      "confidence": 0.65,
+      "bridges": 2,
+      "avg_strength": 0.66,
+      "signals": 0
+    },
+    {
+      "id": "ENT-074",
+      "name": "Yellowstone",
+      "gematria": 165,
+      "dr": 3,
+      "domain": "conservation",
+      "window": 165,
+      "confidence": 0.55,
+      "bridges": 2,
+      "avg_strength": 0.64,
+      "signals": 0
+    },
+    {
+      "id": "ENT-075",
+      "name": "Antarctic Ice Sheet",
+      "gematria": 163,
+      "dr": 1,
+      "domain": "conservation",
+      "window": 163,
+      "confidence": 0.52,
+      "bridges": 2,
+      "avg_strength": 0.62,
+      "signals": 0
+    },
+    {
+      "id": "ENT-076",
+      "name": "Great Barrier Reef",
+      "gematria": 156,
+      "dr": 3,
+      "domain": "conservation",
+      "window": 156,
+      "confidence": 0.54,
+      "bridges": 2,
+      "avg_strength": 0.62,
+      "signals": 0
+    }
+  ],
+  "temporal_windows": {
+    "138": [
+      "Federal Reserve",
+      "10-Year Treasury",
+      "OPEC",
+      "EU Parliament",
+      "ExxonMobil",
+      "Lockheed Martin",
+      "SonyMusic",
+      "WarnerBros"
+    ],
+    "100": [
+      "Federal Funds Rate",
+      "World Bank",
+      "US Senate",
+      "NATO",
+      "BarrickGold",
+      "BioNTech",
+      "Toyota"
+    ],
+    "127": [
+      "US Dollar Index",
+      "127th MI",
+      "Palantir",
+      "DreamWorks"
+    ],
+    "279": [
+      "Gold",
+      "WTO"
+    ],
+    "55": [
+      "VIX",
+      "S&P 500",
+      "SWIFT",
+      "BRICS",
+      "United Nations",
+      "Surah Ar-Rahman",
+      "Mayon Volcano",
+      "Apple",
+      "TSMC",
+      "Sky",
+      "Tuck"
+    ],
+    "56": [
+      "Nasdaq",
+      "G7",
+      "G20",
+      "Google",
+      "Tesla",
+      "Nvidia",
+      "McGill"
+    ],
+    "963": [
+      "Bitcoin",
+      "Al Aqsa"
+    ],
+    "111": [
+      "IMF",
+      "Executive Orders",
+      "US Sanctions",
+      "Mercosur",
+      "Weapons Systems",
+      "Solar Cycle",
+      "Ferrari"
+    ],
+    "124": [
+      "Temasek",
+      "Marco Rubio",
+      "African Union",
+      "Iran",
+      "Pope Leo XIV",
+      "Vatican",
+      "WHO",
+      "Hurricane Season",
+      "Microsoft",
+      "StJamesPlace",
+      "Shopify",
+      "DollarGeneral",
+      "Ford"
+    ],
+    "371": [
+      "BIS"
+    ],
+    "196": [
+      "European Central Bank"
+    ],
+    "40": [
+      "ASEAN",
+      "Meta",
+      "SCO",
+      "Quad"
+    ],
+    "26": [
+      "European Union"
+    ],
+    "13": [
+      "GCC"
+    ],
+    "71": [
+      "CPTPP"
+    ],
+    "62": [
+      "CARICOM"
+    ],
+    "70": [
+      "ECOWAS",
+      "Amazon",
+      "Saudi Aramco"
+    ],
+    "77": [
+      "BlackRock",
+      "Visa",
+      "UNESCO",
+      "Disney",
+      "Harvard",
+      "Oxford"
+    ],
+    "88": [
+      "Vanguard",
+      "Walmart",
+      "Netflix"
+    ],
+    "94": [
+      "Samsung",
+      "JPMorgan"
+    ],
+    "211": [
+      "AfDB",
+      "Northrop Grumman"
+    ],
+    "182": [
+      "Berkshire Hathaway"
+    ],
+    "165": [
+      "Yellowstone"
+    ],
+    "163": [
+      "Antarctic Ice Sheet"
+    ],
+    "156": [
+      "Great Barrier Reef"
+    ],
+    "112": [
+      "Princeton"
+    ],
+    "72": [
+      "Harvard"
+    ],
+    "76": [
+      "Disney"
+    ],
+    "82": [
+      "Oxford"
+    ],
+    "90": [
+      "Netflix"
+    ],
+    "114": [
+      "Princeton"
+    ]
+  },
+  "tgn_compatible": true,
+  "feature_dims": {
+    "node": 4,
+    "edge": 2
+  }
+}

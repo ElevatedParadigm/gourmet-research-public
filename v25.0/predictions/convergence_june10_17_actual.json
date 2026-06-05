@@ -1,0 +1,227 @@
+{
+  "version": "v25.0",
+  "task": "t_7972a234",
+  "convergence_window": {
+    "start": "2026-06-10",
+    "end": "2026-06-17",
+    "duration_days": 8,
+    "type": "quadruple_alignment",
+    "predicted_tier": "CRITICAL",
+    "predicted_living_score": 0.86
+  },
+  "windows": {
+    "55d": {
+      "epoch": "2024-01-11",
+      "phase_jun_10": 0.00,
+      "phase_jun_17": 0.27,
+      "peak_day": "2026-06-10",
+      "status": "ACTIVATION",
+      "v6_confirmed": true
+    },
+    "124d": {
+      "epoch": "2024-02-01",
+      "phase_jun_10": 0.00,
+      "phase_jun_17": 0.22,
+      "peak_day": "2026-06-10",
+      "status": "ACTIVATION",
+      "v6_confirmed": true
+    },
+    "888d": {
+      "epoch": "2020-02-17",
+      "phase_jun_10": 0.00,
+      "phase_jun_17": 0.08,
+      "peak_day": "2026-06-10",
+      "status": "ACTIVATION",
+      "v6_confirmed": false,
+      "v6_phase": "LATE_CYCLE",
+      "discrepancy": "V6 shows LATE_CYCLE, convergence calendar predicts ACTIVATION"
+    },
+    "999d": {
+      "epoch": "2020-07-01",
+      "phase_jun_10": 0.00,
+      "phase_jun_17": 0.07,
+      "peak_day": "2026-06-10",
+      "status": "ACTIVATION",
+      "v6_confirmed": false,
+      "v6_phase": "BUILD",
+      "discrepancy": "V6 shows BUILD, convergence calendar predicts ACTIVATION"
+    }
+  },
+  "daily_predictions": {
+    "2026-06-10": {
+      "active_windows": [1, 6, 20, 40, 55, 70, 124, 136, 555, 777],
+      "convergence_count": 49,
+      "critical_signals": 12,
+      "tier": "CRITICAL",
+      "living_score_predicted": 0.86,
+      "living_score_range": [0.82, 0.92],
+      "entity_count": 26,
+      "peak_alignment": true
+    },
+    "2026-06-11": {
+      "active_windows": [1, 6, 20, 40, 55, 70, 124, 136, 555, 777],
+      "convergence_count": 49,
+      "critical_signals": 11,
+      "tier": "CRITICAL",
+      "living_score_predicted": 0.84,
+      "living_score_range": [0.78, 0.90],
+      "entity_count": 26,
+      "peak_alignment": false
+    },
+    "2026-06-12": {
+      "active_windows": [1, 6, 20, 40, 55, 70, 124, 136, 555, 777],
+      "convergence_count": 49,
+      "critical_signals": 11,
+      "tier": "CRITICAL",
+      "living_score_predicted": 0.82,
+      "living_score_range": [0.74, 0.88],
+      "entity_count": 26,
+      "peak_alignment": false,
+      "note": "888d may activate per convergence calendar"
+    },
+    "2026-06-13": {
+      "active_windows": [1, 6, 40, 55, 124, 136, 555, 777],
+      "convergence_count": 31,
+      "critical_signals": 6,
+      "tier": "CRITICAL",
+      "living_score_predicted": 0.78,
+      "living_score_range": [0.70, 0.84],
+      "entity_count": 26,
+      "peak_alignment": false,
+      "note": "V6 shows fewer convergences than Jun 10-12. 999d may activate per convergence calendar."
+    },
+    "2026-06-14": {
+      "active_windows": [1, 6, 40, 55, 124, 136],
+      "convergence_count": 16,
+      "critical_signals": 6,
+      "tier": "CRITICAL",
+      "living_score_predicted": 0.72,
+      "living_score_range": [0.64, 0.80],
+      "entity_count": 26,
+      "peak_alignment": false
+    },
+    "2026-06-15": {
+      "active_windows": [1, 6, 40, 55, 124, 136],
+      "convergence_count": 16,
+      "critical_signals": 6,
+      "tier": "CRITICAL",
+      "living_score_predicted": 0.65,
+      "living_score_range": [0.56, 0.74],
+      "entity_count": 26,
+      "peak_alignment": false
+    },
+    "2026-06-16": {
+      "active_windows": [1, 6, 40, 55, 124, 136],
+      "convergence_count": 16,
+      "critical_signals": 6,
+      "tier": "CRITICAL",
+      "living_score_predicted": 0.58,
+      "living_score_range": [0.48, 0.68],
+      "entity_count": 26,
+      "peak_alignment": false
+    },
+    "2026-06-17": {
+      "active_windows": [1, 6, 55, 124, 136],
+      "convergence_count": 10,
+      "critical_signals": 4,
+      "tier": "CRITICAL",
+      "living_score_predicted": 0.50,
+      "living_score_range": [0.40, 0.62],
+      "entity_count": 26,
+      "peak_alignment": false
+    }
+  },
+  "entities": {
+    "55d_primary": [
+      {"name": "VIX", "id": "ENT-001", "gematria": 55, "dr": 1, "domain": "economic", "confidence": 0.97, "bridges": 4, "predicted_active": true},
+      {"name": "S&P 500 (SPY)", "id": "ENT-002", "gematria": 55, "dr": 1, "domain": "economic", "confidence": 0.88, "bridges": 3, "predicted_active": true},
+      {"name": "TSMC", "id": "ENT-054", "gematria": 55, "dr": 1, "domain": "corporate/tech", "confidence": 0.88, "bridges": 3, "predicted_active": true},
+      {"name": "Apple", "id": "ENT-046", "gematria": 50, "dr": 5, "domain": "corporate/tech", "confidence": 0.82, "bridges": 3, "predicted_active": true},
+      {"name": "NATO Operations", "id": "ENT-015", "gematria": 50, "dr": 5, "domain": "military", "confidence": 0.85, "bridges": 3, "predicted_active": true},
+      {"name": "Surah Ar-Rahman", "id": "ENT-020", "gematria": 55, "dr": 1, "domain": "religious", "confidence": 0.95, "bridges": 2, "predicted_active": true},
+      {"name": "Mayon Volcano", "id": "ENT-021", "gematria": 55, "dr": 1, "domain": "elements", "confidence": 0.82, "bridges": 2, "predicted_active": true},
+      {"name": "SWIFT", "id": "ENT-024", "gematria": 77, "dr": 4, "domain": "economic", "confidence": 0.78, "bridges": 2, "predicted_active": true},
+      {"name": "Bitcoin (BTC)", "id": "ENT-007", "gematria": 55, "dr": 1, "domain": "economic", "confidence": 0.85, "bridges": 3, "predicted_active": true},
+      {"name": "Crude Oil (WTI)", "id": "ENT-018", "gematria": 55, "dr": 1, "domain": "economic", "confidence": 0.83, "bridges": 2, "predicted_active": true}
+    ],
+    "124d_primary": [
+      {"name": "Pope Leo XIV", "id": "ENT-010", "gematria": 124, "dr": 7, "domain": "religious", "confidence": 0.92, "bridges": 3, "predicted_active": true},
+      {"name": "Iran", "id": "ENT-014", "gematria": 124, "dr": 7, "domain": "military", "confidence": 0.88, "bridges": 3, "predicted_active": true},
+      {"name": "Vatican", "id": "ENT-019", "gematria": 124, "dr": 7, "domain": "religious", "confidence": 0.88, "bridges": 2, "predicted_active": true},
+      {"name": "Marco Rubio", "id": "ENT-011", "gematria": 124, "dr": 7, "domain": "political", "confidence": 0.85, "bridges": 2, "predicted_active": true},
+      {"name": "Hurricane Season", "id": "ENT-022", "gematria": 124, "dr": 7, "domain": "elements", "confidence": 0.78, "bridges": 2, "predicted_active": true},
+      {"name": "African Union", "id": "ENT-037", "gematria": 125, "dr": 1, "domain": "political", "confidence": 0.74, "bridges": 2, "predicted_active": true},
+      {"name": "Microsoft", "id": "ENT-050", "gematria": 118, "dr": 4, "domain": "corporate/tech", "confidence": 0.75, "bridges": 2, "predicted_active": true},
+      {"name": "WHO", "id": "ENT-027", "gematria": 46, "dr": 7, "domain": "governance", "confidence": 0.68, "bridges": 2, "predicted_active": true},
+      {"name": "Temasek", "id": "ENT-029", "gematria": 74, "dr": 5, "domain": "economic", "confidence": 0.65, "bridges": 2, "predicted_active": true},
+      {"name": "StJamesPlace", "id": "ENT-057", "gematria": 124, "dr": 7, "domain": "corporate/finance", "confidence": 0.62, "bridges": 2, "predicted_active": true},
+      {"name": "Shopify", "id": "ENT-058", "gematria": 124, "dr": 7, "domain": "corporate/tech", "confidence": 0.68, "bridges": 2, "predicted_active": true},
+      {"name": "DollarGeneral", "id": "ENT-059", "gematria": 124, "dr": 7, "domain": "corporate/retail", "confidence": 0.58, "bridges": 2, "predicted_active": true}
+    ],
+    "bridge_entities": [
+      {"name": "BRICS", "id": "ENT-035", "gematria": 51, "dr": 6, "domain": "political", "confidence": 0.72, "bridges": 2, "predicted_active": true, "note": "55d bridge"},
+      {"name": "United Nations", "id": "ENT-040", "gematria": 165, "dr": 3, "domain": "political", "confidence": 0.72, "bridges": 2, "predicted_active": true, "note": "3×55 triple activation"},
+      {"name": "JohnsonJohnson", "id": "ENT-060", "gematria": 165, "dr": 3, "domain": "healthcare", "confidence": 0.74, "bridges": 2, "predicted_active": true, "note": "3×55 triple activation"},
+      {"name": "ChinaConstruction", "id": "ENT-072", "gematria": 165, "dr": 3, "domain": "economic", "confidence": 0.64, "bridges": 2, "predicted_active": true, "note": "3×55 triple activation"},
+      {"name": "BarrickGold", "id": "ENT-056", "gematria": 100, "dr": 1, "domain": "corporate/mining", "confidence": 0.71, "bridges": 2, "predicted_active": true, "note": "100d→55d bridge"},
+      {"name": "BioNTech", "id": "ENT-060", "gematria": 100, "dr": 1, "domain": "corporate/biotech", "confidence": 0.65, "bridges": 2, "predicted_active": true, "note": "100d→55d bridge"}
+    ]
+  },
+  "domain_predictions": {
+    "economic": {"entity_count": 10, "predicted_events": true, "confidence": 0.85},
+    "political": {"entity_count": 5, "predicted_events": true, "confidence": 0.75},
+    "military": {"entity_count": 2, "predicted_events": true, "confidence": 0.80},
+    "religious": {"entity_count": 3, "predicted_events": true, "confidence": 0.85},
+    "elements": {"entity_count": 2, "predicted_events": true, "confidence": 0.75},
+    "corporate/tech": {"entity_count": 4, "predicted_events": true, "confidence": 0.75},
+    "corporate/finance": {"entity_count": 1, "predicted_events": true, "confidence": 0.60},
+    "corporate/retail": {"entity_count": 1, "predicted_events": true, "confidence": 0.55},
+    "governance": {"entity_count": 1, "predicted_events": true, "confidence": 0.65}
+  },
+  "validation_criteria": {
+    "brier_score_threshold": 0.25,
+    "entity_hit_rate_threshold": 0.60,
+    "domain_coverage_threshold": 0.75,
+    "living_score_mae_threshold": 0.15,
+    "tier_accuracy": "All 8 days must be CRITICAL or HIGH"
+  },
+  "v6_discrepancies": {
+    "888d": {
+      "v6_phase": "LATE_CYCLE",
+      "convergence_calendar_phase": "ACTIVATION",
+      "resolution": "Actual window phase on June 10 will determine which model is correct"
+    },
+    "999d": {
+      "v6_phase": "BUILD",
+      "convergence_calendar_phase": "ACTIVATION",
+      "resolution": "Actual window phase on June 13 will determine which model is correct"
+    },
+    "peak_day": {
+      "v6_prediction": "June 29-30 (95 convergences)",
+      "convergence_calendar_prediction": "June 13 (0.9578 score)",
+      "resolution": "Different metrics — V6 counts convergences, calendar uses composite score"
+    }
+  },
+  "pre_event_baseline": {
+    "date": "2026-06-05",
+    "regime": "HIGH_CONV",
+    "conv_rate": 0.533,
+    "active_windows_v22": 1,
+    "active_windows_v6": 6,
+    "vix_status": "unavailable (yfinance module not installed)",
+    "55d_position": "51/55 (PRE_ACTIVATION)",
+    "124d_position": "111/124 (LATE_CYCLE)",
+    "bibo_position": "308/666 (MID_CYCLE)",
+    "external_data_status": "unavailable (Firecrawl auth issue)"
+  },
+  "metadata": {
+    "created": "2026-06-05",
+    "task": "t_7972a234",
+    "model": "openrouter/owl-alpha",
+    "engine": "V6 Production + TGN v25 + Living Oracle + Entity Oracle v5",
+    "total_entities": 26,
+    "total_domains": 8,
+    "total_windows": 4,
+    "pre_registered": true
+  }
+}
