@@ -2,7 +2,7 @@
 """
 GOURMET v28.6 - Comprehensive Backtesting Suite
 Validates GOURMET system predictions with financial metrics:
-- Sharpe Ratio
+- Sharpe Ratio (using dedicated sharpe_ratio module)
 - Maximum Drawdown
 - Regime Analysis (per-regime Sharpe, drawdown, return metrics)
 """
@@ -13,6 +13,15 @@ from datetime import datetime, timedelta
 from typing import Dict, List, Tuple, Optional
 import json
 from dataclasses import dataclass
+
+# Import Sharpe ratio module
+try:
+    from sharpe_ratio import SharpeRatioCalculator, TradingFrequency, calculate_sharpe_ratio
+except ImportError:
+    # Fallback if module not available
+    SharpeRatioCalculator = None
+    TradingFrequency = None
+    calculate_sharpe_ratio = None
 
 # Import drawdown analysis module (assumed to be in the same directory)
 try:
@@ -32,6 +41,28 @@ except ImportError:
                 current_drawdown = 0.0
                 num_drawdown_periods = 0
             return Result()
+
+# Import regime analysis module
+try:
+    from regime_analysis import RegimeAnalyzer, RegimeMetrics, calculate_regime_metrics
+except ImportError:
+    # Mock RegimeAnalyzer if module not available
+    class RegimeAnalyzer:
+        def __init__(self, returns, timestamps=None):
+            self.returns = returns
+            self.timestamps = timestamps
+        
+        def analyze(self, regime_labels=None, detection_method=None, detection_params=None):
+            return {}
+        
+        def to_backtesting_schema(self, regime_metrics):
+            return {}
+    
+    class RegimeMetrics:
+        pass
+    
+    def calculate_regime_metrics(returns, regime_labels, timestamps=None):
+        return {}
 
 
 @dataclass
@@ -55,9 +86,29 @@ class BacktestResult:
 class GOURMETBacktester:
     """Comprehensive backtesting framework for GOURMET system"""
     
-    def __init__(self, initial_capital: float = 100000.0, risk_free_rate: float = 0.02):
+    def __init__(
+        self,
+        initial_capital: float = 100000.0,
+        risk_free_rate: float = 0.02,
+        enable_sharpe: bool = True,
+        enable_drawdown: bool = True,
+        enable_regime_analysis: bool = True
+    ):
+        """
+        Initialize backtester with configuration toggles.
+        
+        Args:
+            initial_capital: Starting capital for backtest
+            risk_free_rate: Annual risk-free rate for Sharpe calculation
+            enable_sharpe: Enable/disable Sharpe ratio calculation
+            enable_drawdown: Enable/disable drawdown analysis
+            enable_regime_analysis: Enable/disable regime analysis
+        """
         self.initial_capital = initial_capital
         self.risk_free_rate = risk_free_rate
+        self.enable_sharpe = enable_sharpe
+        self.enable_drawdown = enable_drawdown
+        self.enable_regime_analysis = enable_regime_analysis
         self.results = None
         
     def run_backtest(
@@ -89,34 +140,46 @@ class GOURMETBacktester:
         equity_curve = df['cumulative_return'].values * self.initial_capital
         
         # Calculate financial metrics
-        sharpe = self.calculate_sharpe_ratio(df['strategy_return'])
+        sharpe = 0.0
+        if self.enable_sharpe:
+            sharpe = self.calculate_sharpe_ratio(df['strategy_return'])
+        
         total_ret = df['cumulative_return'].iloc[-1] - 1 if len(df) > 0 else 0
+        
         volatility = df['strategy_return'].std() * np.sqrt(252)  # Annualized
         win_rate = (df['strategy_return'] > 0).sum() / len(df) if len(df) > 0 else 0
         
         # Comprehensive drawdown analysis using DrawdownAnalyzer
-        try:
-            analyzer = DrawdownAnalyzer(equity_curve)
-            dd_analysis = analyzer.analyze()
-            
-            max_dd = dd_analysis.max_drawdown
-            avg_dd = dd_analysis.avg_drawdown
-            max_dd_duration = dd_analysis.max_drawdown_duration
-            avg_dd_duration = dd_analysis.avg_drawdown_duration
-            current_dd = dd_analysis.current_drawdown
-            num_dd_periods = dd_analysis.num_drawdown_periods
-        except:
-            # Fallback to simple drawdown calculation
-            max_dd = self.calculate_max_drawdown(df['cumulative_return'])
-            avg_dd = max_dd / 2  # Simplified
-            max_dd_duration = 0
-            avg_dd_duration = 0
-            current_dd = 0.0
-            num_dd_periods = 1
+        max_dd = 0.0
+        avg_dd = 0.0
+        max_dd_duration = 0
+        avg_dd_duration = 0
+        current_dd = 0.0
+        num_dd_periods = 0
+        
+        if self.enable_drawdown:
+            try:
+                analyzer = DrawdownAnalyzer(equity_curve)
+                dd_analysis = analyzer.analyze()
+                
+                max_dd = dd_analysis.max_drawdown
+                avg_dd = dd_analysis.avg_drawdown
+                max_dd_duration = dd_analysis.max_drawdown_duration
+                avg_dd_duration = dd_analysis.avg_drawdown_duration
+                current_dd = dd_analysis.current_drawdown
+                num_dd_periods = dd_analysis.num_drawdown_periods
+            except:
+                # Fallback to simple drawdown calculation
+                max_dd = self.calculate_max_drawdown(df['cumulative_return'])
+                avg_dd = max_dd / 2  # Simplified
+                max_dd_duration = 0
+                avg_dd_duration = 0
+                current_dd = 0.0
+                num_dd_periods = 1
         
         # Regime analysis
         regime_perf = {}
-        if regime_labels is not None:
+        if self.enable_regime_analysis and regime_labels is not None:
             # Align regime labels with dataframe timestamps
             df = self._align_regime_labels(df, regime_labels)
             
@@ -168,18 +231,34 @@ class GOURMETBacktester:
         return df
     
     def calculate_sharpe_ratio(self, returns: pd.Series, periods_per_year: int = 252) -> float:
-        """Calculate annualized Sharpe ratio"""
-        if len(returns) < 2:
-            return 0.0
+        """
+        Calculate annualized Sharpe ratio
         
-        excess_returns = returns - self.risk_free_rate / periods_per_year
-        annualized_return = excess_returns.mean() * periods_per_year
-        annualized_vol = returns.std() * np.sqrt(periods_per_year)
-        
-        if annualized_vol == 0:
-            return 0.0
-        
-        return annualized_return / annualized_vol
+        Uses the dedicated sharpe_ratio module if available,
+        otherwise falls back to built-in calculation.
+        """
+        if SharpeRatioCalculator is not None:
+            # Use dedicated Sharpe ratio module
+            calculator = SharpeRatioCalculator(risk_free_rate=self.risk_free_rate)
+            return calculator.calculate(
+                returns.values,
+                periods_per_year=periods_per_year,
+                annualize=True,
+                handle_edge_cases=True
+            )
+        else:
+            # Fallback implementation
+            if len(returns) < 2:
+                return 0.0
+            
+            excess_returns = returns - self.risk_free_rate / periods_per_year
+            annualized_return = excess_returns.mean() * periods_per_year
+            annualized_vol = returns.std() * np.sqrt(periods_per_year)
+            
+            if annualized_vol == 0:
+                return 0.0
+            
+            return annualized_return / annualized_vol
     
     def calculate_max_drawdown(self, cumulative_returns: pd.Series) -> float:
         """Calculate maximum drawdown"""
@@ -200,8 +279,37 @@ class GOURMETBacktester:
     def analyze_regimes(self, df: pd.DataFrame) -> Dict[str, Dict[str, float]]:
         """
         Analyze performance across different market regimes
-        Includes per-regime Sharpe, max drawdown, and return metrics
+        Uses the regime_analysis module for comprehensive analysis
         """
+        if RegimeAnalyzer is None:
+            # Fallback to embedded implementation
+            return self._analyze_regimes_fallback(df)
+        
+        try:
+            # Extract returns and timestamps
+            returns = df['strategy_return'].values
+            timestamps = pd.to_datetime(df['timestamp']) if 'timestamp' in df.columns else None
+            
+            # Create RegimeAnalyzer
+            analyzer = RegimeAnalyzer(returns, timestamps)
+            
+            # Get regime labels from dataframe
+            regime_labels = df['regime'].values
+            
+            # Analyze regimes
+            regime_metrics = analyzer.analyze(regime_labels=regime_labels)
+            
+            # Convert to backtesting schema
+            regime_perf = analyzer.to_backtesting_schema(regime_metrics)
+            
+            return regime_perf
+            
+        except Exception as e:
+            print(f"Warning: Regime analysis module failed ({e}), using fallback")
+            return self._analyze_regimes_fallback(df)
+    
+    def _analyze_regimes_fallback(self, df: pd.DataFrame) -> Dict[str, Dict[str, float]]:
+        """Fallback regime analysis implementation"""
         regime_stats = {}
         
         for regime in df['regime'].unique():
@@ -216,7 +324,6 @@ class GOURMETBacktester:
             win_rate = (regime_data['strategy_return'] > 0).sum() / len(regime_data)
             
             # Calculate per-regime maximum drawdown
-            # Compute cumulative returns for this regime period
             regime_cumulative = (1 + regime_data['strategy_return']).cumprod()
             regime_max_dd = self.calculate_max_drawdown(regime_cumulative)
             

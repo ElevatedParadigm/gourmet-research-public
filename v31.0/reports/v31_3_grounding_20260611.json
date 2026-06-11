@@ -1,0 +1,112 @@
+{
+  "timestamp": "2026-06-11T10:35:59.139924+00:00",
+  "data_sources": {
+    "vix": {
+      "source": "VIX",
+      "value": 20.75,
+      "date": "2026-06-11",
+      "status": "ok"
+    },
+    "news": {
+      "source": "news",
+      "score": 0.7,
+      "headlines_scored": 10,
+      "total_headlines": 57,
+      "status": "ok"
+    },
+    "macro": {
+      "source": "macro_10y",
+      "value": 4.541999816894531,
+      "date": "2026-06-10",
+      "status": "ok"
+    }
+  },
+  "signals": [
+    {
+      "offset": 0,
+      "corr": 0.82,
+      "trend": "UP",
+      "desc": "Moderate volatility, market watching closely",
+      "source": "VIX"
+    },
+    {
+      "offset": 1,
+      "corr": 0.89,
+      "trend": "UP",
+      "desc": "Positive news sentiment, bullish bias",
+      "source": "News"
+    },
+    {
+      "offset": 2,
+      "corr": 0.75,
+      "trend": "STABLE",
+      "desc": "Rising yields, risk-off pressure building",
+      "source": "Macro"
+    },
+    {
+      "offset": 3,
+      "corr": 0.82,
+      "trend": "UP",
+      "desc": "Composite signal: VIX + News + Macro convergence",
+      "source": "composite"
+    },
+    {
+      "offset": 4,
+      "corr": 0.68,
+      "trend": "STABLE",
+      "desc": "VIX-News divergence: 0.07",
+      "source": "divergence"
+    },
+    {
+      "offset": 5,
+      "corr": 0.7,
+      "trend": "DOWN",
+      "desc": "Macro momentum signal",
+      "source": "macro_momentum"
+    },
+    {
+      "offset": 6,
+      "corr": 0.73,
+      "trend": "STABLE",
+      "desc": "VIX stress inversion: market fear gauge",
+      "source": "vix_stress"
+    },
+    {
+      "offset": 7,
+      "corr": 0.92,
+      "trend": "UP",
+      "desc": "News sentiment momentum",
+      "source": "news_momentum"
+    },
+    {
+      "offset": 8,
+      "corr": 0.82,
+      "trend": "UP",
+      "desc": "Triad weighted: VIX(40%) + News(30%) + Macro(30%)",
+      "source": "triad"
+    },
+    {
+      "offset": 9,
+      "corr": 0.73,
+      "trend": "DOWN",
+      "desc": "Reversal signal: inverse of composite",
+      "source": "reversal"
+    }
+  ],
+  "output_file": "/home/avalonas/.hermes/GOURMET/outputs/20260611.txt.grounded",
+  "rolling_quality": {
+    "window_days": 30,
+    "days_found": 1,
+    "source_uptime": {
+      "VIX": 1.0,
+      "news": 1.0,
+      "macro_10y": 1.0
+    },
+    "signal_variance": 0.076446,
+    "variance_score": 0.7822,
+    "grounding_consistency": 1.0,
+    "overall_quality": 0.9564,
+    "grade": "A (Excellent)",
+    "summary_text": "================================================================================\nROLLING 30-DAY GROUNDING QUALITY METRIC\n================================================================================\nWindow: Last 30 days | Reports found: 1\n\n\u2500\u2500 Source Uptime \u2500\u2500\n  VIX:   100.0% (1/1 days)\n  News:  100.0% (1/1 days)\n  Macro: 100.0% (1/1 days)\n  Avg:   100.0%\n\n\u2500\u2500 Signal Responsiveness \u2500\u2500\n  Avg daily stddev: 0.076446 (ideal: 0.05-0.20)\n  Variance score:   0.7822\n\n\u2500\u2500 Grounding Consistency \u2500\u2500\n  Composite matches base majority: 1/1 days (100.0%)\n\n\u2500\u2500 Overall Quality \u2500\u2500\n  Score: 0.9564  |  Grade: A (Excellent)\n================================================================================"
+  }
+}

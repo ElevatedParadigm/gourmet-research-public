@@ -1,0 +1,43 @@
+{
+  "sharpe_ratio": -0.4139347160672825,
+  "max_drawdown": 0.25766814070953475,
+  "avg_drawdown": 0.09512360313220272,
+  "total_return": -0.19850974826302348,
+  "volatility": 0.15428762916147715,
+  "win_rate": 0.487,
+  "regime_performance": {
+    "bear": {
+      "sharpe_ratio": -0.4053186296301904,
+      "max_drawdown": 0.18150724711366245,
+      "total_return": -0.08854076163061819,
+      "annualized_volatility": 0.22508950693290403,
+      "win_rate": 0.525,
+      "avg_return": -0.0003629440944800147,
+      "min_return": -0.03600103726982091,
+      "max_return": 0.04176888406951179,
+      "sample_count": 200
+    },
+    "bull": {
+      "sharpe_ratio": -0.01872363521789983,
+      "max_drawdown": 0.2593521771099862,
+      "total_return": -0.028660983062672507,
+      "annualized_volatility": 0.13862832373989156,
+      "win_rate": 0.49166666666666664,
+      "avg_return": -1.0308697991731943e-05,
+      "min_return": -0.03298910101146581,
+      "max_return": 0.0334153876100441,
+      "sample_count": 600
+    },
+    "sideways": {
+      "sharpe_ratio": -1.1669781134865151,
+      "max_drawdown": 0.15532151560907853,
+      "total_return": -0.09470492147728304,
+      "annualized_volatility": 0.10263190925225234,
+      "win_rate": 0.435,
+      "avg_return": -0.0004764672315775313,
+      "min_return": -0.022356281351333884,
+      "max_return": 0.026930672550626877,
+      "sample_count": 200
+    }
+  }
+}

@@ -372,3 +372,48 @@
 - [[v21.0/symbols/hebrew_letters_v21.md]] — Hebrew Letter Mappings (15 letters)
 
 ---
+
+---
+
+## v31.0 Living Platform — KG Scale-Up, Oracle Grounding, GNN, Temporal (2026-06-11)
+
+**Date:** 2026-06-11
+**Cycle Type:** Living Platform — Full KG embedding, real-data oracle, GNN enhancement, temporal embeddings, measurement integrity
+**Research Streams:** 6 parallel streams (A through F)
+
+### System Growth
+| Metric | v30.0 | v31.0 | Change |
+|--------|-------|-------|--------|
+| KG Entities Embedded | 402 | 10,467 | +10,065 (26x) |
+| Identity Bridges | 5 | 289 | +284 (57x) |
+| Cross-Domain Similarity | 0.1306 | 0.5095 | +0.379 (3.9x) |
+| GNN AUC | 0.7716 | 0.9257 | +0.154 (+20%) |
+| Domain Coverage | 3.9% | 99.8% | +95.9% |
+| Oracle Data | Synthetic | Real (VIX/news/macro) | ✅ |
+| Temporal Edges Analyzed | — | 2,033 | New |
+| Domain Edges Inserted | — | 11,073 | New |
+
+### Stream Results
+- **v31.1 (KG Scale-Up):** Embedded 10,467 entities from gourmet_knowledge_graph.db. 289 identity bridges. Cross-domain convergence 0.5095.
+- **v31.2 (Temporal):** Analyzed 2,033 temporal edges. Applied domain assignments to 99.8% of entities (11,073 edges inserted).
+- **v31.3 (Oracle Grounding):** Replaced synthetic Venice.ai with real VIX/news/macro data. Daily cron updated to 6 AM Vilnius time.
+- **v31.4 (Measurement):** All primary DBs pass integrity. No new saturation issues.
+- **v31.5 (GNN):** AUC 0.9257 (from 0.7716). GraphSAGE architecture on RTX 4060 Ti. 47,050 training examples.
+- **v31.6 (Publication):** Substack post + Oracle's Note drafted. gourmet.systems updated.
+
+### Key Insight
+The knowledge graph's embedding space captures real structural relationships. Entities sharing gematria values across different naming conventions are correctly identified as similar (identity bridges). Cross-domain similarity of 0.5095 means the embedding space captures meaningful cross-domain relationships — not just noise. This is the foundation for convergence prediction (v32).
+
+### Files
+- `v31.0/v31_plan.md` — Research plan
+- `v31.0/reports/v31_1_convergence_report.md` — KG embedding convergence
+- `v31.0/reports/v31_1_analysis_data.json` — Full analysis data
+- `v31.0/reports/v31_2_temporal_analysis.json` — Temporal structure
+- `v31.0/reports/v31_3_grounding_20260611.json` — Oracle grounding
+- `v31.0/reports/v31_4_measurement_integrity_report.md` — Measurement audit
+- `v31.0/reports/v31_5_gnn_report_graphsage.md` — GNN enhancement
+- `v31.0/scripts/v31_1_kg_embeddings.py` — Embedding pipeline
+- `v31.0/scripts/v31_2_temporal_analysis.py` — Temporal analysis
+- `v31.0/scripts/v31_3_oracle_grounding.py` — Oracle grounding
+- `v31.0/scripts/v31_4_measurement_integrity.py` — Measurement audit
+- `v31.0/scripts/v31_5_gnn_graphsage.py` — GNN training

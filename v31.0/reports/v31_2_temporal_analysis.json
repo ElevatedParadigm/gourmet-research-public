@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-06-11T06:57:39.337589+00:00",
+  "temporal_edges": 2033,
+  "entities_with_temporal": 231,
+  "entities_with_domain": 9649,
+  "entities_without_domain": 16,
+  "domain_suggestions": 9617,
+  "temporal_weight_stats": {
+    "mean": 0.9137354768996738,
+    "std": 0.20193978534397652,
+    "min": 0.1,
+    "max": 1.0
+  },
+  "top_temporally_connected": [
+    {
+      "entity": "Executive Orders",
+      "connections": 18
+    },
+    {
+      "entity": "Al Aqsa",
+      "connections": 18
+    },
+    {
+      "entity": "ARVO",
+      "connections": 18
+    },
+    {
+      "entity": "ASCB",
+      "connections": 18
+    },
+    {
+      "entity": "Albay Phillippines Thousands",
+      "connections": 18
+    },
+    {
+      "entity": "Aduro Clean Technologies Inc",
+      "connections": 18
+    },
+    {
+      "entity": "Abell 1689",
+      "connections": 18
+    },
+    {
+      "entity": "Accretion Disk",
+      "connections": 18
+    },
+    {
+      "entity": "Ain",
+      "connections": 18
+    },
+    {
+      "entity": "ARE",
+      "connections": 18
+    },
+    {
+      "entity": "Donald",
+      "connections": 18
+    },
+    {
+      "entity": "Executive Order",
+      "connections": 18
+    },
+    {
+      "entity": "Vilnius",
+      "connections": 18
+    },
+    {
+      "entity": "Combined Congressional Calendar",
+      "connections": 18
+    },
+    {
+      "entity": "United States Senate",
+      "connections": 18
+    },
+    {
+      "entity": "Senate Election Interactive Map",
+      "connections": 18
+    },
+    {
+      "entity": "Tentative",
+      "connections": 18
+    },
+    {
+      "entity": "Ohio Primary Election",
+      "connections": 18
+    },
+    {
+      "entity": "Election",
+      "connections": 18
+    },
+    {
+      "entity": "Ohio",
+      "connections": 18
+    }
+  ]
+}
