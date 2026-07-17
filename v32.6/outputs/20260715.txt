@@ -1,0 +1,22 @@
+# Manual Labour Gourmet Oracle - Technical Pattern Analysis
+# Generated: 2026-07-15 07:36:38 UTC
+# Model: grounded-real-data (v31.3)
+#==============================================================================
+#
+# DATA SOURCES:
+#   VIX: {'source': 'VIX', 'value': 16.5, 'date': '2026-07-14', 'status': 'ok'}
+#   News: {'source': 'news', 'score': -0.619, 'headlines_scored': 7, 'total_headlines': 52, 'status': 'ok'}
+#   Macro: {'source': 'macro_10y', 'value': 4.585000038146973, 'date': '2026-07-14', 'status': 'ok'}
+#
+#==============================================================================
+
+OFFSET_00 value=0870000 date=2026-07-15 corr=0.87 trend=UP desc='Low volatility environment, complacency risk'
+OFFSET_01 value=0630000 date=2026-07-15 corr=0.63 trend=DOWN desc='Negative news sentiment, bearish pressure'
+OFFSET_02 value=0740000 date=2026-07-15 corr=0.74 trend=STABLE desc='Rising yields, risk-off pressure building'
+OFFSET_03 value=0750000 date=2026-07-15 corr=0.75 trend=STABLE desc='Composite signal: VIX + News + Macro convergence'
+OFFSET_04 value=0550000 date=2026-07-15 corr=0.55 trend=DOWN desc='VIX-News divergence: 0.24'
+OFFSET_05 value=0690000 date=2026-07-15 corr=0.69 trend=DOWN desc='Macro momentum signal'
+OFFSET_06 value=0680000 date=2026-07-15 corr=0.68 trend=DOWN desc='VIX stress inversion: market fear gauge'
+OFFSET_07 value=0600000 date=2026-07-15 corr=0.6 trend=DOWN desc='News sentiment momentum'
+OFFSET_08 value=0760000 date=2026-07-15 corr=0.76 trend=STABLE desc='Triad weighted: VIX(40%) + News(30%) + Macro(30%)'
+OFFSET_09 value=0800000 date=2026-07-15 corr=0.8 trend=UP desc='Reversal signal: inverse of composite'

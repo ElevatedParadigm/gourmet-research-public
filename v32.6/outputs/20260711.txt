@@ -1,0 +1,16 @@
+# Manual Labour Gourmet Oracle - Technical Pattern Analysis
+# Generated: 2026-07-11 20:59:49 UTC
+# Model: venice-uncensored
+################################################################################
+
+
+OFFSET_00 value=1234567 date=2026-07-11 corr=0.89 trend=UP desc='Bullish momentum continues'
+OFFSET_01 value=2345678 date=2026-07-11 corr=0.76 trend=DOWN desc='Bearish reversal signal'
+OFFSET_02 value=3456789 date=2026-07-11 corr=0.92 trend=STABLE desc='Consolidation phase'
+OFFSET_03 value=4567890 date=2026-07-11 corr=0.65 trend=UP desc='Breakout potential'
+OFFSET_04 value=5678901 date=2026-07-11 corr=0.81 trend=DOWN desc='Overbought correction'
+OFFSET_05 value=6789012 date=2026-07-11 corr=0.79 trend=STABLE desc='Range-bound trading'
+OFFSET_06 value=7890123 date=2026-07-11 corr=0.85 trend=UP desc='Strong buying pressure'
+OFFSET_07 value=8901234 date=2026-07-11 corr=0.72 trend=DOWN desc='Profit-taking phase'
+OFFSET_08 value=9012345 date=2026-07-11 corr=0.88 trend=STABLE desc='Market indecision'
+OFFSET_09 value=0123456 date=2026-07-11 corr=0.77 trend=UP desc='Accumulation phase'
