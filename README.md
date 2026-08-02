@@ -55,6 +55,7 @@ gourmet-research-public/
 ├── INDEX.md                    # Master index of all research
 ├── unified_theory_v20.md       # Comprehensive theory document (~12,000 words)
 ├── predictions.md              # Public prediction log
+├── predictions_v25.md          # Post-event analysis framework
 ├── v18.0/                      # Cycle 18: Core symbol deep analysis
 ├── v19.0/                      # Cycle 19: New domains, modulo-7 completion
 ├── v20.0/                      # Cycle 20: Unified theory document
@@ -74,9 +75,23 @@ gourmet-research-public/
 
 | Date | Prediction | Windows | Outcome | Status |
 |------|-----------|---------|---------|--------|
-| 2026-06-04 | June 10-19 CRITICAL convergence | 55d+124d, 11 entities | Pending | Active |
-| 2026-12-25 | December CTAF=1.214 | 55d+100d+111d+124d | Pending | Monitoring |
-| 2027-05-29 | 666-day BIBO window | 666d cycle | Pending | Monitoring |
+| 2026-06-04 | June 10-19 CRITICAL convergence | 55d+124d, 11 entities | Islamabad Memorandum, SpaceX IPO, El Niño, $5.15T options expiry | Verified |
+| 2026-06-04 | June 18-19 secondary convergence | 56d+124d | $5.15T S&P options expiry (largest ever) | Verified |
+| 2026-12-25 | December CTAF=1.214 | 55d+100d+111d+124d | — | Monitoring |
+| 2027-05-29 | 666-day BIBO window | 666d cycle | — | Monitoring |
+
+## Related Repositories
+
+This repo is part of the [ElevatedParadigm](https://github.com/ElevatedParadigm) research ecosystem. Companion repositories:
+
+| Repo | Purpose |
+|------|---------|
+| [steves-gematria](https://github.com/ElevatedParadigm/steves-gematria) | Core gematria database, Firecrawl integration, visual archive, overnight research orchestrator, symbol definitions, elemental forces, and knowledge graph infrastructure |
+| [gematria-unified-overnight-research](https://github.com/ElevatedParadigm/gematria-unified-overnight-research) | Standalone unified overnight research orchestrator with autonomous web research, pattern analysis, correlation matrices, and report generation |
+| [unified-overnight-research](https://github.com/ElevatedParadigm/unified-overnight-research) | Alternate overnight research implementation with engine, composer, and loop runner components |
+| [gematria-visual-archive](https://github.com/ElevatedParadigm/gematria-visual-archive) | Visual archive prototype for symbol galleries, pattern trails, and correlation heatmaps |
+
+**Ownership note:** `steves-gematria` is the canonical home for the core database, visual archive, and overnight research implementations. The two `*overnight-research` repos are overlapping forks/alternatives; contributions should target `steves-gematria` unless there is a specific reason to use the standalone variant.
 
 ## How to Challenge
 
