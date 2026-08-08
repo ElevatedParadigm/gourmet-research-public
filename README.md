@@ -65,10 +65,12 @@ gourmet-research-public/
 ├── v24.0/                      # Cycle 24: Engine V6, Living Oracle, quantum biology
 ├── v25.0/                      # Cycle 25: Temporal GNN, Earth-Air phase 5
 ├── v28.6/                      # Cycle 28.6: Backtesting suite
-└── v31.0/                      # Cycle 31: KG scale-up, oracle grounding, GNN, temporal
-    ├── v31_plan.md             # Cycle 31 research plan
-    ├── reports/                # Convergence, temporal, grounding, GNN reports
-    └── scripts/                # Embedding, temporal, grounding, GNN scripts
+├── v31.0/                      # Cycle 31: KG scale-up, oracle grounding, GNN, temporal
+│   ├── v31_plan.md             # Cycle 31 research plan
+│   ├── reports/                # Convergence, temporal, grounding, GNN reports
+│   └── scripts/                # Embedding, temporal, grounding, GNN scripts
+├── v32.6/                      # Cycle 32.6: Oracle outputs through 2026-07-17
+└── v33_status_summary.md       # v32 results and v33 plan
 ```
 
 ## Prediction Log
@@ -79,6 +81,13 @@ gourmet-research-public/
 | 2026-06-04 | June 18-19 secondary convergence | 56d+124d | $5.15T S&P options expiry (largest ever) | Verified |
 | 2026-12-25 | December CTAF=1.214 | 55d+100d+111d+124d | — | Monitoring |
 | 2027-05-29 | 666-day BIBO window | 666d cycle | — | Monitoring |
+
+## Current Status
+
+- v31 shipped: KG Scale-Up (10,467 embeddings), Oracle Grounding (real VIX/news/macro), GNN Enhancement (AUC 0.9257), Temporal Embeddings (99.8% domain coverage), Measurement Integrity Audit.
+- v32 updates: GNN AUC improved to 0.9987 after residual-architecture training; 30-day oracle backtest showed 86.7% meaningful difference vs ungrounded; oracle notes current through 2026-07-17.
+- v33 plan: convergence-density reporting, γ-component bug fix, unit tests, and an Oracle Note summarizing the v32.4→v33 transition.
+- December prediction scoring pipeline remains in progress.
 
 ## Related Repositories
 
