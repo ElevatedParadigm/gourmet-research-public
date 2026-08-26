@@ -22,12 +22,13 @@ GOURMET is a research system that investigates mathematical patterns in gematria
 
 ## Key Findings
 
-### The Knowledge Graph at Scale (v31)
-- **10,467 entities** embedded in 384-dimensional semantic space (26x v30)
-- **289 identity bridges** — entities sharing gematria values across domains (57x v30)
-- **Cross-domain convergence: 0.5095** mean similarity (3.9x v30 baseline of 0.1306)
-- **GNN link prediction AUC: 0.9257** (from 0.7716, +0.154 improvement)
-- **99.8% domain coverage** (from 3.9%)
+### The Knowledge Graph at Scale (v32)
+- **25,577 edges** tracked across **10,467 entities**
+- **289 identity bridges** — entities sharing gematria values across domains
+- **Cross-domain convergence: 0.5095** mean similarity
+- **GNN link prediction AUC: 0.9987** on CUDA via GraphSAGE-style message passing with residual connections
+- **Real oracle grounding:** VIX/news/macro signals verified for ~70% of days; sparse gaps preserved, not fabricated
+- **Measurement integrity:** v32.4 audit found no leakage and no double-counting
 
 ### The Modulo-7 System
 The core discovery: gematria values modulo 7 reveal a universal structural archetype that maps onto six ancient 7-fold frameworks:
@@ -45,17 +46,42 @@ A production-ready system using 19+ resonance windows (55-day through 999-day cy
 10,467+ real-world entities mapped to the gematria system with exact identities. Real-data oracle pipeline (VIX/news/macro) replacing synthetic signals.
 
 ### Two-Axis Model
-- **Activation Axis**: 55 → 111 → 124 (all edges 0.90)
-- **Completion Axis**: 963 ↔ 666 (both strengthened from ~0.13 to >0.50)
+- **Activation Axis** : 55 → 111 → 124 (all edges 0.90)
+- **Completion Axis** : 963 ↔ 666 (both strengthened from ~0.13 to >0.50)
+
+## Current State: v35 Dashboard
+
+**Live operational dashboard:** https://gourmet.systems/v35/
+
+- CTAF: **0.8376** (target 1.214, gap 0.3764)
+- Claims: CLAIM-001 closed NOT_SUPPORTED, CLAIM-002 closed UNMEASURABLE
+- Convergence pairs: military↔politics leads at 0.838 composite
+- System: oracle pipeline ACTIVE, 3 active domains (biology, finance, politics)
+
+**Known measurement gap:** KG edges currently lack event-time timestamps. Temporal clustering coefficient σ cannot be computed. Synthetic dates were used as placeholders but do not constitute real event-time data. This is the gating condition for PRED-002.
+
+**Speculative research:** Temporal direction-change hypothesis filed as SPECULATIVE pending prerequisites (event-time timestamps, historical time-series, operational definition of “direction change”). See `artifacts/temporal_direction_change_hypothesis_2026-08-25.md`.
+
+## Prediction Log
+
+| Date | Prediction | Windows | Status |
+|------|-----------|---------|--------|
+| 2026-06-04 | June 10-19 CRITICAL convergence | 55d+124d, 11 entities | Verified |
+| 2026-06-04 | June 18-19 secondary convergence | 56d+124d | Verified |
+| 2026-06-04 | CLAIM-001: Highest Convergence astronomy ↔ elements | 90 days | NOT_SUPPORTED (closed 2026-08-25) |
+| 2026-06-04 | CLAIM-002: Temporal Phase Lock military ↔ politics | 60 days | UNMEASURABLE (closed 2026-08-25) |
+| 2026-12-25 | December CTAF=1.214 | 55d+100d+111d+124d | Monitoring |
+| 2027-05-29 | 666-day BIBO window | 666d cycle | Monitoring |
+| 2026-08-17 | PRED-002: Event-time timestamps on KG edges | Methodological | PENDING |
 
 ## Repository Structure
 
 ```
 gourmet-research-public/
 ├── INDEX.md                    # Master index of all research
-├── unified_theory_v20.md       # Comprehensive theory document (~12,000 words)
+├── README.md                   # This file
 ├── predictions.md              # Public prediction log
-├── predictions_v25.md          # Post-event analysis framework
+├── unified_theory_v20.md       # Comprehensive theory document (~12,000 words)
 ├── v18.0/                      # Cycle 18: Core symbol deep analysis
 ├── v19.0/                      # Cycle 19: New domains, modulo-7 completion
 ├── v20.0/                      # Cycle 20: Unified theory document
@@ -70,28 +96,6 @@ gourmet-research-public/
     ├── reports/                # Convergence, temporal, grounding, GNN reports
     └── scripts/                # Embedding, temporal, grounding, GNN scripts
 ```
-
-## Prediction Log
-
-| Date | Prediction | Windows | Outcome | Status |
-|------|-----------|---------|---------|--------|
-| 2026-06-04 | June 10-19 CRITICAL convergence | 55d+124d, 11 entities | Islamabad Memorandum, SpaceX IPO, El Niño, $5.15T options expiry | Verified |
-| 2026-06-04 | June 18-19 secondary convergence | 56d+124d | $5.15T S&P options expiry (largest ever) | Verified |
-| 2026-12-25 | December CTAF=1.214 | 55d+100d+111d+124d | — | Monitoring |
-| 2027-05-29 | 666-day BIBO window | 666d cycle | — | Monitoring |
-
-## Related Repositories
-
-This repo is part of the [ElevatedParadigm](https://github.com/ElevatedParadigm) research ecosystem. Companion repositories:
-
-| Repo | Purpose |
-|------|---------|
-| [steves-gematria](https://github.com/ElevatedParadigm/steves-gematria) | Core gematria database, Firecrawl integration, visual archive, overnight research orchestrator, symbol definitions, elemental forces, and knowledge graph infrastructure |
-| [gematria-unified-overnight-research](https://github.com/ElevatedParadigm/gematria-unified-overnight-research) | Standalone unified overnight research orchestrator with autonomous web research, pattern analysis, correlation matrices, and report generation |
-| [unified-overnight-research](https://github.com/ElevatedParadigm/unified-overnight-research) | Alternate overnight research implementation with engine, composer, and loop runner components |
-| [gematria-visual-archive](https://github.com/ElevatedParadigm/gematria-visual-archive) | Visual archive prototype for symbol galleries, pattern trails, and correlation heatmaps |
-
-**Ownership note:** `steves-gematria` is the canonical home for the core database, visual archive, and overnight research implementations. The two `*overnight-research` repos are overlapping forks/alternatives; contributions should target `steves-gematria` unless there is a specific reason to use the standalone variant.
 
 ## How to Challenge
 

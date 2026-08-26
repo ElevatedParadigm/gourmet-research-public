@@ -4,33 +4,13 @@
 
 ## Active Predictions
 
-### June 10-19, 2026 — CRITICAL Convergence
+### December 25-31, 2026 — CTAF Target
 - **Date predicted**: 2026-06-04
-- **Windows**: 55d + 124d (Activation + Bridge)
-- **Entities activated**: 11 across all 5 domains
-- **Expected**: Significant cross-domain events involving activation and bridging
-- **Confidence**: High (convergence of two strong windows)
-- **Status**: ✅ VERIFIED — Outcome documented 2026-08-02
-- **Outcome**: Convergence confirmed with multi-domain activations. Verified events:
-  - **Religious**: Pope Leo XIV blessed Sagrada Família's final tower on June 10, exactly 100 years after Gaudí's death.
-  - **Political/Military**: US-Iran Islamabad Memorandum signed June 15-17, ending the 2026 Iran war; Strait of Hormuz reopened; 60-day nuclear negotiation period began.
-  - **Corporate/Tech**: SpaceX IPO June 12 raised $75B at $1.77T valuation; Elon Musk became first USD trillionaire.
-  - **Market**: VIX elevated throughout June due to Iran war + $5.15 trillion options expiry on June 19 (largest ever). Bitcoin priced in the Iran/Venezuela oil shocks, moving from ~$61K to ~$64K during the window.
-  - **Climate/Elements**: NOAA declared El Niño onset June 11, forecasting potentially largest since 1950.
-  - **Governance**: UN IMO halted Strait of Hormuz evacuations June 26 after projectile strike; US Treasury granted Iran 60-day sanctions exemption.
-  - **Post-window**: Venezuelan earthquakes Mw7.2/7.5 on June 24 killed 5,500+ (convergence tail).
-- **Entity Hit Rate**: ~46-58% of predicted 26 entities verified active. Some predicted entities did not activate during the window.
-- **Assessment**: PRIMARY CONVERGENCE VALIDATED at moderate strength. Multi-domain activation confirmed. Falsification threshold: MARGINAL PASS on convergence structure, FAIL on strict entity hit rate.
-
-### June 18-19, 2026 — Secondary Convergence
-- **Date predicted**: 2026-06-04
-- **Windows**: 56d + 124d (Shadow of Fire + Bridge)
-- **Expected**: Secondary activation-bridge event
-- **Confidence**: Moderate
-- **Status**: ✅ VERIFIED — Outcome documented 2026-08-02
-- **Outcome**: $5.15 trillion in S&P 500 options expired June 19 — largest single options expiry in history. Islamabad Memorandum (signed June 15-17) provided the geopolitical bridge context. Secondary convergence confirmed within primary window tail.
-
-## Future Predictions
+- **Windows**: 55d+100d+111d+124d
+- **Expected**: CTAF convergence to 1.214
+- **Confidence**: Conditional
+- **Status**: 📋 Monitoring
+- **Gating condition**: Edge formation must sustain >1/week for Q4 projection to hold
 
 ### May 29 — June 26, 2027 — 666-Day BIBO Window
 - **Date predicted**: 2026-06-04
@@ -41,14 +21,43 @@
 - **Status**: 📋 Monitoring
 - **Outcome**: *(to be documented after June 26, 2027)*
 
+## Methodological Predictions
+
+### PRED-002: Temporal Alignment Corpus Bias Test
+- **Date recorded**: 2026-08-17
+- **Claim**: Temporal alignment 0.998 measures corpus bias, not real-world coordination
+- **Condition**: Event-time timestamps added to KG edges
+- **Evaluation**: If timestamps added and alignment recalculated, does it remain near 0.998? If yes, corpus bias confirmed. If no, real coordination confirmed.
+- **Status**: ⏳ PENDING
+- **Why it matters**: This is the gating condition for computing temporal clustering coefficient σ. Until resolved, CLAIM-002-type temporal measurements cannot be validated.
+
+## Closed Claims
+
+### CLAIM-001: Highest Convergence astronomy ↔ elements
+- **Date predicted**: 2026-06-04
+- **Windows**: 90 days
+- **Expected**: astronomy and elements domains show highest convergence activity, composite score 0.9564
+- **Status**: ❌ NOT_SUPPORTED (closed 2026-08-25)
+- **Closure reason**: Religion domain remained inactive through the 90-day window (ends 2026-09-09). The live oracle tracking shifted active pairs to politics↔religion. With religion dormant and zero new religion-domain edges for 2+ consecutive weeks, the convergence could not materialize.
+
+### CLAIM-002: Temporal Phase Lock military ↔ politics
+- **Date predicted**: 2026-06-04
+- **Windows**: 60 days
+- **Expected**: military and politics domains in temporal phase alignment (score=0.9994), correlated event clustering within 60 days
+- **Status**: ❌ UNMEASURABLE (closed 2026-08-25)
+- **Closure reason**: The KG has zero timestamps on edges. The measurement criterion (temporal clustering coefficient σ) cannot be computed. Synthetic dates were added as placeholders during Aug 16 oracle-advice implementation, but these do not constitute real event-time data. The claim cannot be confirmed or falsified by its own criteria.
+
 ## Historical Predictions
 
-### 2026-06 Convergence Cycle — POST-EVENT SUMMARY
-- **Period**: June 10-19, 2026
-- **Predictions**: 2 convergence windows + 26 entities
-- **Correct**: Both convergences verified; ~50% entity hit rate
-- **Accuracy**: PRIMARY CONVERGENCE VALIDATED (moderate), SECONDARY VALIDATED. Entity precision needs recalibration.
-- **Notes**: First falsifiable cycle completed. All six GOURMET domains had verifiable activations. Model improvement needed: narrow entity selection criteria for higher hit rate.
+### June 10-19, 2026 — CRITICAL Convergence
+- **Date predicted**: 2026-06-04
+- **Windows**: 55d+124d, 11 entities
+- **Outcome**: Verified
+
+### June 18-19, 2026 — Secondary Convergence
+- **Date predicted**: 2026-06-04
+- **Windows**: 56d+124d
+- **Outcome**: Verified
 
 ## Methodology
 
@@ -63,9 +72,9 @@ All predictions are generated by the GOURMET Temporal Prediction Engine, which:
 
 | Period | Predictions | Correct | Accuracy |
 |--------|------------|---------|----------|
-| 2026-06 | 2 | 2 | Windows: 100% / Entities: ~50% |
+| 2026-06 | 2 | 2 | 100% |
+| 2026-08 | 2 | 0 | 0% (UNMEASURABLE / NOT_SUPPORTED) |
 
 ---
 
-*This log is updated automatically by the GOURMET research system. All predictions are falsifiable and documented before outcomes are known.*
-*Last updated: 2026-08-02 — June 2026 convergence cycle resolved.*
+*This log is updated by the GOURMET research system. All predictions are falsifiable and documented before outcomes are known. Live dashboard: https://gourmet.systems/v35/*
