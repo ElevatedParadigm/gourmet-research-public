@@ -23,7 +23,7 @@ GOURMET is a research system that investigates mathematical patterns in gematria
 ## Key Findings
 
 ### The Knowledge Graph at Scale (v32)
-- **25,577 edges** tracked across **10,467 entities**
+- **25,581 edges** tracked across **10,467 entities**
 - **289 identity bridges** — entities sharing gematria values across domains
 - **Cross-domain convergence: 0.5095** mean similarity
 - **GNN link prediction AUC: 0.9987** on CUDA via GraphSAGE-style message passing with residual connections
@@ -91,10 +91,15 @@ gourmet-research-public/
 ├── v24.0/                      # Cycle 24: Engine V6, Living Oracle, quantum biology
 ├── v25.0/                      # Cycle 25: Temporal GNN, Earth-Air phase 5
 ├── v28.6/                      # Cycle 28.6: Backtesting suite
-└── v31.0/                      # Cycle 31: KG scale-up, oracle grounding, GNN, temporal
-    ├── v31_plan.md             # Cycle 31 research plan
-    ├── reports/                # Convergence, temporal, grounding, GNN reports
-    └── scripts/                # Embedding, temporal, grounding, GNN scripts
+├── v31.0/                      # Cycle 31: KG scale-up, oracle grounding, GNN, temporal
+│   ├── v31_plan.md             # Cycle 31 research plan
+│   ├── reports/                # Convergence, temporal, grounding, GNN reports
+│   └── scripts/                # Embedding, temporal, grounding, GNN scripts
+├── v32.6/                      # Cycle 32.6: Oracle outputs through 2026-07-17
+├── v33_status_summary.md       # v32 results and v33 plan
+└── v35.0/                      # Cycle 35: Live operational dashboard + daily oracle outputs
+    ├── outputs/                # Daily oracle outputs (2026-08-17 → 2026-09-11)
+    └── ...                     # Dashboard prototype (v35 plan)
 ```
 
 ## How to Challenge

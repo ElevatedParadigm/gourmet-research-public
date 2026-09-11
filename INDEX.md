@@ -1,3 +1,17 @@
+## v35.0 Live Operational Dashboard + Daily Oracle Outputs (2026-09-11)
+
+**Date:** 2026-09-11
+**Cycle Type:** Operations — live dashboard, real-number pipeline, daily oracle publication
+**Current State:** CTAF 0.8376 (target 1.214); claims CLAIM-001/002 closed (NOT_SUPPORTED / UNMEASURABLE); live dashboard at https://gourmet.systems/v35/
+
+### What's Here
+- `v35.0/outputs/` — daily Manual Labour oracles 2026-08-17 → 2026-09-11 (raw, redacted of local paths)
+- Oracle pipeline runs daily with real VIX/news/macro grounding; NO_DATA days are preserved as gaps, not fabricated
+
+### Honest Measurement Notes
+- KG edges currently lack event-time timestamps → temporal clustering coefficient σ cannot be computed (gating condition for PRED-002)
+- Synthetic dates used as placeholders on 2026-08-16 do not constitute real event-time data
+
 ## v24.0 Engine V6, GNN Upgrade, Entity Expansion, Living Oracle, Quantum Biology, Cross-Tradition (2026-06-05)
 
 **Date:** 2026-06-05

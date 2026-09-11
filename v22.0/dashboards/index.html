@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOURMET v34 Dashboard Renderer</title>
+<style>
+:root{--bg:#0a0a0f;--card:#12121a;--border:#1e1e2e;--text:#e0e0e8;--muted:#6a6a7a;--accent:#7c3aed;--critical:#ef4444;--high:#f59e0b;--moderate:#3b82f6;--low:#22c55e;--minimal:#6b7280;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:"JetBrains Mono","Fira Code","Courier New",monospace;font-size:13px;line-height:1.5;}
+.header{background:linear-gradient(135deg,#1a0a2e 0%,#0a0a0f 100%);border-bottom:2px solid var(--accent);padding:20px 30px;display:flex;justify-content:space-between;align-items:center;}
+.header h1{font-size:20px;color:var(--accent);text-shadow:0 0 20px #7c3aed44;}
+.header .meta{color:var(--muted);font-size:11px;text-align:right;}
+.stats-bar{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;padding:16px 30px;background:var(--card);border-bottom:1px solid var(--border);}
+.stat{text-align:center;padding:8px;border:1px solid var(--border);border-radius:6px;}
+.stat .label{color:var(--muted);font-size:10px;text-transform:uppercase;}
+.stat .value{font-size:18px;font-weight:bold;margin-top:4px;}
+.stat.critical .value{color:var(--critical);}
+.stat.high .value{color:var(--high);}
+.stat.active .value{color:var(--low);}
+.container{padding:20px 30px;display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px;}
+.card h2{font-size:14px;color:var(--accent);margin-bottom:12px;border-bottom:1px solid var(--border);padding-bottom:8px;}
+.card h3{font-size:12px;color:var(--muted);margin:10px 0 6px;}
+table{width:100%;border-collapse:collapse;font-size:12px;}
+th{text-align:left;padding:6px 8px;background:#1a1a2e;color:var(--muted);font-size:10px;text-transform:uppercase;}
+td{padding:5px 8px;border-bottom:1px solid #1a1a2e;}
+.active-row{background:#1a2e1a;}
+.regime-badge{display:inline-block;padding:4px 12px;border-radius:4px;font-size:12px;font-weight:bold;background:#ef444422;color:#ef4444;border:1px solid #ef4444;}
+.full-width{grid-column:1 / -1;}
+.footer{padding:16px 30px;color:var(--muted);font-size:11px;text-align:center;border-top:1px solid var(--border);margin-top:20px;}
+.inputs{padding:16px 30px;background:#0f0f16;border-bottom:1px solid var(--border);display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.inputs textarea{width:100%;height:120px;background:#0a0a0f;color:var(--text);border:1px solid var(--border);border-radius:6px;padding:10px;font-family:inherit;font-size:12px;}
+.inputs input[type="file"]{color:var(--muted);font-size:12px;}
+.error-box{background:#2a1014;border:1px solid #ef4444;color:#ef4444;padding:14px 18px;border-radius:8px;margin:12px 30px;display:none;}
+.pass{color:#22c55e;font-weight:bold;}
+.fail{color:#ef4444;font-weight:bold;}
+.tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:11px;margin:0 4px;}
+.tag.critical{background:#ef444422;color:#ef4444;border:1px solid #ef4444;}
+.tag.high{background:#f59e0b22;color:#f59e0b;border:1px solid #f59e0b;}
+.tag.moderate{background:#3b82f622;color:#3b82f6;border:1px solid #3b82f6;}
+.tag.low{background:#22c55e22;color:#22c55e;border:1px solid #22c55e;}
+.tag.minimal{background:#6b728022;color:#6b7280;border:1px solid #6b7280;}
+ul{padding-left:18px;color:var(--text);}
+li{margin:6px 0;}
+code{background:#1a1a2e;padding:2px 6px;border-radius:4px;color:#e0e0e8;}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>GOURMET v34 - Convergence Dashboard</h1>
+  <div class="meta" id="meta">Load a v34 JSON file or paste JSON to render.<br>Obsidian-compatible single-page renderer.</div>
+</div>
+
+<div class="inputs">
+  <div>
+    <div style="color:#6a6a7a;font-size:11px;margin-bottom:6px;">PASTE v34 JSON</div>
+    <textarea id="jsonInput" placeholder='Paste JSON here...'></textarea>
+  </div>
+  <div>
+    <div style="color:#6a6a7a;font-size:11px;margin-bottom:6px;">LOAD FILE</div>
+    <input type="file" id="jsonFile" accept="application/json,.json" />
+    <div style="margin-top:10px;">
+      <button id="renderBtn" style="background:#7c3aed;color:#fff;border:none;padding:8px 14px;border-radius:6px;font-family:inherit;cursor:pointer;">Render Dashboard</button>
+      <button id="clearBtn" style="background:#2e2e3a;color:#e0e0e8;border:1px solid #3e3e4e;padding:8px 14px;border-radius:6px;font-family:inherit;cursor:pointer;margin-left:8px;">Clear</button>
+    </div>
+    <div id="errorBox" class="error-box"></div>
+  </div>
+</div>
+
+<div id="dashboard" style="display:none;">
+  <div class="stats-bar" id="statsBar"></div>
+  <div class="container" id="content"></div>
+</div>
+
+<div class="footer" id="footer">GOURMET v34 Dashboard Renderer | Self-contained HTML | No external dependencies</div>
+
+<script>
+function esc(s){
+  if(s==null) return '';
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+function badge(t){
+  t = String(t||'').toUpperCase();
+  const cls = ['CRITICAL','HIGH','MODERATE','LOW','MINIMAL'].find(x=>t.includes(x)) || 'MINIMAL';
+  return '<span class="tag '+cls.toLowerCase()+'">'+esc(t)+'</span>';
+}
+function num(v){
+  if(v==null) return '—';
+  return Number(v).toLocaleString(undefined,{maximumFractionDigits:2});
+}
+function fmtDate(s){
+  if(!s) return '—';
+  return esc(s);
+}
+function renderKVTable(obj, keys){
+  if(!obj || !keys) return '<div style="color:var(--muted)">No data</div>';
+  return '<table>'+keys.map(k=>`<tr><td style="width:40%">${esc(k)}</td><td>${esc(obj[k]!=null?String(obj[k]):'—')}</td></tr>`).join('')+'</table>';
+}
+function renderList(arr, columns, mapFn){
+  if(!Array.isArray(arr) || !arr.length) return '<div style="color:var(--muted)">None</div>';
+  return '<table><thead><tr>'+columns.map(c=>`<th>${esc(c)}</th>`).join('')+'</tr></thead><tbody>'+arr.map(mapFn).join('')+'</tbody></table>';
+}
+function tierColor(t){
+  t=(t||'').toUpperCase();
+  if(t==='CRITICAL') return '#ef4444';
+  if(t==='HIGH') return '#f59e0b';
+  if(/MODERATE/.test(t)) return '#3b82f6';
+  if(/LOW/.test(t)) return '#22c55e';
+  return '#6b7280';
+}
+function render() {
+  const box = document.getElementById('errorBox');
+  box.style.display = 'none';
+  let data;
+  try {
+    const txt = document.getElementById('jsonInput').value || '';
+    data = JSON.parse(txt);
+  } catch(e) {
+    box.textContent = 'Invalid JSON: ' + e.message;
+    box.style.display = 'block';
+    return;
+  }
+  if(!data || typeof data !== 'object') {
+    box.textContent = 'JSON must be an object.';
+    box.style.display = 'block';
+    return;
+  }
+  document.getElementById('dashboard').style.display = 'block';
+  const meta = document.getElementById('meta');
+  meta.innerHTML = `Version: ${esc(data.version||'—')}<br>Task: ${esc(data.task||'—')}<br>Generated: ${new Date().toISOString()}`;
+
+  const stats = [];
+  if(data.convergence_window){
+    stats.push({label:'Tier',value:badge(data.convergence_window.predicted_tier||data.convergence_window.type||'—')});
+    stats.push({label:'Window',value:`${fmtDate(data.convergence_window.start)} → ${fmtDate(data.convergence_window.end)}`});
+    if(data.convergence_window.living_score_predicted!=null) stats.push({label:'Living Score',value:num(data.convergence_window.living_score_predicted)});
+  }
+  if(data.regime){
+    stats.push({label:'Regime',value:esc(data.regime.regime||data.regime)});
+    if(data.regime.conv_rate!=null) stats.push({label:'Conv Rate',value:num(data.regime.conv_rate)});
+  }
+  if(data.system_health){
+    stats.push({label:'AUC',value:num(data.system_health.auc_roc)});
+  }
+  if(data.bridge){
+    stats.push({label:'Bridge',value:badge(data.bridge.tier||'—')});
+    if(data.bridge.score!=null) stats.push({label:'Bridge Score',value:num(data.bridge.score)});
+  }
+  if(data.entities){
+    stats.push({label:'Entities',value:num(data.entities.count)});
+  }
+  if(stats.length===0) stats.push({label:'Status',value:'Loaded'});
+
+  document.getElementById('statsBar').innerHTML = stats.map(s=>`<div class="stat"><div class="label">${esc(s.label)}</div><div class="value">${s.value}</div></div>`).join('');
+
+  const cards = [];
+  const content = document.getElementById('content');
+  content.innerHTML = '';
+
+  function addCard(title, body){ content.appendChild(Object.assign(document.createElement('div'),{className:'card',innerHTML:`<h2>${esc(title)}</h2>${body}`})); }
+  function addFull(title, body){ content.appendChild(Object.assign(document.createElement('div'),{className:'card full-width',innerHTML:`<h2>${esc(title)}</h2>${body}`})); }
+
+  // Window summary
+  if(data.convergence_window){
+    const keys = ['start','end','duration_days','type','predicted_tier','predicted_living_score'];
+    addCard('Convergence Window', renderKVTable(data.convergence_window, keys));
+  }
+
+  // Windows object
+  if(data.windows && typeof data.windows === 'object'){
+    const rows = Object.entries(data.windows).map(([k,v],idx)=>`<tr><td>${esc(k)}</td><td>${esc(v.name||v.window||'—')}</td><td>${esc(v.phase_label||v.classification||'—')}</td><td>${num(v.phase_ratio)}</td><td>${esc(v.is_active?'Y':'')}</td><td>${esc(v.is_peak?'Y':'')}</td><td>${num(v.position)}/${esc(v.days_until_next!=null?(v.days_until_next):'—')}</td></tr>`).join('');
+    addFull('Windows', '<table><thead><tr><th>Key</th><th>Name</th><th>Phase</th><th>Ratio</th><th>Active</th><th>Peak</th><th>Pos / Days</th></tr></thead><tbody>'+rows+'</tbody></table>');
+  }
+
+  // Daily predictions
+  if(data.daily_predictions && typeof data.daily_predictions === 'object'){
+    const rows = Object.entries(data.daily_predictions).sort((a,b)=>a[0].localeCompare(b[0])).map(([day,d])=>{
+      return `<tr><td>${esc(day)}</td><td>${esc((d.active_windows||[]).join(', '))}</td><td>${num(d.convergence_count)}</td><td>${num(d.critical_signals)}</td><td>${badge(d.tier)}</td><td>${num(d.living_score_predicted)}</td><td>${badge(d.peak_alignment?'PEAK':(d.note||''))}</td></tr>`;
+    }).join('');
+    addFull('Daily Predictions', `<table><thead><tr><th>Date</th><th>Active Windows</th><th>Convergence</th><th>Critical</th><th>Tier</th><th>Score</th><th>Note</th></tr></thead><tbody>${rows}</tbody></table>`);
+  }
+
+  // Entities
+  if(data.entities){
+    const parts = [];
+    if(data.entities.entities){
+      const rows = (data.entities.entities||[]).map(e=>`<tr><td>${esc(e.name)}</td><td>${esc(e.id)}</td><td>${esc(e.domain)}</td><td>${num(e.bridges)}</td><td>${num(e.confidence)}</td><td>${esc(e.predicted_active?'Y':'')}</td></tr>`).join('');
+      parts.push(`<h3>Entities</h3><table><thead><tr><th>Name</th><th>ID</th><th>Domain</th><th>Bridges</th><th>Conf</th><th>Active</th></tr></thead><tbody>${rows}</tbody></table>`);
+    }
+    if(data.entities['55d_primary']){
+      const rows = data.entities['55d_primary'].map(e=>`<tr><td>${esc(e.name)}</td><td>${esc(e.id)}</td><td>${num(e.confidence)}</td><td>${num(e.bridges)}</td></tr>`).join('');
+      parts.push(`<h3>55d Primary</h3><table><thead><tr><th>Name</th><th>ID</th><th>Confidence</th><th>Bridges</th></tr></thead><tbody>${rows}</tbody></table>`);
+    }
+    if(data.entities['124d_primary']){
+      const rows = data.entities['124d_primary'].map(e=>`<tr><td>${esc(e.name)}</td><td>${esc(e.id)}</td><td>${num(e.confidence)}</td><td>${num(e.bridges)}</td></tr>`).join('');
+      parts.push(`<h3>124d Primary</h3><table><thead><tr><th>Name</th><th>ID</th><th>Confidence</th><th>Bridges</th></tr></thead><tbody>${rows}</tbody></table>`);
+    }
+    if(data.entities.bridge_entities){
+      const rows = data.entities.bridge_entities.map(e=>`<tr><td>${esc(e.name)}</td><td>${esc(e.id)}</td><td>${num(e.confidence)}</td><td>${esc(e.note||'—')}</td></tr>`).join('');
+      parts.push(`<h3>Bridges</h3><table><thead><tr><th>Name</th><th>ID</th><th>Confidence</th><th>Note</th></tr></thead><tbody>${rows}</tbody></table>`);
+    }
+    if(data.entities.domains){
+      parts.push(`<h3>Domains</h3>`+renderList(Object.entries(data.entities.domains).map(([domain,count])=>({domain,count})),['Domain','Count'],r=>`<tr><td>${esc(r.domain)}</td><td>${num(r.count)}</td></tr>`));
+    }
+    if(!parts.length) parts.push('<div style="color:var(--muted)">No entities</div>');
+    addCard('Entities', parts.join(''));
+  }
+
+  // Domain predictions
+  if(data.domain_predictions){
+    const rows = Object.entries(data.domain_predictions).map(([domain, v])=>{
+      const obj = typeof v === 'object' ? v : {predicted_events: !!v, confidence: v};
+      return `<tr><td>${esc(domain)}</td><td>${esc(String(obj.predicted_events))}</td><td>${num(obj.confidence)}</td></tr>`;
+    }).join('');
+    addCard('Domain Predictions', `<table><thead><tr><th>Domain</th><th>Predicted Events</th><th>Confidence</th></tr></thead><tbody>${rows}</tbody></table>`);
+  }
+
+  // Validation
+  if(data.validation_criteria){
+    addCard('Validation Criteria', renderKVTable(data.validation_criteria, Object.keys(data.validation_criteria)));
+  }
+
+  // Discrepancies
+  if(data.v6_discrepancies){
+    const rows = Object.entries(data.v6_discrepancies).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v.v6_phase)}</td><td>${esc(v.convergence_calendar_phase||v.convergence_calendar_prediction)}</td><td>${esc(v.resolution)}</td></tr>`).join('');
+    addCard('Discrepancies', `<table><thead><tr><th>Key</th><th>V6 Phase</th><th>Calendar</th><th>Resolution</th></tr></thead><tbody>${rows}</tbody></table>`);
+  }
+
+  // Baseline
+  if(data.pre_event_baseline){
+    const keys = ['date','regime','conv_rate','active_windows_v22','active_windows_v6','vix_status','55d_position','124d_position','bibo_position','external_data_status'];
+    addCard('Pre-Event Baseline', renderKVTable(data.pre_event_baseline, keys));
+  }
+
+  // Bridge
+  if(data.bridge){
+    const ms = [];
+    if(data.bridge.score!=null) ms.push({label:'Bridge Score',value:num(data.bridge.score)});
+    if(data.bridge.tier) ms.push({label:'Tier',value:badge(data.bridge.tier)});
+    if(data.bridge.total_pathways) ms.push({label:'Pathways',value:num(data.bridge.total_pathways)});
+    if(data.bridge.new_pathways) ms.push({label:'New Pathways',value:num(data.bridge.new_pathways)});
+    if(data.bridge.new_observations) ms.push({label:'Observations',value:num(data.bridge.new_observations)});
+    document.getElementById('statsBar').insertAdjacentHTML('afterbegin', ms.map(s=>`<div class="stat"><div class="label">${esc(s.label)}</div><div class="value">${s.value}</div></div>`).join(''));
+    if(data.bridge.progression){
+      const rows = data.bridge.progression.map(p=>`<tr><td>${num(p.phase)}</td><td>${esc(p.theme)}</td><td>${num(p.score)}</td><td>${num(p.pathways)}</td></tr>`).join('');
+      addCard('Bridge Progression', `<table><thead><tr><th>Phase</th><th>Theme</th><th>Score</th><th>Pathways</th></tr></thead><tbody>${rows}</tbody></table>`);
+    }
+  }
+
+  // System health
+  if(data.system_health){
+    const keys=['auc_roc','auc_pr','accuracy','val_auc','wf_sigma','training_time_s','total_params'];
+    addCard('System Health', renderKVTable(data.system_health, keys));
+  }
+
+  // Comparison
+  if(data.comparison){
+    addCard('Comparison', renderKVTable(data.comparison, Object.keys(data.comparison)));
+  }
+
+  // Metadata
+  if(data.metadata){
+    addCard('Metadata', renderKVTable(data.metadata, Object.keys(data.metadata)));
+  }
+
+  // Cross-tradition/cross-domain fallback
+  ['cross_tradition','cross_tradition_matrix','matrix','comparison_matrices'].forEach(key=>{
+    if(data[key] && typeof data[key] === 'object'){
+      const rows = Object.entries(data[key]).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${num(v)}</td></tr>`).join('');
+      addFull(esc(key).replace(/_/g,' ').replace(/\b\w/g,l=>l.toUpperCase()), '<table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody>'+rows+'</tbody></table>');
+    }
+  });
+
+  // Arbritrary arrays or named sections that were not mapped
+  const handled = new Set(['convergence_window','windows','daily_predictions','entities','domain_predictions','validation_criteria','v6_discrepancies','pre_event_baseline','metadata','bridge','system_health','comparison','cross_tradition','cross_tradition_matrix','matrix','comparison_matrices','regime','version','task']);
+  const extras = Object.keys(data).filter(k=>!handled.has(k));
+  if(extras.length){
+    const rows = extras.map(k=>`<tr><td>${esc(k)}</td><td>${esc(typeof data[k])}</td></tr>`).join('');
+    addCard('Other Fields', '<table><thead><tr><th>Field</th><th>Type</th></tr></thead><tbody>'+rows+'</tbody></table>');
+  }
+}
+
+document.getElementById('renderBtn').addEventListener('click', render);
+document.getElementById('clearBtn').addEventListener('click', ()=>{
+  document.getElementById('jsonInput').value='';
+  document.getElementById('dashboard').style.display='none';
+  document.getElementById('errorBox').style.display='none';
+});
+document.getElementById('jsonFile').addEventListener('change', e=>{
+  const file = e.target.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.addEventListener('load', ()=> document.getElementById('jsonInput').value = reader.result);
+  reader.readAsText(file);
+});
+
+const saved = (function(){
+  try { return localStorage.getItem('gourmet_v34_json'); } catch(e){ return null; }
+})();
+if(saved) document.getElementById('jsonInput').value = saved;
+
+window.addEventListener('beforeunload', ()=>{
+  try { localStorage.setItem('gourmet_v34_json', document.getElementById('jsonInput').value); } catch(e){}
+});
+</script>
+</body>
+</html>
